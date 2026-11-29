@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "revision": "v2.11",
-  "date": "2026-11-26",
-  "board_sha256": "50df8529b4b8939cd6d75f66b0da8f5f9725dbb194023157c291fb6fd932c995",
+  "revision": "v2.12",
+  "date": "2026-11-29",
+  "board_sha256": "ad46433c7597ca96d42a6b1daf29a19e3b2a1aa4ef645e37f321cbe1ccfbb11a",
   "scope": "Current local assets, preserving previously recorded origin and licensing. References are derived from current model/footprint assignments.",
   "license_scope": "Original project_generated contributions remain CC-BY-NC-SA-4.0. Previously attributed KiCad assets retain their KiCad library licence and exception. Unrecorded provenance remains unknown; no ownership or new licence is inferred.",
   "assets": [

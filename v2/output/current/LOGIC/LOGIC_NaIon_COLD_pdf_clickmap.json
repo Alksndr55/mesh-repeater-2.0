@@ -1,13 +1,13 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "0ad9cf91243751605ab22e9c5bd43fa98caa1129224a657ac09771c024e67152",
-  "pdf_sha256": "c2741ee7ff01754c27b7a009a38d7a34c525f28398982373e92fa283548c6d30",
+  "native_pdf_sha256": "f6ee14ad23a1db7682bf0875e43568453ac8efb39de5c2158a6077cf82684011",
+  "pdf_sha256": "3d7eeefd56846ea127a99a76a3d05bf1001bd8f062408922d4a53251dbb88b72",
   "schematic_sha256": {
-    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cdf605925ef0563b117d43266b5a4df29be6eb9e96967b089b841109b6fa4189",
-    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "d308149818a98d6b71c156aa2a44bfd7da180bf6264dd6667040f3760acb2f9f",
-    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "a61e6f4fc64c3ff8647b33101df9dbb7aae4622aaba82b6e077540221cf5e105",
-    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "5e598bdd2fc1e23d36b469003bda7591f2fac698b40eef9c6e7940764b211bc5"
+    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cda940ee75c5fd893f60d82f571eecb98e096ac2f97de0e5c9e6fa1ad8302fd4",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "073770664ac6f4d5001656c11ad1ff2c7a8563e2dbe2f8e0af9c42cb77a92652",
+    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "2c2da52d9ab00c21353bac8411722a257aa997d7752ad8558465a0912bd98126",
+    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "e850c878375bb0f90a5b30c99319b6d4f209702a5c29a43f520e1fcfc2249b2e"
   },
   "components": 57,
   "pages": 4,
@@ -766,7 +766,7 @@
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "c9e83842d278371d68376194871df0f5bb3e6c5db4e1c9694cba7ea3f0e80af1",
+      "render_sha256": "8585fd278a9b57cd1383bf86c1795d5c507ab1268b359971f504b2f5ec5f1b62",
       "body_targets": [
         {
           "reference": "C21",
@@ -905,7 +905,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "71a33bde11fe4cb14c4b4b6134974f26f4593c56e7f1046961e2575b42fcb11f",
+      "render_sha256": "83d1194400691f422205c56fb097f0f6bbad7a14b69d9361932369334a34b34a",
       "body_targets": [
         {
           "reference": "BT1",
@@ -1020,7 +1020,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "644ce9a14d67943873ad1891e9c83437475dc033b49fa55f4d49759e18539c83",
+      "render_sha256": "a1832df0b9fa946177edf9a1f4459b0db3db6bd10a2646b70c4b203f5ec5ab67",
       "body_targets": [
         {
           "reference": "C33",
@@ -1081,7 +1081,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "2306c9937fb5382f0808689fac8e05dd8085fd3269a9c2647d583f7b4086434b",
+      "render_sha256": "1ac080eaf1922c282bafcb15f19df26ccfe51af35f2d6b647f92a3a12bd22345",
       "body_targets": [
         {
           "reference": "H201",
@@ -1177,14 +1177,14 @@
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
   "projected_schematic_sha256": {
-    "Interconnect.kicad_sch": "e41f8e5e6e2997aa15c867876b264a023beb321ab5178cd7ba57557bfd5958b1",
-    "MeshRepeater2_Logic.kicad_sch": "0cef67227d116bdb8479ed108fb9b7abe6a2450d16f36662d579fa192046d628",
-    "RTC_IO.kicad_sch": "4e9ee93f45da14d9e55a4ab1dc9b053d00accc38a9430a2db140cb32bd3f4451",
-    "Watchdog.kicad_sch": "0134fe1eef9b658087764b566a16a94b304d7912d4697aa9fdc8694bc82d4ebf"
+    "Interconnect.kicad_sch": "46c9d177fff4ad55c5f66b024283b644be519aef823eeb691926a38ed31ae67f",
+    "MeshRepeater2_Logic.kicad_sch": "5369b0f4b7aaf0e7c240dd74a32146b4167823598975f0dc3a8d88b1cec98f18",
+    "RTC_IO.kicad_sch": "5136db3b509fbda5d2c49d105ba7cd495a88e5d6781df60baf27cf95ce4582ce",
+    "Watchdog.kicad_sch": "73a7a61d7dbc1406381f52764b3e92c5adbed5aac74fa9be6532fe4f17de7a64"
   },
-  "bom_sha256": "b00c198e96d5e4c4df432f84c859eb12d8aa2fea0defdefa6de7ed56919def6c",
+  "bom_sha256": "4f3b68d852efe312bc26899b62abe6bf83bcfda580c02c92c7ccfb8beed8bb0d",
   "product": "v2",
-  "version": "v2.11",
+  "version": "v2.12",
   "board": "LOGIC",
   "assembly_variant": "NaIon_COLD"
 }

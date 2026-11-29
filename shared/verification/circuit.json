@@ -3,15 +3,15 @@
   "leading_product": "v1",
   "authority": "Shared native circuit is the electrical authority; it derives from leading v1. Physical product schematics are checked projections, not automatically generated files.",
   "canonical": "shared/schematic/MeshRepeater.kicad_sch",
-  "canonical_components": 151,
-  "canonical_net_groups": 106,
+  "canonical_components": 154,
+  "canonical_net_groups": 108,
   "products": {
     "v2": {
-      "version": "v2.11",
-      "native_components": 162,
-      "canonical_components": 151,
+      "version": "v2.12",
+      "native_components": 165,
+      "canonical_components": 154,
       "physical_extras": 11,
-      "projected_net_groups": 106,
+      "projected_net_groups": 108,
       "models_checked": [
         "LOGIC",
         "POWER"
@@ -31,13 +31,13 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\COMMON.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\COMMON.xml"
       }
     },
     {
       "name": "canonical component count",
       "passed": true,
-      "detail": 151
+      "detail": 154
     },
     {
       "name": "canonical contains functional circuit only",
@@ -68,7 +68,7 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\v2_POWER.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\v2_POWER.xml"
       }
     },
     {
@@ -76,7 +76,7 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\v2_LOGIC.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\v2_LOGIC.xml"
       }
     },
     {
@@ -172,11 +172,11 @@
     "shared/schematic/3dmodels/TDK_B57861S_Vertical_Approx.step": "605a437a0adc4d4ea826ad05a57c8fddf7ad756bc49f4fd55659f5e829762dc2",
     "shared/schematic/3dmodels/TI_DCT0008A.step": "5507e436c9a888714db3be0ead2e8a9dd78ebebcb8ebf748070695de62ec673e",
     "shared/schematic/3dmodels/TPS63802_DLA0010A.step": "e5e3775caacbf170bd75cf228bb8f9e615edc705298a8c430399939a4b3fd667",
-    "shared/schematic/BatteryMonitor.kicad_sch": "8f58de20f7874c35ec527a2d65d15480b754f677f1a32f4c3e506654e8e1972a",
-    "shared/schematic/Converter.kicad_sch": "4ad81c109190dd0b110128de462918ec307c1dac5439ff2aafd12b9102ab60bb",
+    "shared/schematic/BatteryMonitor.kicad_sch": "75e1259cdeaeaec07447fb8987b52d63affad51b5ca59126d4b642d29c6d83f3",
+    "shared/schematic/Converter.kicad_sch": "4028abf4f34577e3ad2c9652c3af8b873183b59f15fac9db7875ec6e4f337cd1",
     "shared/schematic/datasheets/LM393XK-Runic-datasheet.pdf": "deef619283f72ffca88edec89b63f7bb21b92f39e30a4d77501c68f83325ef71",
     "shared/schematic/fp-lib-table": "929ebd8ad899d3a0c4231cffab5f806e51cf756a4f2dc32f538793e41bb6aac7",
-    "shared/schematic/LTO_Balancer.kicad_sch": "1b4f5384a7740ddc65490376bf0cd68f564d689d464a5c9af270fe2b61bd73ac",
+    "shared/schematic/LTO_Balancer.kicad_sch": "9fda95356f06a2c28a4019c9cf88150eb7823c19dd7c9e3121db1e1a019a4217",
     "shared/schematic/Meshcore.kicad_sym": "19d4253538c44e5035b8866fef46422965dbf2c815ba1079547e4142a655886c",
     "shared/schematic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod": "318b78aa5d1358a85ee459ab3066c94891e282421ccde246afc1680b9b5e97f9",
     "shared/schematic/Meshcore.pretty/C_0805_2012Metric.kicad_mod": "0245e163141ea35355f5f869c5fbb49e9341062d4bf9fcfd2bc6828619e17b55",
@@ -218,39 +218,39 @@
     "shared/schematic/Meshcore.pretty/TPS63802_DLA0010A.kicad_mod": "24d0f2becb9ec1c6b0840ecd46221e9e3a781b94c0cc926b18d09178c4b98952",
     "shared/schematic/Meshcore.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod": "13f3e661d41daf99a48abae25d82fff9e31d24f7361004050d3e087208ca7f5a",
     "shared/schematic/MeshRepeater.kicad_pro": "803dbee50a78b732c6a49bb499e3ff0db99058fe5e3bbadee11c2f4d1a93c8e7",
-    "shared/schematic/MeshRepeater.kicad_sch": "7a3e16f776ed35ebb66a22eebf5b250da04e38dd5a17401a1e88db64ff415124",
-    "shared/schematic/Modules.kicad_sch": "aca619eee40c8647f45ea33de04e087dd8f2e7246fcb6282b5ddeec9c663e008",
-    "shared/schematic/RTC_IO.kicad_sch": "936308a58cbadb88b37d5b3048771e0b0e1a996cc91ff3cd02fd44b661a653c7",
+    "shared/schematic/MeshRepeater.kicad_sch": "79ebc9e4927ec3d1f5234a517e3c652eec7eeeb716266867f88ba1fcde093941",
+    "shared/schematic/Modules.kicad_sch": "cee0f969ea2eaf888e752c03698fe9c1fd7f6618aa6930cd359493c9fc4a1505",
+    "shared/schematic/RTC_IO.kicad_sch": "cffcff7343eb5a1df3f098f8521e3bf5ff31fae8c6e55f7b0e2f01f1eeaa2df8",
     "shared/schematic/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "shared/schematic/Thermal.kicad_sch": "abc3142d07633a732e8ee2b9956deba418f2b894985a61f02423d3b927800ca0",
-    "shared/schematic/Watchdog.kicad_sch": "7e90f9406eb6c6366bd21944817b91145c681085c1c0fb44e86e18ba43ea4b57",
+    "shared/schematic/Thermal.kicad_sch": "0a76470cef9ab0c903d9d4e81c6a3374c4c0b65f2c0a4ea2f1eaf3c8f2390180",
+    "shared/schematic/Watchdog.kicad_sch": "846032eadccb27833c476066867db0204c9d8953427cff4f57479079b8072749",
     "v2/design/MeshRepeater2_Logic/fp-lib-table": "171b2bbb3fe5852d6777efc914cd42ec7939276e17cd6028dc151abd75600aeb",
-    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cdf605925ef0563b117d43266b5a4df29be6eb9e96967b089b841109b6fa4189",
+    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cda940ee75c5fd893f60d82f571eecb98e096ac2f97de0e5c9e6fa1ad8302fd4",
     "v2/design/MeshRepeater2_Logic/Meshcore.kicad_sym": "ad28b9cb641d3c7dd82e5880e678eb834fa577991ed7e45d8c2dcaaf6c53f699",
-    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pcb": "935860417efbabe50d9e7fed09c9e3ac01d739e80921fbb498e8877676aba8a4",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pcb": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pro": "81c89780c7b6b28f7cc593de504cfa628e3be76e332baac1d168a309b145588f",
-    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "d308149818a98d6b71c156aa2a44bfd7da180bf6264dd6667040f3760acb2f9f",
-    "v2/design/MeshRepeater2_Logic/model.json": "b6fd88745ba01e98c19e36dd42d952c4655af801e516cbe96336a208b2126f63",
-    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "a61e6f4fc64c3ff8647b33101df9dbb7aae4622aaba82b6e077540221cf5e105",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "073770664ac6f4d5001656c11ad1ff2c7a8563e2dbe2f8e0af9c42cb77a92652",
+    "v2/design/MeshRepeater2_Logic/model.json": "64ebbf49ed1123068b727b7e7e82308d558ce92a2e7cd793ce3e1ff6698817ba",
+    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "2c2da52d9ab00c21353bac8411722a257aa997d7752ad8558465a0912bd98126",
     "v2/design/MeshRepeater2_Logic/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "5e598bdd2fc1e23d36b469003bda7591f2fac698b40eef9c6e7940764b211bc5",
-    "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "c55a8bf9d29a2d446bb03be3b4eac27a55a120c3c0057fbd640215743384638d",
-    "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "13650ad48b6db5a508e089cda802fcb503d834cfe126e27e24e680c7164f6fad",
+    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "e850c878375bb0f90a5b30c99319b6d4f209702a5c29a43f520e1fcfc2249b2e",
+    "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "753e3a3c0215d70d369d789cab51799e0642ae5f2c38920cfe1f4d08dc0f5bc8",
+    "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "aa7caacb2c63193c80ce959e2ef39d4c96890accf3cde614ccece4f238c9bdce",
     "v2/design/MeshRepeater2_Power/fp-lib-table": "171b2bbb3fe5852d6777efc914cd42ec7939276e17cd6028dc151abd75600aeb",
-    "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": "7119b8b208a0eaaa54819044237175a30fe766a8b272c11ce313da7c528176cb",
-    "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": "3bbdaa548fc828db73e43d19629d8eefae216f0cc3b73867ce169ab8b936d8e8",
+    "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": "49fc32851654b9b15582ed0bf2f3d06ef13becf042e87d7a5d985ccaf4e6d628",
+    "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": "d1824f8d8469dc0cca0ac65bf9f9d7c0331528ce6ead5e87c5de220ec375767e",
     "v2/design/MeshRepeater2_Power/Meshcore.kicad_sym": "2ad8b351c2560008a96639771e8f8bd6e2e47bcea14fab5304b9aba5095ac903",
-    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pcb": "50df8529b4b8939cd6d75f66b0da8f5f9725dbb194023157c291fb6fd932c995",
-    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pro": "6506479df702c50b2b2a16d6496fcc7cf686c54e6eab06552a8c77d419cdb379",
-    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": "fbe811311ae5b5c7fa7ce19ba8b3f0cc8882cae753b7c59e475dc49c4ea88e17",
-    "v2/design/MeshRepeater2_Power/model.json": "118443bd34e6cb243d513efc1d2ad297a1d31a3424fcf68aea39220d64fd993c",
+    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pcb": "ad46433c7597ca96d42a6b1daf29a19e3b2a1aa4ef645e37f321cbe1ccfbb11a",
+    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pro": "1636a5d25739cb9333e749735ecd56b54ea4e704ea0283fe3f85fa5177a5f10b",
+    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": "4b193b0546a6c9fcdae4ac1ede99c2c0fccd0ee4136d2a0f723f1249319c699d",
+    "v2/design/MeshRepeater2_Power/model.json": "250891ab441a93cc8deac12e54449a7602fe30597d07e1316c0957a117b92f70",
     "v2/design/MeshRepeater2_Power/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": "89c737fddb12c927144f44d460a04fc277b47ca4aa26b4ad48e548c3e2b91c29",
-    "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pcb": "97145afe5c78e68c451fa44a865fe25efb9fe9d9d63f150eaa3fe29927ecb2ed"
+    "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": "68c43fd68d7a8b8e7eb4bec475445e83e629ffd3da092796a0ed3e4ad7203f17",
+    "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pcb": "8f7a013d0de4de1febcd16378dd3d02488d17276acca1ffff029464166e7d6f6"
   },
   "configuration_sha256": {
-    "project.json": "2d93392134c62090f35a545fd9d2024e574c97f6309522c5cfb39123099d1ef5",
-    "shared/variants.json": "613ad0c51151fb8e7d084b62813d2b1f00fbec0da3fb58ab32a7674b0fe74ac2"
+    "project.json": "ae9a9f90ab13a18535ab9b40ee4ed9606477f3775e06e80d8b4ba10fb854a20a",
+    "shared/variants.json": "f05c7ee3616ff9d1c7ce586d497d73a0982ba30d1da486ff8c5676649d3b0c42"
   },
   "commands": [
     {
@@ -261,8 +261,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\COMMON.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v2.11\\shared\\schematic\\MeshRepeater.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\COMMON.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\shared\\schematic\\MeshRepeater.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",
@@ -277,11 +277,11 @@
         "--severity-all",
         "--exit-code-violations",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\COMMON_erc.json",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v2.11\\shared\\schematic\\MeshRepeater.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\COMMON_erc.json",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\shared\\schematic\\MeshRepeater.kicad_sch"
       ],
       "returncode": 0,
-      "stdout": "Найдено 0 нарушений\nОтчёт ERC сохранен в C:/Users/Alksndr/Desktop/codex/Meshcore/output/nexus-chemistry-fix/main/v2/audit/current/circuit/COMMON_erc.json\n",
+      "stdout": "Найдено 0 нарушений\nОтчёт ERC сохранен в C:/Users/Alksndr/Desktop/codex/Meshcore/output/tps63802-revision/final-build-trim/v2/audit/current/circuit/COMMON_erc.json\n",
       "stderr": ""
     },
     {
@@ -292,8 +292,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\v2_POWER.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v2.11\\v2\\design\\MeshRepeater2_Power\\MeshRepeater2_Power.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\v2_POWER.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\v2\\design\\MeshRepeater2_Power\\MeshRepeater2_Power.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",
@@ -307,8 +307,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v2\\audit\\current\\circuit\\v2_LOGIC.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v2.11\\v2\\design\\MeshRepeater2_Logic\\MeshRepeater2_Logic.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v2\\audit\\current\\circuit\\v2_LOGIC.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\v2\\design\\MeshRepeater2_Logic\\MeshRepeater2_Logic.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",

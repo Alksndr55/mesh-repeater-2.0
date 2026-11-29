@@ -2,12 +2,12 @@
   "status": "PASS",
   "format": "GenCAD 1.4",
   "units": "THOU",
-  "pcb_sha256": "935860417efbabe50d9e7fed09c9e3ac01d739e80921fbb498e8877676aba8a4",
-  "cad_sha256": "e2a54d5e43733048a9d8768e2977f9ef6e573a27afd2e6a8e9b14f9ce959f88c",
-  "native_export_sha256": "f7d6130723fdc3da72150edaf049e511db2c3a423da276c022bdc887a7adfa50",
+  "pcb_sha256": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
+  "cad_sha256": "2862ab27fb497ca07cf078b5c43a18504e4e6bdd8807f48be8b3f1827decd1b3",
+  "native_export_sha256": "0282c91c0f8f8ebab9b9207b58536403b6ba5971bd86559bffb2f81362a357ff",
   "pcb_file": "MeshRepeater2_Logic.kicad_pcb",
-  "cad_file": "Mesh_Repeater_v2.11_LOGIC_LTO_2S.cad",
-  "revision": "v2.11",
+  "cad_file": "Mesh_Repeater_v2.12_LOGIC_LTO_2S.cad",
+  "revision": "v2.12",
   "kicad_version": "10.0.7",
   "removed_non_copper_pads": 0,
   "repaired_padstacks": 4,
@@ -93,7 +93,7 @@
     "U7": "SN74LVC2G125"
   },
   "assembly_variant": "LTO_2S",
-  "model_sha256": "b6fd88745ba01e98c19e36dd42d952c4655af801e516cbe96336a208b2126f63",
+  "model_sha256": "64ebbf49ed1123068b727b7e7e82308d558ce92a2e7cd793ce3e1ff6698817ba",
   "model_file": "model.json",
   "component_fitted": {
     "BT1": true,
@@ -217,6 +217,6 @@
   "model_unchanged": true,
   "validation_scope": "Native PCB/file comparison only; this build does not claim a GUI check.",
   "product": "v2",
-  "version": "v2.11",
+  "version": "v2.12",
   "board": "LOGIC"
 }

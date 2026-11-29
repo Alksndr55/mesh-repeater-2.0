@@ -1,17 +1,17 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "c65d2098bcae96ad45b59c37af4efd67d48b3fab35c29ec55892483b45cca543",
-  "pdf_sha256": "68abb9732c4fd4f41e8e094822dc61cc20bf50e3e14605b6f7898afa914a95ca",
+  "native_pdf_sha256": "008ec3196a761e1308db19e36a3d82af1778e6cb51f4d0ff5368fb9207784cfb",
+  "pdf_sha256": "d313f09f48c252b293d9d218e73bf52fa658341170f274b98dd1b19c3a568819",
   "schematic_sha256": {
-    "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "c55a8bf9d29a2d446bb03be3b4eac27a55a120c3c0057fbd640215743384638d",
-    "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "13650ad48b6db5a508e089cda802fcb503d834cfe126e27e24e680c7164f6fad",
-    "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": "7119b8b208a0eaaa54819044237175a30fe766a8b272c11ce313da7c528176cb",
-    "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": "3bbdaa548fc828db73e43d19629d8eefae216f0cc3b73867ce169ab8b936d8e8",
-    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": "fbe811311ae5b5c7fa7ce19ba8b3f0cc8882cae753b7c59e475dc49c4ea88e17",
-    "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": "89c737fddb12c927144f44d460a04fc277b47ca4aa26b4ad48e548c3e2b91c29"
+    "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "753e3a3c0215d70d369d789cab51799e0642ae5f2c38920cfe1f4d08dc0f5bc8",
+    "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "aa7caacb2c63193c80ce959e2ef39d4c96890accf3cde614ccece4f238c9bdce",
+    "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": "49fc32851654b9b15582ed0bf2f3d06ef13becf042e87d7a5d985ccaf4e6d628",
+    "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": "d1824f8d8469dc0cca0ac65bf9f9d7c0331528ce6ead5e87c5de220ec375767e",
+    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": "4b193b0546a6c9fcdae4ac1ede99c2c0fccd0ee4136d2a0f723f1249319c699d",
+    "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": "68c43fd68d7a8b8e7eb4bec475445e83e629ffd3da092796a0ed3e4ad7203f17"
   },
-  "components": 105,
+  "components": 108,
   "pages": 6,
   "body_regions": {
     "1": [
@@ -681,19 +681,6 @@
         ]
       },
       {
-        "reference": "C53",
-        "body_pdf": [
-          132.48000000000002,
-          711.9359999999999,
-          148.32000000000002,
-          727.0559999999999
-        ],
-        "label_pdf": [
-          151.1552126016,
-          720.3645354312
-        ]
-      },
-      {
         "reference": "C13",
         "body_pdf": [
           132.48000000000002,
@@ -717,6 +704,58 @@
         "label_pdf": [
           395.9552126016,
           547.5645354311999
+        ]
+      },
+      {
+        "reference": "C67",
+        "body_pdf": [
+          496.08000000000004,
+          711.9359999999999,
+          511.92000000000013,
+          727.0559999999999
+        ],
+        "label_pdf": [
+          514.7552126016,
+          720.3645354312
+        ]
+      },
+      {
+        "reference": "C68",
+        "body_pdf": [
+          568.08,
+          711.9359999999999,
+          583.9200000000001,
+          727.0559999999999
+        ],
+        "label_pdf": [
+          586.7552126016,
+          720.3645354312
+        ]
+      },
+      {
+        "reference": "R75",
+        "body_pdf": [
+          648.3600000000001,
+          722.736,
+          654.84,
+          737.856
+        ],
+        "label_pdf": [
+          662.3552126016,
+          731.1645354312
+        ]
+      },
+      {
+        "reference": "R76",
+        "body_pdf": [
+          720.3600000000001,
+          722.736,
+          726.8400000000001,
+          737.856
+        ],
+        "label_pdf": [
+          734.3552126016,
+          731.1645354312
         ]
       }
     ],
@@ -1396,7 +1435,7 @@
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "aba3876bca1ea370b9dda2625bfafe22fa9d6fb95efac741735d89333aa458c6",
+      "render_sha256": "828e878b0e0a1d97746e1bbd28bfabf15f75e40c1a848386ff79bfaf0acfe638",
       "body_targets": [
         {
           "reference": "C1",
@@ -1577,7 +1616,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "cc98cbeac084e7fa36cc74753f7b3872c87ecd5e861ca14cd61b4e990e68f6b1",
+      "render_sha256": "1ad5fd34644c4c11c7f325520a7a0b17eb7b5347ef6e31ccca95b7d85194fc00",
       "body_targets": [
         {
           "reference": "C12",
@@ -1616,12 +1655,6 @@
           "reference_search_hits": 2
         },
         {
-          "reference": "C53",
-          "body_hit_samples": 15,
-          "samples": 15,
-          "reference_search_hits": 2
-        },
-        {
           "reference": "C54",
           "body_hit_samples": 15,
           "samples": 15,
@@ -1629,6 +1662,18 @@
         },
         {
           "reference": "C55",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C67",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C68",
           "body_hit_samples": 15,
           "samples": 15,
           "reference_search_hits": 2
@@ -1700,6 +1745,18 @@
           "reference_search_hits": 2
         },
         {
+          "reference": "R75",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R76",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
           "reference": "TP1",
           "body_hit_samples": 15,
           "samples": 15,
@@ -1734,7 +1791,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "3fbe95fec1d0c041dfc7c3e13cfc036bb80281809aea5f7f22d25e8c2da976cb",
+      "render_sha256": "493d627d83385df20f624c8937eabbcd1ca0290c79ef49ec2212af3d46a8d1ae",
       "body_targets": [
         {
           "reference": "C58",
@@ -1819,7 +1876,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "c46532f7598f4350f70264778430c6cc4081f9fa48771d67d456e755fff51036",
+      "render_sha256": "91215046a11140d5483bbfe5efc759a3ac51525dee523e737a390c91e8a60fe5",
       "body_targets": [
         {
           "reference": "C60",
@@ -1970,7 +2027,7 @@
     {
       "page": 5,
       "render_144dpi_identical": true,
-      "render_sha256": "8215c44bc0feb1f9a6900685889c4f2d0898f34613ee008dc30d87ec4952dcfa",
+      "render_sha256": "face3c2586c223b9d1ad087af00239b656e155afd306896dcc63509d1f7b08da",
       "body_targets": [
         {
           "reference": "C63",
@@ -2019,7 +2076,7 @@
     {
       "page": 6,
       "render_144dpi_identical": true,
-      "render_sha256": "1a0c45cdd5ab0120eac5102773f6e167d520ae5c3c788a5ca655b5bc7c05ca83",
+      "render_sha256": "9f0882d44264c05557da875300c24aa86a711d0804b8ab1b6f927ccce3558364",
       "body_targets": [
         {
           "reference": "H1",
@@ -2087,36 +2144,38 @@
     "2": [
       "L2",
       "L1",
-      "C12",
-      "C52",
-      "C53",
-      "C54",
-      "C55",
-      "J11",
-      "NT2",
-      "C15",
-      "C16",
-      "C14",
-      "J11",
-      "NT2",
       "R15",
       "R16",
       "L3",
       "C14",
       "R15",
       "R16",
+      "R55",
+      "L3",
+      "C14",
+      "R55",
+      "C15",
+      "C16",
+      "J11",
+      "NT2",
+      "C12",
+      "C52",
+      "C14",
+      "C54",
+      "C55",
+      "C67",
+      "C68",
+      "C14",
       "L3",
       "L4",
       "R40",
       "R41",
-      "R55",
-      "L3",
-      "C14",
-      "R55",
+      "J11",
+      "NT2",
+      "C13",
       "U2",
       "L2",
-      "L1",
-      "C13"
+      "L1"
     ],
     "3": [
       "J12",
@@ -2176,16 +2235,16 @@
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
   "projected_schematic_sha256": {
-    "BatteryMonitor.kicad_sch": "fad2fdc4733b8cc443b56bcf8c67e69a328f7add0cb532fc2f12b86cbcff2369",
-    "Converter.kicad_sch": "d62ce3b1dabce70abbe08a7f4a30565e28b2151528c8dedffab1a95c693fd8c2",
-    "Interconnect.kicad_sch": "13b855b55cbbb05c00a0c38cc7cfda817b99a551c53c9862113e879617cf8234",
-    "LTO_Balancer.kicad_sch": "abc388b692aa63b315ca6b6310580327364193a6cda977a01303066695d861d5",
-    "MeshRepeater2_Power.kicad_sch": "f4c89b8f0c1c0b30bccfed72c899b5204141df02e69180c5da0ba1fe119139e9",
-    "Thermal.kicad_sch": "3e1747e7061bb5b07edb6c897f9e0ca6a5d4dc50ab37b3b23b12a6a4b5c9cd8b"
+    "BatteryMonitor.kicad_sch": "4d7f1c04652edbcdc77abd7f8b67ce6a7cf72452469e78c43787a15e38fa188c",
+    "Converter.kicad_sch": "c51283c0806c864f56b96e82b36dd917753edfa082e5bd20db26c2376f15114d",
+    "Interconnect.kicad_sch": "7a976a39dd19bbbe94de7001cba8c81f2f8cd1054b03c6a43e39bc5d76dfac48",
+    "LTO_Balancer.kicad_sch": "4c4b1914cf3393f3a12ae780506c6739729b6b074c550e3ff74ceec0fcf7b0cb",
+    "MeshRepeater2_Power.kicad_sch": "b229c01c6647a5006c9d3e78433ba0cf2d40e6d65ede4988c0c04117ab414251",
+    "Thermal.kicad_sch": "75b099f32bedd3c453104a19cbd03067e0c628e5b30bfaa9a5ab5f600d9a9f04"
   },
-  "bom_sha256": "b00c198e96d5e4c4df432f84c859eb12d8aa2fea0defdefa6de7ed56919def6c",
+  "bom_sha256": "4f3b68d852efe312bc26899b62abe6bf83bcfda580c02c92c7ccfb8beed8bb0d",
   "product": "v2",
-  "version": "v2.11",
+  "version": "v2.12",
   "board": "POWER",
   "assembly_variant": "NaIon_COLD"
 }

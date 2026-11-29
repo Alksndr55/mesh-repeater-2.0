@@ -4,11 +4,11 @@
 
 ### Плата LoRa-репитера для MeshCore и Meshtastic
 
-**v2.11 · POWER + LOGIC + SHIELD · 90 × 60 мм**
+**v2.12 · POWER + LOGIC + SHIELD · 90 × 60 мм**
 
 Солнечное питание · Na-ion 1S / LTO 2S · аппаратный watchdog
 
-[Скачать готовый комплект](https://github.com/Alksndr55/mesh-repeater-2.0/releases/download/v2.11/Mesh_Repeater_v2.11_KiCad.zip) · [Релиз v2.11](https://github.com/Alksndr55/mesh-repeater-2.0/releases/tag/v2.11) · [Одноплатная версия v1](https://github.com/Alksndr55/mesh-repeater)
+[Скачать готовый комплект](https://github.com/Alksndr55/mesh-repeater-2.0/releases/download/v2.12/Mesh_Repeater_v2.12_KiCad.zip) · [Релиз v2.12](https://github.com/Alksndr55/mesh-repeater-2.0/releases/tag/v2.12) · [Одноплатная версия v1](https://github.com/Alksndr55/mesh-repeater)
 
 <img src="media/v2.10-assembly-hero.png" alt="Mesh Repeater v2.10 в сборе: LOGIC, SHIELD и POWER на стойках" width="880">
 
@@ -113,7 +113,7 @@ Mesh Repeater v2 переносит электрическую часть вед
 
 ## С чего начать
 
-1. Скачайте **Mesh_Repeater_v2.11_KiCad.zip** из [релиза](https://github.com/Alksndr55/mesh-repeater-2.0/releases/tag/v2.11) и полностью распакуйте его.
+1. Скачайте **Mesh_Repeater_v2.12_KiCad.zip** из [релиза](https://github.com/Alksndr55/mesh-repeater-2.0/releases/tag/v2.12) и полностью распакуйте его.
 2. Для просмотра запустите файл для нужной химии в Windows; для редактирования откройте [POWER](v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pro), [LOGIC](v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pro) или [SHIELD](v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pro) в KiCad 10.
 3. Выберите вариант аккумулятора и собирайте комплект по [BOM](v2/bom/COMPONENT_BOM.csv), [общей инструкции](docs/ASSEMBLY_COMMON_RU.md) и [описанию механики](v2/docs/MECHANICS_RU.md).
 
@@ -121,12 +121,12 @@ Mesh Repeater v2 переносит электрическую часть вед
 
 ## Документация
 
-[Общая схема PDF](shared/output/pdf/MeshRepeater_schematic.pdf) · [Схема KiCad](shared/schematic/MeshRepeater.kicad_pro) · [Сборка v2](v2/docs/ASSEMBLY_RU.md) · [Аппаратные ограничения](docs/LIMITATIONS_RU.md) · [Изменения выпуска](https://github.com/Alksndr55/mesh-repeater-2.0/releases/tag/v2.11)
+[Общая схема PDF](shared/output/pdf/MeshRepeater_schematic.pdf) · [Схема KiCad](shared/schematic/MeshRepeater.kicad_pro) · [Сборка v2](v2/docs/ASSEMBLY_RU.md) · [Аппаратные ограничения](docs/LIMITATIONS_RU.md) · [Изменения выпуска](https://github.com/Alksndr55/mesh-repeater-2.0/releases/tag/v2.12)
 
 <details>
 <summary><strong>Статус проекта и проверки</strong></summary>
 
-Это предварительный инженерный выпуск. Для точных файлов v2.11 проверены общая схема, BOM, ERC/DRC, соответствие плат схеме и комплектность архива. Эти проверки не заменяют испытания собранного устройства: дальность связи, автономность, температурные режимы и эффективность экрана здесь не заявляются как измеренные характеристики.
+Это предварительный инженерный выпуск. Для точных файлов v2.12 проверены общая схема, BOM, ERC/DRC, соответствие плат схеме и комплектность архива. Эти проверки не заменяют испытания собранного устройства: дальность связи, автономность, температурные режимы и эффективность экрана здесь не заявляются как измеренные характеристики.
 
 [Отчёт проверок](v2/audit/current/checks.json) · [Экспорт CAD/PDF](v2/audit/current/exports.json) · [Манифест файлов](RELEASE_MANIFEST.json)
 

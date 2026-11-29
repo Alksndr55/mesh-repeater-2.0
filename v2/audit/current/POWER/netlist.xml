@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>C:\Users\Alksndr\Desktop\codex\Meshcore\output\nexus-chemistry-fix\source\Mesh_Repeater_v2.11\v2\design\MeshRepeater2_Power\MeshRepeater2_Power.kicad_sch</source>
-    <date>2026-11-29T16:56:27</date>
+    <source>C:\Users\Alksndr\Desktop\codex\Meshcore\output\tps63802-revision\v2\design\MeshRepeater2_Power\MeshRepeater2_Power.kicad_sch</source>
+    <date>2026-11-29T17:27:47</date>
     <tool>Eeschema 10.0.7</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>CN3722 / зарядка Na-ion и LTO</title>
         <company/>
-        <rev>v2.11</rev>
-        <date>2026-11-26</date>
+        <rev>v2.12</rev>
+        <date>2026-11-29</date>
         <source>MeshRepeater2_Power.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -26,8 +26,8 @@
       <title_block>
         <title>TPS63802 / питание и фильтр</title>
         <company/>
-        <rev>v2.11</rev>
-        <date>2026-11-26</date>
+        <rev>v2.12</rev>
+        <date>2026-11-29</date>
         <source>Converter.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -44,8 +44,8 @@
       <title_block>
         <title>LMV431A / LTO 2S опция</title>
         <company/>
-        <rev>v2.11</rev>
-        <date>2026-11-26</date>
+        <rev>v2.12</rev>
+        <date>2026-11-29</date>
         <source>LTO_Balancer.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -62,8 +62,8 @@
       <title_block>
         <title>LM393XK / холодный заряд Na-ion</title>
         <company/>
-        <rev>v2.11</rev>
-        <date>2026-11-26</date>
+        <rev>v2.12</rev>
+        <date>2026-11-29</date>
         <source>Thermal.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -80,8 +80,8 @@
       <title_block>
         <title>INA219 / батарея и ток</title>
         <company/>
-        <rev>v2.11</rev>
-        <date>2026-11-26</date>
+        <rev>v2.12</rev>
+        <date>2026-11-29</date>
         <source>BatteryMonitor.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -98,8 +98,8 @@
       <title_block>
         <title>Межплатное соединение / POWER ↔ LOGIC</title>
         <company/>
-        <rev>v2.11</rev>
-        <date>2026-11-26</date>
+        <rev>v2.12</rev>
+        <date>2026-11-29</date>
         <source>Interconnect.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -1684,45 +1684,45 @@ LTO:0R</field>
       </units>
     </comp>
     <comp ref="C12">
-      <value>10uF 16V X7R</value>
+      <value>22uF 25V X5R</value>
       <footprint>Meshcore:C_0805_2012Metric__V2_C12</footprint>
-      <description>Danomsk S4.6 approved substitution. Предлагается местный 16V Samsung, но Cin TPS63802 должен быть не менее 4µF эффективных при максимальном BAT=4,0V. Типовая кривая даёт около6,20µF; оценка с допуском/температурой около4,74µF. Это кандидат для квалификации, не гарантированное доказательство запаса.</description>
+      <description>TPS63802 local input capacitor, BAT_SYS to GND. 22 uF nominal, 0805.</description>
       <fields>
-        <field name="MPN">CL21B106KOQNNNE</field>
+        <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
         <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/</field>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">10uF 16V X7R</field>
-        <field name="Value_LTO_2S">10uF 16V X7R</field>
+        <field name="Value_NaIon">22uF 25V X5R</field>
+        <field name="Value_LTO_2S">22uF 25V X5R</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">10uF</field>
-        <field name="MPN_NaIon">CL21B106KOQNNNE</field>
-        <field name="MPN_LTO_2S">CL21B106KOQNNNE</field>
+        <field name="Nominal">22uF</field>
+        <field name="MPN_NaIon">CL21A226MAQNNNE</field>
+        <field name="MPN_LTO_2S">CL21A226MAQNNNE</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">10uF 16V X7R</field>
-        <field name="MPN_NaIon_NoCold">CL21B106KOQNNNE</field>
+        <field name="Value_NaIon_NoCold">22uF 25V X5R</field>
+        <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
         <field name="Footprint">Meshcore:C_0805_2012Metric__V2_C12</field>
         <field name="Datasheet"/>
-        <field name="Description">Danomsk S4.6 approved substitution. Предлагается местный 16V Samsung, но Cin TPS63802 должен быть не менее 4µF эффективных при максимальном BAT=4,0V. Типовая кривая даёт около6,20µF; оценка с допуском/температурой около4,74µF. Это кандидат для квалификации, не гарантированное доказательство запаса.</field>
+        <field name="Description">TPS63802 local input capacitor, BAT_SYS to GND. 22 uF nominal, 0805.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
-      <property name="MPN" value="CL21B106KOQNNNE"/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="10uF 16V X7R"/>
-      <property name="Value_LTO_2S" value="10uF 16V X7R"/>
+      <property name="Value_NaIon" value="22uF 25V X5R"/>
+      <property name="Value_LTO_2S" value="22uF 25V X5R"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="10uF"/>
-      <property name="MPN_NaIon" value="CL21B106KOQNNNE"/>
-      <property name="MPN_LTO_2S" value="CL21B106KOQNNNE"/>
+      <property name="Nominal" value="22uF"/>
+      <property name="MPN_NaIon" value="CL21A226MAQNNNE"/>
+      <property name="MPN_LTO_2S" value="CL21A226MAQNNNE"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="10uF 16V X7R"/>
-      <property name="MPN_NaIon_NoCold" value="CL21B106KOQNNNE"/>
+      <property name="Value_NaIon_NoCold" value="22uF 25V X5R"/>
+      <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
@@ -1963,45 +1963,45 @@ LTO:0R</field>
       </units>
     </comp>
     <comp ref="C52">
-      <value>10uF 16V X7R</value>
+      <value>22uF 25V X5R</value>
       <footprint>Meshcore:C_0805_2012Metric__V2_C52</footprint>
-      <description>Second populated10uF16V0805 local input bypass, exactsamepartasC12. C53 remains DNP reserve. DC-bias engineering budget; qualify actual capacitance.</description>
+      <description>TPS63802 local input capacitor, BAT_SYS to GND. 22 uF nominal, 0805.</description>
       <fields>
-        <field name="MPN">CL21B106KOQNNNE</field>
+        <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
         <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/</field>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">10uF 16V X7R</field>
-        <field name="Value_LTO_2S">10uF 16V X7R</field>
+        <field name="Value_NaIon">22uF 25V X5R</field>
+        <field name="Value_LTO_2S">22uF 25V X5R</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">10uF</field>
-        <field name="MPN_NaIon">CL21B106KOQNNNE</field>
-        <field name="MPN_LTO_2S">CL21B106KOQNNNE</field>
+        <field name="Nominal">22uF</field>
+        <field name="MPN_NaIon">CL21A226MAQNNNE</field>
+        <field name="MPN_LTO_2S">CL21A226MAQNNNE</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">10uF 16V X7R</field>
-        <field name="MPN_NaIon_NoCold">CL21B106KOQNNNE</field>
+        <field name="Value_NaIon_NoCold">22uF 25V X5R</field>
+        <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
         <field name="Footprint">Meshcore:C_0805_2012Metric__V2_C52</field>
         <field name="Datasheet"/>
-        <field name="Description">Second populated10uF16V0805 local input bypass, exactsamepartasC12. C53 remains DNP reserve. DC-bias engineering budget; qualify actual capacitance.</field>
+        <field name="Description">TPS63802 local input capacitor, BAT_SYS to GND. 22 uF nominal, 0805.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
-      <property name="MPN" value="CL21B106KOQNNNE"/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="10uF 16V X7R"/>
-      <property name="Value_LTO_2S" value="10uF 16V X7R"/>
+      <property name="Value_NaIon" value="22uF 25V X5R"/>
+      <property name="Value_LTO_2S" value="22uF 25V X5R"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="10uF"/>
-      <property name="MPN_NaIon" value="CL21B106KOQNNNE"/>
-      <property name="MPN_LTO_2S" value="CL21B106KOQNNNE"/>
+      <property name="Nominal" value="22uF"/>
+      <property name="MPN_NaIon" value="CL21A226MAQNNNE"/>
+      <property name="MPN_LTO_2S" value="CL21A226MAQNNNE"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="10uF 16V X7R"/>
-      <property name="MPN_NaIon_NoCold" value="CL21B106KOQNNNE"/>
+      <property name="Value_NaIon_NoCold" value="22uF 25V X5R"/>
+      <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
@@ -2015,99 +2015,46 @@ LTO:0R</field>
         </unit>
       </units>
     </comp>
-    <comp ref="C53">
-      <value>DNP</value>
-      <footprint>Meshcore:C_1206_3216Metric__V2_C53</footprint>
-      <description>DNP reserve 1206 capacitor site directly in parallel with C12, BAT to GND. Capacitance and MPN are not selected; populate only after TPS63802 input transient qualification.</description>
-      <fields>
-        <field name="MPN"/>
-        <field name="LCSC"/>
-        <field name="Vendor"/>
-        <field name="Vendor URL"/>
-        <field name="Fit_NaIon">no</field>
-        <field name="Fit_LTO_2S">no</field>
-        <field name="Value_NaIon">DNP</field>
-        <field name="Value_LTO_2S">DNP</field>
-        <field name="Assembly">Na-ion: DNP; LTO 2S: DNP</field>
-        <field name="Nominal"/>
-        <field name="MPN_NaIon"/>
-        <field name="MPN_LTO_2S"/>
-        <field name="Fit_NaIon_NoCold">no</field>
-        <field name="Value_NaIon_NoCold">DNP</field>
-        <field name="MPN_NaIon_NoCold"/>
-        <field name="Footprint">Meshcore:C_1206_3216Metric__V2_C53</field>
-        <field name="Datasheet"/>
-        <field name="Description">DNP reserve 1206 capacitor site directly in parallel with C12, BAT to GND. Capacitance and MPN are not selected; populate only after TPS63802 input transient qualification.</field>
-      </fields>
-      <libsource lib="Meshcore" part="C_V" description=""/>
-      <property name="MPN" value=""/>
-      <property name="LCSC" value=""/>
-      <property name="Vendor" value=""/>
-      <property name="Vendor URL" value=""/>
-      <property name="Fit_NaIon" value="no"/>
-      <property name="Fit_LTO_2S" value="no"/>
-      <property name="Value_NaIon" value="DNP"/>
-      <property name="Value_LTO_2S" value="DNP"/>
-      <property name="Assembly" value="Na-ion: DNP; LTO 2S: DNP"/>
-      <property name="Nominal" value=""/>
-      <property name="MPN_NaIon" value=""/>
-      <property name="MPN_LTO_2S" value=""/>
-      <property name="Fit_NaIon_NoCold" value="no"/>
-      <property name="Value_NaIon_NoCold" value="DNP"/>
-      <property name="MPN_NaIon_NoCold" value=""/>
-      <property name="Sheetname" value="2. Converter"/>
-      <property name="Sheetfile" value="Converter.kicad_sch"/>
-      <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
-      <tstamps>dddfe6bf-27d3-5b41-babd-4691b32d4f2b</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="C54">
-      <value>DNP</value>
-      <footprint>Meshcore:C_1206_3216Metric__V2_C54</footprint>
-      <description>DNP reserve 1206 capacitor site directly in parallel with C14, SYS_PRE to GND before L3. Capacitance and MPN are not selected; populate only after TPS63802 output stability qualification.</description>
+      <value>22uF 25V X5R / DNP</value>
+      <footprint>Meshcore:C_0805_2012Metric</footprint>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
       <fields>
-        <field name="MPN"/>
+        <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
-        <field name="Vendor"/>
-        <field name="Vendor URL"/>
+        <field name="Vendor">Danomsk</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/</field>
         <field name="Fit_NaIon">no</field>
         <field name="Fit_LTO_2S">no</field>
-        <field name="Value_NaIon">DNP</field>
-        <field name="Value_LTO_2S">DNP</field>
+        <field name="Value_NaIon">22uF 25V X5R / DNP</field>
+        <field name="Value_LTO_2S">22uF 25V X5R / DNP</field>
         <field name="Assembly">Na-ion: DNP; LTO 2S: DNP</field>
-        <field name="Nominal"/>
-        <field name="MPN_NaIon"/>
-        <field name="MPN_LTO_2S"/>
+        <field name="Nominal">22uF</field>
+        <field name="MPN_NaIon">CL21A226MAQNNNE</field>
+        <field name="MPN_LTO_2S">CL21A226MAQNNNE</field>
         <field name="Fit_NaIon_NoCold">no</field>
-        <field name="Value_NaIon_NoCold">DNP</field>
-        <field name="MPN_NaIon_NoCold"/>
-        <field name="Footprint">Meshcore:C_1206_3216Metric__V2_C54</field>
+        <field name="Value_NaIon_NoCold">22uF 25V X5R / DNP</field>
+        <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
+        <field name="Footprint">Meshcore:C_0805_2012Metric</field>
         <field name="Datasheet"/>
-        <field name="Description">DNP reserve 1206 capacitor site directly in parallel with C14, SYS_PRE to GND before L3. Capacitance and MPN are not selected; populate only after TPS63802 output stability qualification.</field>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
-      <property name="MPN" value=""/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
       <property name="LCSC" value=""/>
-      <property name="Vendor" value=""/>
-      <property name="Vendor URL" value=""/>
+      <property name="Vendor" value="Danomsk"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"/>
       <property name="Fit_NaIon" value="no"/>
       <property name="Fit_LTO_2S" value="no"/>
-      <property name="Value_NaIon" value="DNP"/>
-      <property name="Value_LTO_2S" value="DNP"/>
+      <property name="Value_NaIon" value="22uF 25V X5R / DNP"/>
+      <property name="Value_LTO_2S" value="22uF 25V X5R / DNP"/>
       <property name="Assembly" value="Na-ion: DNP; LTO 2S: DNP"/>
-      <property name="Nominal" value=""/>
-      <property name="MPN_NaIon" value=""/>
-      <property name="MPN_LTO_2S" value=""/>
+      <property name="Nominal" value="22uF"/>
+      <property name="MPN_NaIon" value="CL21A226MAQNNNE"/>
+      <property name="MPN_LTO_2S" value="CL21A226MAQNNNE"/>
       <property name="Fit_NaIon_NoCold" value="no"/>
-      <property name="Value_NaIon_NoCold" value="DNP"/>
-      <property name="MPN_NaIon_NoCold" value=""/>
+      <property name="Value_NaIon_NoCold" value="22uF 25V X5R / DNP"/>
+      <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
@@ -2122,49 +2069,155 @@ LTO:0R</field>
       </units>
     </comp>
     <comp ref="C55">
-      <value>DNP</value>
-      <footprint>Meshcore:C_1206_3216Metric__V2_C55</footprint>
-      <description>DNP reserve 1206 capacitor site directly in parallel with C14, SYS_PRE to GND before L3. Capacitance and MPN are not selected; populate only after TPS63802 output stability qualification.</description>
+      <value>22uF 25V X5R / DNP</value>
+      <footprint>Meshcore:C_0805_2012Metric</footprint>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
       <fields>
-        <field name="MPN"/>
+        <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
-        <field name="Vendor"/>
-        <field name="Vendor URL"/>
+        <field name="Vendor">Danomsk</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/</field>
         <field name="Fit_NaIon">no</field>
         <field name="Fit_LTO_2S">no</field>
-        <field name="Value_NaIon">DNP</field>
-        <field name="Value_LTO_2S">DNP</field>
+        <field name="Value_NaIon">22uF 25V X5R / DNP</field>
+        <field name="Value_LTO_2S">22uF 25V X5R / DNP</field>
         <field name="Assembly">Na-ion: DNP; LTO 2S: DNP</field>
-        <field name="Nominal"/>
-        <field name="MPN_NaIon"/>
-        <field name="MPN_LTO_2S"/>
+        <field name="Nominal">22uF</field>
+        <field name="MPN_NaIon">CL21A226MAQNNNE</field>
+        <field name="MPN_LTO_2S">CL21A226MAQNNNE</field>
         <field name="Fit_NaIon_NoCold">no</field>
-        <field name="Value_NaIon_NoCold">DNP</field>
-        <field name="MPN_NaIon_NoCold"/>
-        <field name="Footprint">Meshcore:C_1206_3216Metric__V2_C55</field>
+        <field name="Value_NaIon_NoCold">22uF 25V X5R / DNP</field>
+        <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
+        <field name="Footprint">Meshcore:C_0805_2012Metric</field>
         <field name="Datasheet"/>
-        <field name="Description">DNP reserve 1206 capacitor site directly in parallel with C14, SYS_PRE to GND before L3. Capacitance and MPN are not selected; populate only after TPS63802 output stability qualification.</field>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
-      <property name="MPN" value=""/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
       <property name="LCSC" value=""/>
-      <property name="Vendor" value=""/>
-      <property name="Vendor URL" value=""/>
+      <property name="Vendor" value="Danomsk"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"/>
       <property name="Fit_NaIon" value="no"/>
       <property name="Fit_LTO_2S" value="no"/>
-      <property name="Value_NaIon" value="DNP"/>
-      <property name="Value_LTO_2S" value="DNP"/>
+      <property name="Value_NaIon" value="22uF 25V X5R / DNP"/>
+      <property name="Value_LTO_2S" value="22uF 25V X5R / DNP"/>
       <property name="Assembly" value="Na-ion: DNP; LTO 2S: DNP"/>
-      <property name="Nominal" value=""/>
-      <property name="MPN_NaIon" value=""/>
-      <property name="MPN_LTO_2S" value=""/>
+      <property name="Nominal" value="22uF"/>
+      <property name="MPN_NaIon" value="CL21A226MAQNNNE"/>
+      <property name="MPN_LTO_2S" value="CL21A226MAQNNNE"/>
       <property name="Fit_NaIon_NoCold" value="no"/>
-      <property name="Value_NaIon_NoCold" value="DNP"/>
-      <property name="MPN_NaIon_NoCold" value=""/>
+      <property name="Value_NaIon_NoCold" value="22uF 25V X5R / DNP"/>
+      <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
       <tstamps>3fa66b47-659e-5181-93c5-a5d3c521f1f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C67">
+      <value>22uF 25V X5R / DNP</value>
+      <footprint>Meshcore:C_0805_2012Metric</footprint>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
+      <fields>
+        <field name="MPN">CL21A226MAQNNNE</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Danomsk</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/</field>
+        <field name="Fit_NaIon">no</field>
+        <field name="Fit_LTO_2S">no</field>
+        <field name="Value_NaIon">22uF 25V X5R / DNP</field>
+        <field name="Value_LTO_2S">22uF 25V X5R / DNP</field>
+        <field name="Assembly">Na-ion: DNP; LTO 2S: DNP</field>
+        <field name="Nominal">22uF</field>
+        <field name="MPN_NaIon">CL21A226MAQNNNE</field>
+        <field name="MPN_LTO_2S">CL21A226MAQNNNE</field>
+        <field name="Fit_NaIon_NoCold">no</field>
+        <field name="Value_NaIon_NoCold">22uF 25V X5R / DNP</field>
+        <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
+        <field name="Footprint">Meshcore:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
+      </fields>
+      <libsource lib="Meshcore" part="C_V" description=""/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Danomsk"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"/>
+      <property name="Fit_NaIon" value="no"/>
+      <property name="Fit_LTO_2S" value="no"/>
+      <property name="Value_NaIon" value="22uF 25V X5R / DNP"/>
+      <property name="Value_LTO_2S" value="22uF 25V X5R / DNP"/>
+      <property name="Assembly" value="Na-ion: DNP; LTO 2S: DNP"/>
+      <property name="Nominal" value="22uF"/>
+      <property name="MPN_NaIon" value="CL21A226MAQNNNE"/>
+      <property name="MPN_LTO_2S" value="CL21A226MAQNNNE"/>
+      <property name="Fit_NaIon_NoCold" value="no"/>
+      <property name="Value_NaIon_NoCold" value="22uF 25V X5R / DNP"/>
+      <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
+      <tstamps>73f0c5ca-880c-4d47-a392-8dbf6985e2e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C68">
+      <value>22uF 25V X5R / DNP</value>
+      <footprint>Meshcore:C_0805_2012Metric</footprint>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
+      <fields>
+        <field name="MPN">CL21A226MAQNNNE</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Danomsk</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/</field>
+        <field name="Fit_NaIon">no</field>
+        <field name="Fit_LTO_2S">no</field>
+        <field name="Value_NaIon">22uF 25V X5R / DNP</field>
+        <field name="Value_LTO_2S">22uF 25V X5R / DNP</field>
+        <field name="Assembly">Na-ion: DNP; LTO 2S: DNP</field>
+        <field name="Nominal">22uF</field>
+        <field name="MPN_NaIon">CL21A226MAQNNNE</field>
+        <field name="MPN_LTO_2S">CL21A226MAQNNNE</field>
+        <field name="Fit_NaIon_NoCold">no</field>
+        <field name="Value_NaIon_NoCold">22uF 25V X5R / DNP</field>
+        <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
+        <field name="Footprint">Meshcore:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
+      </fields>
+      <libsource lib="Meshcore" part="C_V" description=""/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Danomsk"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"/>
+      <property name="Fit_NaIon" value="no"/>
+      <property name="Fit_LTO_2S" value="no"/>
+      <property name="Value_NaIon" value="22uF 25V X5R / DNP"/>
+      <property name="Value_LTO_2S" value="22uF 25V X5R / DNP"/>
+      <property name="Assembly" value="Na-ion: DNP; LTO 2S: DNP"/>
+      <property name="Nominal" value="22uF"/>
+      <property name="MPN_NaIon" value="CL21A226MAQNNNE"/>
+      <property name="MPN_LTO_2S" value="CL21A226MAQNNNE"/>
+      <property name="Fit_NaIon_NoCold" value="no"/>
+      <property name="Value_NaIon_NoCold" value="22uF 25V X5R / DNP"/>
+      <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
+      <tstamps>08dc88d8-7c6e-4951-b639-2f856d219201</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2753,6 +2806,112 @@ LTO:49.9k</field>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
       <tstamps>a69693cf-c678-5430-be20-8292b952a9c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R75">
+      <value>0R</value>
+      <footprint>Meshcore:R_0805_2012Metric__V2_R13</footprint>
+      <description>Series trim position in the upper divider leg. Start with 0 ohm.</description>
+      <fields>
+        <field name="MPN">RC0805FR-070RL</field>
+        <field name="LCSC"/>
+        <field name="Vendor"/>
+        <field name="Vendor URL"/>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Value_NaIon">0R</field>
+        <field name="Value_LTO_2S">0R</field>
+        <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
+        <field name="Nominal">0R</field>
+        <field name="MPN_NaIon">RC0805FR-070RL</field>
+        <field name="MPN_LTO_2S">RC0805FR-070RL</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_NaIon_NoCold">0R</field>
+        <field name="MPN_NaIon_NoCold">RC0805FR-070RL</field>
+        <field name="Footprint">Meshcore:R_0805_2012Metric__V2_R13</field>
+        <field name="Datasheet"/>
+        <field name="Description">Series trim position in the upper divider leg. Start with 0 ohm.</field>
+      </fields>
+      <libsource lib="Meshcore" part="R_V" description=""/>
+      <property name="MPN" value="RC0805FR-070RL"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value=""/>
+      <property name="Vendor URL" value=""/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Value_NaIon" value="0R"/>
+      <property name="Value_LTO_2S" value="0R"/>
+      <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
+      <property name="Nominal" value="0R"/>
+      <property name="MPN_NaIon" value="RC0805FR-070RL"/>
+      <property name="MPN_LTO_2S" value="RC0805FR-070RL"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="0R"/>
+      <property name="MPN_NaIon_NoCold" value="RC0805FR-070RL"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
+      <tstamps>7fc61f88-cf79-400c-878a-da6cdf92c9d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R76">
+      <value>0R</value>
+      <footprint>Meshcore:R_0805_2012Metric__V2_R15</footprint>
+      <description>Series trim position in the upper divider leg. Start with 0 ohm.</description>
+      <fields>
+        <field name="MPN">RC0805FR-070RL</field>
+        <field name="LCSC"/>
+        <field name="Vendor"/>
+        <field name="Vendor URL"/>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Value_NaIon">0R</field>
+        <field name="Value_LTO_2S">0R</field>
+        <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
+        <field name="Nominal">0R</field>
+        <field name="MPN_NaIon">RC0805FR-070RL</field>
+        <field name="MPN_LTO_2S">RC0805FR-070RL</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_NaIon_NoCold">0R</field>
+        <field name="MPN_NaIon_NoCold">RC0805FR-070RL</field>
+        <field name="Footprint">Meshcore:R_0805_2012Metric__V2_R15</field>
+        <field name="Datasheet"/>
+        <field name="Description">Series trim position in the upper divider leg. Start with 0 ohm.</field>
+      </fields>
+      <libsource lib="Meshcore" part="R_V" description=""/>
+      <property name="MPN" value="RC0805FR-070RL"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value=""/>
+      <property name="Vendor URL" value=""/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Value_NaIon" value="0R"/>
+      <property name="Value_LTO_2S" value="0R"/>
+      <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
+      <property name="Nominal" value="0R"/>
+      <property name="MPN_NaIon" value="RC0805FR-070RL"/>
+      <property name="MPN_LTO_2S" value="RC0805FR-070RL"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="0R"/>
+      <property name="MPN_NaIon_NoCold" value="RC0805FR-070RL"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <sheetpath names="/2. Converter/" tstamps="/c6347a5b-cf03-5861-98ac-e2c1a7088209/"/>
+      <tstamps>0887eb14-e170-433e-b11d-51c7e1949427</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -6208,64 +6367,74 @@ LTO:49.9k</field>
     </library>
   </libraries>
   <nets>
-    <net code="1" name="/2. Converter/EN_UV" class="Default">
+    <net code="1" name="/2. Converter/EN_TRIM" class="Default">
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R76" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/2. Converter/EN_UV" class="Default">
       <node ref="R15" pin="2" pintype="passive"/>
       <node ref="R16" pin="1" pintype="passive"/>
       <node ref="U2" pin="1" pinfunction="EN_1" pintype="input"/>
     </net>
-    <net code="2" name="/2. Converter/FB_SYS" class="Default">
+    <net code="3" name="/2. Converter/FB_SYS" class="Default">
       <node ref="R13" pin="2" pintype="passive"/>
       <node ref="R14" pin="1" pintype="passive"/>
       <node ref="U2" pin="4" pinfunction="FB_4" pintype="input"/>
     </net>
-    <net code="3" name="/2. Converter/FILTER_MID" class="Default">
+    <net code="4" name="/2. Converter/FB_TRIM" class="Default">
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R75" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/2. Converter/FILTER_MID" class="Default">
       <node ref="L3" pin="2" pintype="passive"/>
       <node ref="L4" pin="1" pintype="passive"/>
       <node ref="R40" pin="1" pintype="passive"/>
       <node ref="TP8" pin="1" pintype="passive"/>
     </net>
-    <net code="4" name="/2. Converter/LX1" class="Default">
+    <net code="6" name="/2. Converter/LX1" class="Default">
       <node ref="L2" pin="1" pintype="passive"/>
       <node ref="U2" pin="9" pinfunction="L1_9" pintype="passive"/>
     </net>
-    <net code="5" name="/2. Converter/LX2" class="Default">
+    <net code="7" name="/2. Converter/LX2" class="Default">
       <node ref="L2" pin="2" pintype="passive"/>
       <node ref="U2" pin="7" pinfunction="L2_7" pintype="passive"/>
     </net>
-    <net code="6" name="/2. Converter/SYS_LC_IN" class="Default">
+    <net code="8" name="/2. Converter/SYS_LC_IN" class="Default">
       <node ref="L3" pin="1" pintype="passive"/>
       <node ref="R55" pin="2" pintype="passive"/>
     </net>
-    <net code="7" name="/2. Converter/SYS_PRE" class="Default">
+    <net code="9" name="/2. Converter/SYS_PRE" class="Default">
       <node ref="C14" pin="1" pintype="passive"/>
       <node ref="C54" pin="1" pintype="passive"/>
       <node ref="C55" pin="1" pintype="passive"/>
-      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="C67" pin="1" pintype="passive"/>
+      <node ref="C68" pin="1" pintype="passive"/>
       <node ref="R55" pin="1" pintype="passive"/>
+      <node ref="R75" pin="1" pintype="passive"/>
       <node ref="TP3" pin="1" pintype="passive"/>
       <node ref="U2" pin="6" pinfunction="VOUT_6" pintype="power_out"/>
     </net>
-    <net code="8" name="/4. Thermal/CHG_G_ENABLE" class="Default">
+    <net code="10" name="/4. Thermal/CHG_G_ENABLE" class="Default">
       <node ref="Q5" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R66" pin="2" pintype="passive"/>
       <node ref="R67" pin="1" pintype="passive"/>
     </net>
-    <net code="9" name="/4. Thermal/CHG_HYST_MID" class="Default">
+    <net code="11" name="/4. Thermal/CHG_HYST_MID" class="Default">
       <node ref="R62" pin="2" pintype="passive"/>
       <node ref="R70" pin="1" pintype="passive"/>
     </net>
-    <net code="10" name="/4. Thermal/CHG_PULLDOWN" class="Default">
+    <net code="12" name="/4. Thermal/CHG_PULLDOWN" class="Default">
       <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R68" pin="2" pintype="passive"/>
     </net>
-    <net code="11" name="/4. Thermal/CHG_TSENSE" class="Default">
+    <net code="13" name="/4. Thermal/CHG_TSENSE" class="Default">
       <node ref="C61" pin="1" pintype="passive"/>
       <node ref="R59" pin="2" pintype="passive"/>
       <node ref="TH1" pin="1" pintype="passive"/>
       <node ref="U10" pin="2" pinfunction="-_A_2" pintype="input"/>
       <node ref="U10" pin="5" pinfunction="+_B_5" pintype="input"/>
     </net>
-    <net code="12" name="/4. Thermal/CHG_VREF" class="Default">
+    <net code="14" name="/4. Thermal/CHG_VREF" class="Default">
       <node ref="R57" pin="2" pintype="passive"/>
       <node ref="R59" pin="1" pintype="passive"/>
       <node ref="R60" pin="1" pintype="passive"/>
@@ -6273,22 +6442,22 @@ LTO:49.9k</field>
       <node ref="R64" pin="1" pintype="passive"/>
       <node ref="U11" pin="2" pinfunction="K_2" pintype="passive"/>
     </net>
-    <net code="13" name="/4. Thermal/CHG_VSHORT" class="Default">
+    <net code="15" name="/4. Thermal/CHG_VSHORT" class="Default">
       <node ref="R64" pin="2" pintype="passive"/>
       <node ref="R65" pin="1" pintype="passive"/>
       <node ref="U10" pin="6" pinfunction="-_B_6" pintype="input"/>
     </net>
-    <net code="14" name="/4. Thermal/CHG_VTH" class="Default">
+    <net code="16" name="/4. Thermal/CHG_VTH" class="Default">
       <node ref="R61" pin="1" pintype="passive"/>
       <node ref="R69" pin="2" pintype="passive"/>
       <node ref="R70" pin="2" pintype="passive"/>
       <node ref="U10" pin="3" pinfunction="+_A_3" pintype="input"/>
     </net>
-    <net code="15" name="/4. Thermal/CHG_VTH_UP" class="Default">
+    <net code="17" name="/4. Thermal/CHG_VTH_UP" class="Default">
       <node ref="R60" pin="2" pintype="passive"/>
       <node ref="R69" pin="1" pintype="passive"/>
     </net>
-    <net code="16" name="/4. Thermal/CHG_WARM" class="Default">
+    <net code="18" name="/4. Thermal/CHG_WARM" class="Default">
       <node ref="C62" pin="1" pintype="passive"/>
       <node ref="R62" pin="1" pintype="passive"/>
       <node ref="R63" pin="2" pintype="passive"/>
@@ -6296,27 +6465,26 @@ LTO:49.9k</field>
       <node ref="U10" pin="1" pinfunction="OUT_A_1" pintype="open_collector"/>
       <node ref="U10" pin="7" pinfunction="OUT_B_7" pintype="open_collector"/>
     </net>
-    <net code="17" name="/GATE" class="Default">
+    <net code="19" name="/GATE" class="Default">
       <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="U1" pin="16" pinfunction="DRV_16" pintype="output"/>
     </net>
-    <net code="18" name="BAT" class="Default">
+    <net code="20" name="BAT" class="Default">
       <node ref="J101" pin="9" pinfunction="BAT_9" pintype="passive"/>
       <node ref="J12" pin="1" pinfunction="PACK+_1" pintype="passive"/>
       <node ref="J8" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="R15" pin="1" pintype="passive"/>
       <node ref="R47" pin="1" pintype="passive"/>
       <node ref="R71" pin="2" pintype="passive"/>
       <node ref="R73" pin="1" pintype="passive"/>
+      <node ref="R76" pin="1" pintype="passive"/>
       <node ref="TP1" pin="1" pintype="passive"/>
     </net>
-    <net code="19" name="BAT_SYS" class="Default">
+    <net code="21" name="BAT_SYS" class="Default">
       <node ref="C12" pin="1" pintype="passive"/>
       <node ref="C13" pin="1" pintype="passive"/>
       <node ref="C30" pin="1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
       <node ref="C52" pin="1" pintype="passive"/>
-      <node ref="C53" pin="1" pintype="passive"/>
       <node ref="R1" pin="2" pintype="passive"/>
       <node ref="R3" pin="1" pintype="passive"/>
       <node ref="R71" pin="1" pintype="passive"/>
@@ -6324,25 +6492,25 @@ LTO:49.9k</field>
       <node ref="U1" pin="14" pinfunction="BAT_14" pintype="input"/>
       <node ref="U2" pin="10" pinfunction="VIN_10" pintype="power_in"/>
     </net>
-    <net code="20" name="CHG_CS_M" class="Default">
+    <net code="22" name="CHG_CS_M" class="Default">
       <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="Q7" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
       <node ref="R56" pin="2" pintype="passive"/>
     </net>
-    <net code="21" name="CHG_G_SHUNT" class="Default">
+    <net code="23" name="CHG_G_SHUNT" class="Default">
       <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q6" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q7" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R58" pin="2" pintype="passive"/>
       <node ref="R68" pin="1" pintype="passive"/>
     </net>
-    <net code="22" name="CHRG" class="Default">
+    <net code="24" name="CHRG" class="Default">
       <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="CHRG_4" pintype="open_collector"/>
     </net>
-    <net code="23" name="CS_P" class="Default">
+    <net code="25" name="CS_P" class="Default">
       <node ref="L1" pin="2" pintype="passive"/>
       <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
@@ -6351,16 +6519,16 @@ LTO:49.9k</field>
       <node ref="R58" pin="1" pintype="passive"/>
       <node ref="U1" pin="13" pinfunction="CSP_13" pintype="input"/>
     </net>
-    <net code="24" name="DONE" class="Default">
+    <net code="26" name="DONE" class="Default">
       <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="U1" pin="5" pinfunction="DONE_5" pintype="open_collector"/>
     </net>
-    <net code="25" name="FILTER_OUT" class="Default">
+    <net code="27" name="FILTER_OUT" class="Default">
       <node ref="J11" pin="1" pintype="passive"/>
       <node ref="L4" pin="2" pintype="passive"/>
       <node ref="R41" pin="1" pintype="passive"/>
     </net>
-    <net code="26" name="GND" class="Default">
+    <net code="28" name="GND" class="Default">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C12" pin="2" pintype="passive"/>
       <node ref="C13" pin="2" pintype="passive"/>
@@ -6371,7 +6539,6 @@ LTO:49.9k</field>
       <node ref="C4" pin="2" pintype="passive"/>
       <node ref="C5" pin="2" pintype="passive"/>
       <node ref="C52" pin="2" pintype="passive"/>
-      <node ref="C53" pin="2" pintype="passive"/>
       <node ref="C54" pin="2" pintype="passive"/>
       <node ref="C55" pin="2" pintype="passive"/>
       <node ref="C59" pin="2" pintype="passive"/>
@@ -6380,6 +6547,8 @@ LTO:49.9k</field>
       <node ref="C61" pin="2" pintype="passive"/>
       <node ref="C62" pin="2" pintype="passive"/>
       <node ref="C63" pin="2" pintype="passive"/>
+      <node ref="C67" pin="2" pintype="passive"/>
+      <node ref="C68" pin="2" pintype="passive"/>
       <node ref="C7" pin="2" pintype="passive"/>
       <node ref="C8" pin="2" pintype="passive"/>
       <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
@@ -6419,7 +6588,7 @@ LTO:49.9k</field>
       <node ref="U9" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="U9" pin="5" pinfunction="A_5" pintype="passive"/>
     </net>
-    <net code="27" name="LTO_MID" class="Default">
+    <net code="29" name="LTO_MID" class="Default">
       <node ref="C58" pin="2" pintype="passive"/>
       <node ref="J12" pin="2" pinfunction="MID_2" pintype="passive"/>
       <node ref="R50" pin="2" pintype="passive"/>
@@ -6427,126 +6596,126 @@ LTO:49.9k</field>
       <node ref="U8" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="U8" pin="5" pinfunction="A_5" pintype="passive"/>
     </net>
-    <net code="28" name="MODE" class="Default">
+    <net code="30" name="MODE" class="Default">
       <node ref="J101" pin="11" pinfunction="MODE_11" pintype="passive"/>
       <node ref="R17" pin="1" pintype="passive"/>
       <node ref="U2" pin="2" pinfunction="MODE_2" pintype="input"/>
     </net>
-    <net code="29" name="Net-(C6-Pad1)" class="Default">
+    <net code="31" name="Net-(C6-Pad1)" class="Default">
       <node ref="C6" pin="1" pintype="passive"/>
       <node ref="R6" pin="2" pintype="passive"/>
     </net>
-    <net code="30" name="Net-(C15-Pad1)" class="Default">
+    <net code="32" name="Net-(C15-Pad1)" class="Default">
       <node ref="C15" pin="1" pintype="passive"/>
       <node ref="R40" pin="2" pintype="passive"/>
     </net>
-    <net code="31" name="Net-(C16-Pad1)" class="Default">
+    <net code="33" name="Net-(C16-Pad1)" class="Default">
       <node ref="C16" pin="1" pintype="passive"/>
       <node ref="R41" pin="2" pintype="passive"/>
     </net>
-    <net code="32" name="Net-(D1-A)" class="Default">
+    <net code="34" name="Net-(D1-A)" class="Default">
       <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
     </net>
-    <net code="33" name="Net-(D1-K)" class="Default">
+    <net code="35" name="Net-(D1-K)" class="Default">
       <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="L1" pin="1" pintype="passive"/>
     </net>
-    <net code="34" name="Net-(D3-A)" class="Default">
+    <net code="36" name="Net-(D3-A)" class="Default">
       <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R10" pin="2" pintype="passive"/>
     </net>
-    <net code="35" name="Net-(D4-A)" class="Default">
+    <net code="37" name="Net-(D4-A)" class="Default">
       <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R11" pin="2" pintype="passive"/>
     </net>
-    <net code="36" name="Net-(R48-Pad2)" class="Default">
+    <net code="38" name="Net-(R48-Pad2)" class="Default">
       <node ref="R48" pin="2" pintype="passive"/>
       <node ref="R49" pin="1" pintype="passive"/>
     </net>
-    <net code="37" name="Net-(R52-Pad2)" class="Default">
+    <net code="39" name="Net-(R52-Pad2)" class="Default">
       <node ref="R52" pin="2" pintype="passive"/>
       <node ref="R53" pin="1" pintype="passive"/>
     </net>
-    <net code="38" name="Net-(U1-COM1)" class="Default">
+    <net code="40" name="Net-(U1-COM1)" class="Default">
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="R5" pin="1" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="COM1_8" pintype="passive"/>
     </net>
-    <net code="39" name="Net-(U1-COM2)" class="Default">
+    <net code="41" name="Net-(U1-COM2)" class="Default">
       <node ref="R6" pin="1" pintype="passive"/>
       <node ref="U1" pin="9" pinfunction="COM2_9" pintype="passive"/>
     </net>
-    <net code="40" name="Net-(U1-COM3)" class="Default">
+    <net code="42" name="Net-(U1-COM3)" class="Default">
       <node ref="C7" pin="1" pintype="passive"/>
       <node ref="U1" pin="11" pinfunction="COM3_11" pintype="passive"/>
     </net>
-    <net code="41" name="Net-(U1-FB)" class="Default">
+    <net code="43" name="Net-(U1-FB)" class="Default">
       <node ref="C30" pin="2" pintype="passive"/>
       <node ref="R3" pin="2" pintype="passive"/>
       <node ref="R4" pin="1" pintype="passive"/>
       <node ref="U1" pin="10" pinfunction="FB_10" pintype="input"/>
     </net>
-    <net code="42" name="Net-(U1-MPPT)" class="Default">
+    <net code="44" name="Net-(U1-MPPT)" class="Default">
       <node ref="R7" pin="2" pintype="passive"/>
       <node ref="R8" pin="1" pintype="passive"/>
       <node ref="U1" pin="7" pinfunction="MPPT_7" pintype="input"/>
     </net>
-    <net code="43" name="Net-(U1-TEMP)" class="Default">
+    <net code="45" name="Net-(U1-TEMP)" class="Default">
       <node ref="R9" pin="1" pintype="passive"/>
       <node ref="U1" pin="6" pinfunction="TEMP_6" pintype="input"/>
     </net>
-    <net code="44" name="Net-(U1-VG)" class="Default">
+    <net code="46" name="Net-(U1-VG)" class="Default">
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="VG_1" pintype="power_out"/>
     </net>
-    <net code="45" name="Net-(U8-K)" class="Default">
+    <net code="47" name="Net-(U8-K)" class="Default">
       <node ref="C58" pin="1" pintype="passive"/>
       <node ref="R47" pin="2" pintype="passive"/>
       <node ref="R48" pin="1" pintype="passive"/>
       <node ref="U8" pin="3" pinfunction="K_3" pintype="passive"/>
     </net>
-    <net code="46" name="Net-(U8-REF)" class="Default">
+    <net code="48" name="Net-(U8-REF)" class="Default">
       <node ref="R49" pin="2" pintype="passive"/>
       <node ref="R50" pin="1" pintype="passive"/>
       <node ref="U8" pin="4" pinfunction="REF_4" pintype="input"/>
     </net>
-    <net code="47" name="Net-(U9-K)" class="Default">
+    <net code="49" name="Net-(U9-K)" class="Default">
       <node ref="C59" pin="1" pintype="passive"/>
       <node ref="R51" pin="2" pintype="passive"/>
       <node ref="R52" pin="1" pintype="passive"/>
       <node ref="U9" pin="3" pinfunction="K_3" pintype="passive"/>
     </net>
-    <net code="48" name="Net-(U9-REF)" class="Default">
+    <net code="50" name="Net-(U9-REF)" class="Default">
       <node ref="R53" pin="2" pintype="passive"/>
       <node ref="R54" pin="1" pintype="passive"/>
       <node ref="U9" pin="4" pinfunction="REF_4" pintype="input"/>
     </net>
-    <net code="49" name="Net-(U12-IN+)" class="Default">
+    <net code="51" name="Net-(U12-IN+)" class="Default">
       <node ref="C64" pin="1" pintype="passive"/>
       <node ref="R72" pin="2" pintype="passive"/>
       <node ref="U12" pin="8" pinfunction="IN+_8" pintype="input"/>
     </net>
-    <net code="50" name="Net-(U12-IN-)" class="Default">
+    <net code="52" name="Net-(U12-IN-)" class="Default">
       <node ref="C64" pin="2" pintype="passive"/>
       <node ref="R73" pin="2" pintype="passive"/>
       <node ref="U12" pin="7" pinfunction="IN-_7" pintype="input"/>
     </net>
-    <net code="51" name="RADIO_3V3" class="Default">
+    <net code="53" name="RADIO_3V3" class="Default">
       <node ref="J101" pin="5" pinfunction="RADIO_3V3_5" pintype="passive"/>
       <node ref="J101" pin="7" pinfunction="RADIO_3V3_7" pintype="passive"/>
       <node ref="NT2" pin="2" pintype="passive"/>
     </net>
-    <net code="52" name="SCL" class="Default">
+    <net code="54" name="SCL" class="Default">
       <node ref="J101" pin="12" pinfunction="SCL_12" pintype="passive"/>
       <node ref="U12" pin="4" pinfunction="SCL_4" pintype="input"/>
     </net>
-    <net code="53" name="SDA" class="Default">
+    <net code="55" name="SDA" class="Default">
       <node ref="J101" pin="10" pinfunction="SDA_10" pintype="passive"/>
       <node ref="U12" pin="3" pinfunction="SDA_3" pintype="bidirectional"/>
     </net>
-    <net code="54" name="SOLAR" class="Default">
+    <net code="56" name="SOLAR" class="Default">
       <node ref="C1" pin="1" pintype="passive"/>
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
@@ -6562,7 +6731,7 @@ LTO:49.9k</field>
       <node ref="U1" pin="15" pinfunction="VCC_15" pintype="power_in"/>
       <node ref="U10" pin="8" pinfunction="VCC_8" pintype="power_in"/>
     </net>
-    <net code="55" name="SYS_3V3" class="Default">
+    <net code="57" name="SYS_3V3" class="Default">
       <node ref="C63" pin="1" pintype="passive"/>
       <node ref="J101" pin="1" pinfunction="SYS_3V3_1" pintype="passive"/>
       <node ref="J101" pin="3" pinfunction="SYS_3V3_3" pintype="passive"/>
@@ -6570,25 +6739,25 @@ LTO:49.9k</field>
       <node ref="NT2" pin="1" pintype="passive"/>
       <node ref="U12" pin="5" pinfunction="VS_5" pintype="power_in"/>
     </net>
-    <net code="56" name="unconnected-(J12-NC-Pad4)" class="Default">
+    <net code="58" name="unconnected-(J12-NC-Pad4)" class="Default">
       <node ref="J12" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
     </net>
-    <net code="57" name="unconnected-(J101-NC-Pad8)" class="Default">
+    <net code="59" name="unconnected-(J101-NC-Pad8)" class="Default">
       <node ref="J101" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
     </net>
-    <net code="58" name="unconnected-(U1-NC-Pad12)" class="Default">
+    <net code="60" name="unconnected-(U1-NC-Pad12)" class="Default">
       <node ref="U1" pin="12" pinfunction="NC_12" pintype="no_connect"/>
     </net>
-    <net code="59" name="unconnected-(U2-PG-Pad5)" class="Default">
+    <net code="61" name="unconnected-(U2-PG-Pad5)" class="Default">
       <node ref="U2" pin="5" pinfunction="PG_5" pintype="open_collector+no_connect"/>
     </net>
-    <net code="60" name="unconnected-(U8-NC-Pad1)" class="Default">
+    <net code="62" name="unconnected-(U8-NC-Pad1)" class="Default">
       <node ref="U8" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
-    <net code="61" name="unconnected-(U9-NC-Pad1)" class="Default">
+    <net code="63" name="unconnected-(U9-NC-Pad1)" class="Default">
       <node ref="U9" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
-    <net code="62" name="unconnected-(U11-NC-Pad1)" class="Default">
+    <net code="64" name="unconnected-(U11-NC-Pad1)" class="Default">
       <node ref="U11" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
   </nets>

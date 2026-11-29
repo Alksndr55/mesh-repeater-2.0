@@ -1,4 +1,4 @@
-Mesh Repeater v2.11
+Mesh Repeater v2.12
 
 Полностью распакуйте ZIP в обычную папку перед открытием файлов.
 Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка не требуется.
@@ -15,12 +15,12 @@ Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка
 Общая схема: shared/schematic/MeshRepeater.kicad_sch
 У общей схемы нет собственной PCB; физические платы перечислены выше.
 Boardview с номиналами: откройте CAD через File → Open в NexusBV:
-  v2/output/current/POWER/Mesh_Repeater_v2.11_POWER_NaIon_COLD.cad
-  v2/output/current/POWER/Mesh_Repeater_v2.11_POWER_LTO_2S.cad
-  v2/output/current/LOGIC/Mesh_Repeater_v2.11_LOGIC_NaIon_COLD.cad
-  v2/output/current/LOGIC/Mesh_Repeater_v2.11_LOGIC_LTO_2S.cad
-  v2/output/current/SHIELD/Mesh_Repeater_v2.11_SHIELD_NaIon_COLD.cad
-  v2/output/current/SHIELD/Mesh_Repeater_v2.11_SHIELD_LTO_2S.cad
+  v2/output/current/POWER/Mesh_Repeater_v2.12_POWER_NaIon_COLD.cad
+  v2/output/current/POWER/Mesh_Repeater_v2.12_POWER_LTO_2S.cad
+  v2/output/current/LOGIC/Mesh_Repeater_v2.12_LOGIC_NaIon_COLD.cad
+  v2/output/current/LOGIC/Mesh_Repeater_v2.12_LOGIC_LTO_2S.cad
+  v2/output/current/SHIELD/Mesh_Repeater_v2.12_SHIELD_NaIon_COLD.cad
+  v2/output/current/SHIELD/Mesh_Repeater_v2.12_SHIELD_LTO_2S.cad
 NaIon_COLD — натрий с COLD-защитой; LTO_2S — LTO 2S.
 Номиналы соответствуют сборке; DNP означает «не устанавливать».
 Top / Bottom — стороны; номинал виден в Info и карточке компонента.

@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v2.11",
-  "date": "2026-11-26",
-  "pcb_sha256": "50df8529b4b8939cd6d75f66b0da8f5f9725dbb194023157c291fb6fd932c995",
-  "reviewer": "Codex: 2026-11-26 exact copper comparison and two-face review",
+  "product_version": "v2.12",
+  "date": "2026-11-29",
+  "pcb_sha256": "ad46433c7597ca96d42a6b1daf29a19e3b2a1aa4ef645e37f321cbe1ccfbb11a",
+  "reviewer": "Codex: TPS63802 two-face copper review, geometry delta, and KiCad parity",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -246,5 +246,12 @@
       "electrical_reason": "L4.2 FILTER_OUT land shifted +1.5 mm X leaves only 0.01623 mm to the ground via at (80,20), below required 0.20 mm"
     }
   ],
-  "current_revision_review": "Version text and date update; compared inherited paths, vias and ground exception geometry with prior board."
+  "current_revision_review": "Version text and date update; compared inherited paths, vias and ground exception geometry with prior board.",
+  "change_review": {
+    "previous_pcb_sha256": "50df8529b4b8939cd6d75f66b0da8f5f9725dbb194023157c291fb6fd932c995",
+    "scope_ru": "SYS_PRE, SYS_LC_IN, площадки конденсаторов и R55. Проверены обе стороны, тепловые контакты и переходы. Добавлены локальные ответвления R75 и R76. Зазоры, вводы в площадки и геометрия 45/90 проверены.",
+    "ground_grid_change_mm": [],
+    "ground_grid_change_reason_ru": "",
+    "existing_tracks_and_vias_with_same_uuid_unchanged": true
+  }
 }

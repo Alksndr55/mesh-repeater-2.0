@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Mesh Repeater 2.0 — LOGIC")
-		(date "2026-11-26")
-		(rev "v2.11")
+		(date "2026-11-29")
+		(rev "v2.12")
 		(company "Designed by @Alksndritm")
 	)
 	(layers
@@ -21827,7 +21827,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Mesh Repeater v2.11"
+	(gr_text "Mesh Repeater v2.12"
 		(at 44 49 0)
 		(layer "B.SilkS")
 		(uuid "9374c6e5-3f7b-4ab7-9bd4-140f043a7013")

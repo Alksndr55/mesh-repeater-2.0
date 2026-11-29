@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v2.11",
-  "date": "2026-11-26",
-  "pcb_sha256": "935860417efbabe50d9e7fed09c9e3ac01d739e80921fbb498e8877676aba8a4",
-  "reviewer": "Codex: 2026-11-26 exact copper comparison and two-face review",
+  "product_version": "v2.12",
+  "date": "2026-11-29",
+  "pcb_sha256": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
+  "reviewer": "Codex: TPS63802 two-face copper review, geometry delta, and KiCad parity",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -387,5 +387,12 @@
     "history/assembly-standard-2026-11-06/footprints/thermals-final/LOGIC_copper.png"
   ],
   "skipped_grid_points": [],
-  "current_revision_review": "C65 is on F.Cu, with a direct MCU_RESET segment and a thermal GND pad. Reviewed local filled copper on both sides; inherited tracks, vias and exception geometry compared with the previous revision."
+  "current_revision_review": "C65 is on F.Cu, with a direct MCU_RESET segment and a thermal GND pad. Reviewed local filled copper on both sides; inherited tracks, vias and exception geometry compared with the previous revision.",
+  "change_review": {
+    "previous_pcb_sha256": "935860417efbabe50d9e7fed09c9e3ac01d739e80921fbb498e8877676aba8a4",
+    "scope_ru": "Проверено совпадение геометрии меди с базовой версией. Изменены реквизиты выпуска.",
+    "ground_grid_change_mm": [],
+    "ground_grid_change_reason_ru": "",
+    "existing_tracks_and_vias_with_same_uuid_unchanged": true
+  }
 }

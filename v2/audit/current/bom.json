@@ -1,12 +1,12 @@
 {
   "status": "PASS",
-  "rows": 162,
+  "rows": 165,
   "boards": {
     "POWER": {
-      "pcb_references": 105,
-      "model_references": 105,
-      "native_xml_references": 105,
-      "rows_checked": 105
+      "pcb_references": 108,
+      "model_references": 108,
+      "native_xml_references": 108,
+      "rows_checked": 108
     },
     "LOGIC": {
       "pcb_references": 57,
