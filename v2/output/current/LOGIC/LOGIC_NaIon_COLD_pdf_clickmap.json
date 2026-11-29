@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "dc66a0a87b77196e7d3e639ca1bbc35994196113832b8044d4b788a5d4dafa42",
-  "pdf_sha256": "972bc9b0bc449020cadbf08b215eb6096ac59f3441a7591ba7bfb940f153a793",
+  "native_pdf_sha256": "0ad9cf91243751605ab22e9c5bd43fa98caa1129224a657ac09771c024e67152",
+  "pdf_sha256": "c2741ee7ff01754c27b7a009a38d7a34c525f28398982373e92fa283548c6d30",
   "schematic_sha256": {
     "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cdf605925ef0563b117d43266b5a4df29be6eb9e96967b089b841109b6fa4189",
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "d308149818a98d6b71c156aa2a44bfd7da180bf6264dd6667040f3760acb2f9f",
@@ -766,7 +766,7 @@
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "d90da467d1c3172ba902d747013b32fdc6077e3f17680a3394de67a3d0e06355",
+      "render_sha256": "c9e83842d278371d68376194871df0f5bb3e6c5db4e1c9694cba7ea3f0e80af1",
       "body_targets": [
         {
           "reference": "C21",
@@ -905,7 +905,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "0beaa3061cbbdb6dfa10c5f179a415eb0c9585fcdd64ff87abc5e5d8f16d52fc",
+      "render_sha256": "71a33bde11fe4cb14c4b4b6134974f26f4593c56e7f1046961e2575b42fcb11f",
       "body_targets": [
         {
           "reference": "BT1",
@@ -1020,7 +1020,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "912ce8cb1785e280cd59189c00a9560109cf66325b86fc713748964f877aa9bc",
+      "render_sha256": "644ce9a14d67943873ad1891e9c83437475dc033b49fa55f4d49759e18539c83",
       "body_targets": [
         {
           "reference": "C33",
@@ -1081,7 +1081,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "fe3df5349f4a6caae3be90eeb6479896f2ea7975510700257d89dd8b7b4c4364",
+      "render_sha256": "2306c9937fb5382f0808689fac8e05dd8085fd3269a9c2647d583f7b4086434b",
       "body_targets": [
         {
           "reference": "H201",
@@ -1176,7 +1176,15 @@
   "original_text_has_priority": true,
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
+  "projected_schematic_sha256": {
+    "Interconnect.kicad_sch": "e41f8e5e6e2997aa15c867876b264a023beb321ab5178cd7ba57557bfd5958b1",
+    "MeshRepeater2_Logic.kicad_sch": "0cef67227d116bdb8479ed108fb9b7abe6a2450d16f36662d579fa192046d628",
+    "RTC_IO.kicad_sch": "4e9ee93f45da14d9e55a4ab1dc9b053d00accc38a9430a2db140cb32bd3f4451",
+    "Watchdog.kicad_sch": "0134fe1eef9b658087764b566a16a94b304d7912d4697aa9fdc8694bc82d4ebf"
+  },
+  "bom_sha256": "b00c198e96d5e4c4df432f84c859eb12d8aa2fea0defdefa6de7ed56919def6c",
   "product": "v2",
   "version": "v2.11",
-  "board": "LOGIC"
+  "board": "LOGIC",
+  "assembly_variant": "NaIon_COLD"
 }

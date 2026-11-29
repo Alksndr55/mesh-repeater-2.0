@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "9d2334533a3253a52207fb6a6c5b460ef2461fa758268497f9ce186216d94595",
-  "pdf_sha256": "73734cf62dfe5e9a36f594802e5bcfcee6e755008ac7334e850c2b913facd5ca",
+  "native_pdf_sha256": "f6b9e8e19d12d5432f6ec31d8fc59a9c227e2852ed5ff34f8f846d7e825f7cc2",
+  "pdf_sha256": "a9c9fd490b12c5d1c9ab0304d420f96594966757e8be123a71769eef33306844",
   "schematic_sha256": {
     "shared/schematic/BatteryMonitor.kicad_sch": "8f58de20f7874c35ec527a2d65d15480b754f677f1a32f4c3e506654e8e1972a",
     "shared/schematic/Converter.kicad_sch": "4ad81c109190dd0b110128de462918ec307c1dac5439ff2aafd12b9102ab60bb",
@@ -3101,5 +3101,6 @@
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
   "product": "v2",
   "version": "v2.11",
-  "board": "COMMON_CIRCUIT"
+  "board": "COMMON_CIRCUIT",
+  "assembly_variant": null
 }

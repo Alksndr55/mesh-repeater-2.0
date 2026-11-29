@@ -1,0 +1,1190 @@
+{
+  "status": "PASS",
+  "format": "KiCad PDF with invisible component-body text",
+  "native_pdf_sha256": "6be7acf3274af8b8715e774f3d8537bb762acb3ffc79b595cf27347ac40c710f",
+  "pdf_sha256": "9529ba81c2f592ea66945996b5bf4461f8040ee28b2ccd89ebff23d9fe3181c9",
+  "schematic_sha256": {
+    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cdf605925ef0563b117d43266b5a4df29be6eb9e96967b089b841109b6fa4189",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "d308149818a98d6b71c156aa2a44bfd7da180bf6264dd6667040f3760acb2f9f",
+    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "a61e6f4fc64c3ff8647b33101df9dbb7aae4622aaba82b6e077540221cf5e105",
+    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "5e598bdd2fc1e23d36b469003bda7591f2fac698b40eef9c6e7940764b211bc5"
+  },
+  "components": 57,
+  "pages": 4,
+  "body_regions": {
+    "1": [
+      {
+        "reference": "R35",
+        "body_pdf": [
+          453.24000000000007,
+          493.0559999999999,
+          468.36000000000007,
+          499.53599999999994
+        ],
+        "label_pdf": [
+          455.2114960656,
+          518.7645354312
+        ]
+      },
+      {
+        "reference": "C22",
+        "body_pdf": [
+          683.2800000000001,
+          359.13599999999997,
+          699.1200000000001,
+          374.256
+        ],
+        "label_pdf": [
+          701.9552126016,
+          367.5645354312
+        ]
+      },
+      {
+        "reference": "C24",
+        "body_pdf": [
+          769.6800000000001,
+          625.536,
+          785.52,
+          640.656
+        ],
+        "label_pdf": [
+          788.3552126016,
+          633.9645354312
+        ]
+      },
+      {
+        "reference": "FB1",
+        "body_pdf": [
+          704.7900000000001,
+          733.536,
+          720.8100000000001,
+          737.856
+        ],
+        "label_pdf": [
+          707.382992124,
+          756.3645354312
+        ]
+      },
+      {
+        "reference": "R23",
+        "body_pdf": [
+          428.04,
+          640.656,
+          443.16,
+          647.136
+        ],
+        "label_pdf": [
+          419.2114960656,
+          648.3645354312
+        ]
+      },
+      {
+        "reference": "FL1",
+        "body_pdf": [
+          770.04,
+          488.73599999999993,
+          813.96,
+          525.4559999999999
+        ],
+        "label_pdf": [
+          786.925700784,
+          536.7645354312
+        ]
+      },
+      {
+        "reference": "NT1",
+        "body_pdf": [
+          784.08,
+          541.0408818897637,
+          799.92,
+          552.3511181102361
+        ],
+        "label_pdf": [
+          786.6685984247999,
+          565.5645354311999
+        ]
+      },
+      {
+        "reference": "R25",
+        "body_pdf": [
+          428.04,
+          597.4559999999999,
+          443.16,
+          603.9359999999999
+        ],
+        "label_pdf": [
+          419.2114960656,
+          601.5645354311999
+        ]
+      },
+      {
+        "reference": "R24",
+        "body_pdf": [
+          428.04,
+          626.2559999999999,
+          443.16,
+          632.7359999999999
+        ],
+        "label_pdf": [
+          419.2114960656,
+          630.3645354312
+        ]
+      },
+      {
+        "reference": "M2",
+        "body_pdf": [
+          546.84,
+          542.7359999999999,
+          677.1600000000001,
+          701.856
+        ],
+        "label_pdf": [
+          607.8687873984,
+          716.7645354312
+        ]
+      },
+      {
+        "reference": "C23",
+        "body_pdf": [
+          704.8800000000001,
+          625.536,
+          720.7200000000001,
+          640.656
+        ],
+        "label_pdf": [
+          723.5552126015999,
+          633.9645354312
+        ]
+      },
+      {
+        "reference": "R27",
+        "body_pdf": [
+          83.16000000000001,
+          495.9359999999999,
+          89.64000000000001,
+          511.0559999999999
+        ],
+        "label_pdf": [
+          97.15521260159998,
+          504.3645354312
+        ]
+      },
+      {
+        "reference": "R26",
+        "body_pdf": [
+          489.24,
+          611.8559999999999,
+          504.36,
+          618.3359999999999
+        ],
+        "label_pdf": [
+          480.4114960656,
+          615.9645354312
+        ]
+      },
+      {
+        "reference": "C21",
+        "body_pdf": [
+          611.28,
+          359.13599999999997,
+          627.1200000000001,
+          374.256
+        ],
+        "label_pdf": [
+          629.9552126016,
+          367.5645354312
+        ]
+      },
+      {
+        "reference": "SW2",
+        "body_pdf": [
+          100.44000000000001,
+          337.53599999999983,
+          115.56000000000002,
+          352.65599999999984
+        ],
+        "label_pdf": [
+          102.1543936992,
+          360.3645354312
+        ]
+      },
+      {
+        "reference": "R31",
+        "body_pdf": [
+          291.96000000000004,
+          409.5359999999999,
+          298.44000000000005,
+          424.6559999999999
+        ],
+        "label_pdf": [
+          305.9552126016,
+          417.9645354312
+        ]
+      },
+      {
+        "reference": "C25",
+        "body_pdf": [
+          150.48000000000002,
+          438.33599999999996,
+          166.32000000000002,
+          453.45599999999996
+        ],
+        "label_pdf": [
+          169.1552126016,
+          446.7645354312
+        ]
+      },
+      {
+        "reference": "C26",
+        "body_pdf": [
+          362.88,
+          344.73599999999993,
+          378.7200000000001,
+          359.85599999999994
+        ],
+        "label_pdf": [
+          381.5552126016,
+          353.16453543119997
+        ]
+      },
+      {
+        "reference": "J13",
+        "body_pdf": [
+          885.2400000000001,
+          495.9359999999999,
+          907.5600000000001,
+          518.2559999999999
+        ],
+        "label_pdf": [
+          894.8400944904,
+          529.5645354311999
+        ]
+      },
+      {
+        "reference": "R28",
+        "body_pdf": [
+          83.16000000000001,
+          438.33599999999996,
+          89.64000000000001,
+          453.45599999999996
+        ],
+        "label_pdf": [
+          97.15521260159998,
+          446.7645354312
+        ]
+      },
+      {
+        "reference": "M1",
+        "body_pdf": [
+          150.84000000000003,
+          499.5359999999999,
+          353.1600000000001,
+          701.856
+        ],
+        "label_pdf": [
+          247.8687873984,
+          716.7645354312
+        ]
+      },
+      {
+        "reference": "SW1",
+        "body_pdf": [
+          251.64000000000001,
+          337.53599999999983,
+          266.76000000000005,
+          352.65599999999984
+        ],
+        "label_pdf": [
+          253.3543936992,
+          360.3645354312
+        ]
+      }
+    ],
+    "2": [
+      {
+        "reference": "J3",
+        "body_pdf": [
+          568.44,
+          639.9359999999999,
+          597.96,
+          698.256
+        ],
+        "label_pdf": [
+          579.7544881896,
+          713.1645354312
+        ]
+      },
+      {
+        "reference": "J5",
+        "body_pdf": [
+          568.44,
+          521.136,
+          597.96,
+          579.4559999999999
+        ],
+        "label_pdf": [
+          579.7544881896,
+          594.3645354312
+        ]
+      },
+      {
+        "reference": "U4",
+        "body_pdf": [
+          179.64,
+          531.9359999999999,
+          266.76000000000005,
+          676.656
+        ],
+        "label_pdf": [
+          219.23999999999998,
+          691.5645354311999
+        ]
+      },
+      {
+        "reference": "C57",
+        "body_pdf": [
+          928.0800000000002,
+          650.7359999999999,
+          943.9200000000001,
+          665.856
+        ],
+        "label_pdf": [
+          946.7552126016001,
+          659.1645354312
+        ]
+      },
+      {
+        "reference": "R44",
+        "body_pdf": [
+          690.84,
+          554.2559999999999,
+          705.96,
+          560.7359999999999
+        ],
+        "label_pdf": [
+          692.8114960656,
+          579.9645354312
+        ]
+      },
+      {
+        "reference": "Q2",
+        "body_pdf": [
+          752.0400000000001,
+          672.3359999999999,
+          781.5600000000001,
+          692.856
+        ],
+        "label_pdf": [
+          762.84,
+          720.3645354312
+        ]
+      },
+      {
+        "reference": "R29",
+        "body_pdf": [
+          320.76000000000005,
+          675.9359999999999,
+          327.24,
+          691.0559999999999
+        ],
+        "label_pdf": [
+          334.75521260159996,
+          684.3645354312
+        ]
+      },
+      {
+        "reference": "R46",
+        "body_pdf": [
+          846.3600000000002,
+          665.136,
+          852.84,
+          680.256
+        ],
+        "label_pdf": [
+          860.3552126016,
+          673.5645354311999
+        ]
+      },
+      {
+        "reference": "R30",
+        "body_pdf": [
+          392.76,
+          675.9359999999999,
+          399.24,
+          691.0559999999999
+        ],
+        "label_pdf": [
+          406.75521260159996,
+          684.3645354312
+        ]
+      },
+      {
+        "reference": "BT1",
+        "body_pdf": [
+          74.88000000000001,
+          567.9359999999999,
+          97.92,
+          597.4559999999999
+        ],
+        "label_pdf": [
+          81.1544881896,
+          525.9645354312
+        ]
+      },
+      {
+        "reference": "U7",
+        "body_pdf": [
+          899.6400000000001,
+          387.9359999999999,
+          972.36,
+          503.85599999999994
+        ],
+        "label_pdf": [
+          932.04,
+          518.7645354312
+        ]
+      },
+      {
+        "reference": "J4",
+        "body_pdf": [
+          1061.64,
+          621.9359999999999,
+          1119.96,
+          752.256
+        ],
+        "label_pdf": [
+          1087.3544881895998,
+          767.1645354312
+        ]
+      },
+      {
+        "reference": "R42",
+        "body_pdf": [
+          691.5600000000001,
+          614.7359999999999,
+          698.0400000000001,
+          629.856
+        ],
+        "label_pdf": [
+          705.5552126015999,
+          623.1645354312
+        ]
+      },
+      {
+        "reference": "C27",
+        "body_pdf": [
+          100.08000000000003,
+          661.536,
+          115.92,
+          676.656
+        ],
+        "label_pdf": [
+          118.7552126016,
+          669.9645354312
+        ]
+      },
+      {
+        "reference": "C56",
+        "body_pdf": [
+          1100.8800000000003,
+          398.73599999999993,
+          1116.72,
+          413.85599999999994
+        ],
+        "label_pdf": [
+          1086.8677795296,
+          407.16453543119997
+        ]
+      },
+      {
+        "reference": "R45",
+        "body_pdf": [
+          846.3600000000002,
+          571.536,
+          852.84,
+          586.656
+        ],
+        "label_pdf": [
+          860.3552126016,
+          579.9645354312
+        ]
+      },
+      {
+        "reference": "Q3",
+        "body_pdf": [
+          752.0400000000001,
+          542.7359999999999,
+          770.76,
+          572.2559999999999
+        ],
+        "label_pdf": [
+          791.64,
+          558.3645354312
+        ]
+      },
+      {
+        "reference": "R43",
+        "body_pdf": [
+          720.3600000000001,
+          503.1359999999999,
+          726.8400000000001,
+          518.2559999999999
+        ],
+        "label_pdf": [
+          734.3552126016,
+          511.5645354312
+        ]
+      }
+    ],
+    "3": [
+      {
+        "reference": "J10",
+        "body_pdf": [
+          611.6400000000001,
+          553.536,
+          641.16,
+          640.656
+        ],
+        "label_pdf": [
+          621.2400944904,
+          655.5645354311999
+        ]
+      },
+      {
+        "reference": "R33",
+        "body_pdf": [
+          489.9600000000001,
+          686.7359999999999,
+          496.44000000000005,
+          701.856
+        ],
+        "label_pdf": [
+          503.95521260159995,
+          695.1645354312
+        ]
+      },
+      {
+        "reference": "R37",
+        "body_pdf": [
+          410.04,
+          647.856,
+          425.16,
+          654.3359999999999
+        ],
+        "label_pdf": [
+          412.0114960656,
+          673.5645354311999
+        ]
+      },
+      {
+        "reference": "R38",
+        "body_pdf": [
+          93.24000000000001,
+          575.856,
+          108.36000000000003,
+          582.336
+        ],
+        "label_pdf": [
+          95.21149606559999,
+          601.5645354311999
+        ]
+      },
+      {
+        "reference": "U6",
+        "body_pdf": [
+          244.44,
+          549.9359999999999,
+          331.56000000000006,
+          680.2559999999999
+        ],
+        "label_pdf": [
+          284.04,
+          695.1645354312
+        ]
+      },
+      {
+        "reference": "R39",
+        "body_pdf": [
+          169.56000000000003,
+          528.3359999999999,
+          176.04000000000002,
+          543.4559999999999
+        ],
+        "label_pdf": [
+          183.55521260159998,
+          536.7645354312
+        ]
+      },
+      {
+        "reference": "R36",
+        "body_pdf": [
+          169.56000000000003,
+          647.136,
+          176.04000000000002,
+          662.2559999999999
+        ],
+        "label_pdf": [
+          183.55521260159998,
+          655.5645354311999
+        ]
+      },
+      {
+        "reference": "C33",
+        "body_pdf": [
+          92.88000000000002,
+          672.3359999999999,
+          108.72000000000001,
+          687.4559999999999
+        ],
+        "label_pdf": [
+          111.55521260159999,
+          680.7645354312
+        ]
+      },
+      {
+        "reference": "C65",
+        "body_pdf": [
+          514.08,
+          611.136,
+          529.9200000000001,
+          626.256
+        ],
+        "label_pdf": [
+          532.7552126016,
+          619.5645354311999
+        ]
+      }
+    ],
+    "4": [
+      {
+        "reference": "TP4",
+        "body_pdf": [
+          314.2800000000001,
+          695.376,
+          319.32000000000005,
+          700.4159999999999
+        ],
+        "label_pdf": [
+          311.55448818959997,
+          709.5645354311999
+        ]
+      },
+      {
+        "reference": "H204",
+        "body_pdf": [
+          755.6400000000002,
+          351.93599999999986,
+          770.76,
+          367.05599999999987
+        ],
+        "label_pdf": [
+          755.8114960656,
+          374.7645354312
+        ]
+      },
+      {
+        "reference": "H202",
+        "body_pdf": [
+          582.84,
+          351.93599999999986,
+          597.96,
+          367.05599999999987
+        ],
+        "label_pdf": [
+          583.0114960656,
+          374.7645354312
+        ]
+      },
+      {
+        "reference": "H201",
+        "body_pdf": [
+          496.44000000000005,
+          351.93599999999986,
+          511.5600000000001,
+          367.05599999999987
+        ],
+        "label_pdf": [
+          496.61149606559997,
+          374.7645354312
+        ]
+      },
+      {
+        "reference": "TP7",
+        "body_pdf": [
+          314.2800000000001,
+          623.376,
+          319.32000000000005,
+          628.4159999999999
+        ],
+        "label_pdf": [
+          311.55448818959997,
+          637.5645354311999
+        ]
+      },
+      {
+        "reference": "H203",
+        "body_pdf": [
+          669.24,
+          351.93599999999986,
+          684.36,
+          367.05599999999987
+        ],
+        "label_pdf": [
+          669.4114960656,
+          374.7645354312
+        ]
+      },
+      {
+        "reference": "J201",
+        "body_pdf": [
+          604.44,
+          528.3359999999999,
+          648.36,
+          701.856
+        ],
+        "label_pdf": [
+          619.5259842552,
+          716.7645354312
+        ]
+      },
+      {
+        "reference": "R21",
+        "body_pdf": [
+          208.44000000000003,
+          572.2559999999999,
+          223.56000000000003,
+          578.7359999999999
+        ],
+        "label_pdf": [
+          210.4114960656,
+          597.9645354312
+        ]
+      }
+    ]
+  },
+  "verification": [
+    {
+      "page": 1,
+      "render_144dpi_identical": true,
+      "render_sha256": "ab85ae8a3934f256730cb13d722621d8b58321fc81afb5576d25c44a2f384525",
+      "body_targets": [
+        {
+          "reference": "C21",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C22",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C23",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C24",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C25",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C26",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "FB1",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "FL1",
+          "body_hit_samples": 14,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "J13",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "M1",
+          "body_hit_samples": 14,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "M2",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "NT1",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R23",
+          "body_hit_samples": 11,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R24",
+          "body_hit_samples": 10,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R25",
+          "body_hit_samples": 10,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R26",
+          "body_hit_samples": 10,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R27",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R28",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R31",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R35",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "SW1",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "SW2",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "render_144dpi_identical": true,
+      "render_sha256": "8bc57cece53db08bf8461b9cd2a0d8412e1ac0a55dba451f30222804a4297ee0",
+      "body_targets": [
+        {
+          "reference": "BT1",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C27",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C56",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C57",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "J3",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "J4",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "J5",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "Q2",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "Q3",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R29",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R30",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R42",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R43",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R44",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R45",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R46",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "U4",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "U7",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "render_144dpi_identical": true,
+      "render_sha256": "8f1c4e63065268f707d9bc9d88336061a4737b71283a45f49b093192c9b578f8",
+      "body_targets": [
+        {
+          "reference": "C33",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C65",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "J10",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R33",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R36",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R37",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R38",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R39",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "U6",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "render_144dpi_identical": true,
+      "render_sha256": "941357eb5bb32f48d04e29616b56ce42285fb7363a7c98269da3b4284c8baa34",
+      "body_targets": [
+        {
+          "reference": "H201",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "H202",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "H203",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "H204",
+          "body_hit_samples": 13,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "J201",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R21",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "TP4",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "TP7",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        }
+      ]
+    }
+  ],
+  "suppressed_reference_mentions": {
+    "1": [
+      "FL1",
+      "FB1",
+      "FB1",
+      "J13",
+      "FL1",
+      "NT1",
+      "FL1",
+      "FL1",
+      "NT1",
+      "J13",
+      "FL1",
+      "NT1",
+      "FL1"
+    ],
+    "2": [
+      "J4",
+      "J4",
+      "J4",
+      "Q2",
+      "U7",
+      "J4",
+      "BT1",
+      "J5",
+      "J3"
+    ],
+    "3": [
+      "R38",
+      "R37",
+      "J10",
+      "J10"
+    ],
+    "4": [
+      "R21",
+      "R21",
+      "J201"
+    ]
+  },
+  "original_text_has_priority": true,
+  "schematics_unchanged": true,
+  "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
+  "projected_schematic_sha256": {
+    "Interconnect.kicad_sch": "31f50b780c0c80520802bd04bf81542440453078bf8fcf74d964c29c392c40a7",
+    "MeshRepeater2_Logic.kicad_sch": "a8c43822470ca4b3cf3216668d4bdc7d892c6e7b70e6c2813485d0c1c6eb68e1",
+    "RTC_IO.kicad_sch": "afd8c75259a4288cf16a96247c49ffa361d90db789a5c52020bed752152d4887",
+    "Watchdog.kicad_sch": "7362aa95ee6edae5b14629352421e2d33d421956a0761a9a93289e0933ed7b03"
+  },
+  "bom_sha256": "b00c198e96d5e4c4df432f84c859eb12d8aa2fea0defdefa6de7ed56919def6c",
+  "product": "v2",
+  "version": "v2.11",
+  "board": "LOGIC",
+  "assembly_variant": "LTO_2S"
+}

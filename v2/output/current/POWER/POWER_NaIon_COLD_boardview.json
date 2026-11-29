@@ -3,7 +3,7 @@
   "format": "GenCAD 1.4",
   "units": "THOU",
   "pcb_sha256": "50df8529b4b8939cd6d75f66b0da8f5f9725dbb194023157c291fb6fd932c995",
-  "cad_sha256": "e3184d8a7214b570c6dd06218c97260c9f147eef6a0082e2303845f904ddf3c7",
+  "cad_sha256": "0d969553437840e3da79cf0f65fb782e734a74a6a5125c4d7933e010e1851491",
   "native_export_sha256": "698d369ba77bdc078e2b81bb4f37e7377a2b744ff24bce620f9f05ecfaeea951",
   "pcb_file": "MeshRepeater2_Power.kicad_pcb",
   "cad_file": "Mesh_Repeater_v2.11_POWER_NaIon_COLD.cad",

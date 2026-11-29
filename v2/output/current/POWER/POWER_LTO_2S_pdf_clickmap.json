@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "bb8e196b413f2f2fa0f912144d9c0345fb7f29b614c7bdf6a36e9fc4b0252e43",
-  "pdf_sha256": "7a9a62ec148ddbd6715e3010a811dfbbc4b64690c9f61a735dd1eb1387fcd61d",
+  "native_pdf_sha256": "17fe104c1fd57d88275eac593d2214fbadd463f946a6cf2125c6fc46a5a51a65",
+  "pdf_sha256": "35e4fac1e2eeec446c3247b1c60328e99b3edd3262883d01066dc8fbda3875b2",
   "schematic_sha256": {
     "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "c55a8bf9d29a2d446bb03be3b4eac27a55a120c3c0057fbd640215743384638d",
     "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "13650ad48b6db5a508e089cda802fcb503d834cfe126e27e24e680c7164f6fad",
@@ -1396,7 +1396,7 @@
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "a20021e0d108574360a575f6da4f00d8841d23f42d6ef44876093d4c55b17ba1",
+      "render_sha256": "e9a17922bd6838a5cd7ce7698a9a1b7f223c44160f579d931b04d60873836599",
       "body_targets": [
         {
           "reference": "C1",
@@ -1577,7 +1577,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "0d98dbfc35420c1368169e572e56043ce67e6d105bb4d593bb23f34b360f7d73",
+      "render_sha256": "e45ed333846416800f882de56f81ffb4ae17306aaa0b104f61dbf8fc83d46647",
       "body_targets": [
         {
           "reference": "C12",
@@ -1734,7 +1734,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "7d6cd66438240d060ac852d232659a8b908f82f3f279d3725c087db34a8d144d",
+      "render_sha256": "cab58401af06726fb42653b2c35d6803b9666a8edb5607e99631119d4326c163",
       "body_targets": [
         {
           "reference": "C58",
@@ -1819,7 +1819,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "419cd4ff8d39d748bc0b290883db12b5969d29679a6d386ce3914ff2f4141ede",
+      "render_sha256": "182a5de79513d6ef42c99229417ad4fef41f3897129b424d7e863ff16996ff1e",
       "body_targets": [
         {
           "reference": "C60",
@@ -1970,7 +1970,7 @@
     {
       "page": 5,
       "render_144dpi_identical": true,
-      "render_sha256": "08ae9e95e932c49b681951ea6527c04f0b7a83956e0b4d2567329e9f2a6ddbab",
+      "render_sha256": "afca47085cfd3122bfdedf925fe7f9d732c4e8d2f2bbb263da46bff380a9de9f",
       "body_targets": [
         {
           "reference": "C63",
@@ -2019,7 +2019,7 @@
     {
       "page": 6,
       "render_144dpi_identical": true,
-      "render_sha256": "b0174265e138d36dc3d8ff57f9669704f42592f24bbfa7161bf70bb2e08ed7df",
+      "render_sha256": "f077673217978cdc7e94ace98bc5d882fa53e6ed72480532407d150dad3eb21e",
       "body_targets": [
         {
           "reference": "H1",
@@ -2128,12 +2128,10 @@
       "J12"
     ],
     "4": [
-      "Q4",
-      "Q6",
-      "Q7",
       "R56",
       "R56",
-      "R58",
+      "R1",
+      "TH1",
       "R60",
       "R69",
       "R62",
@@ -2145,10 +2143,12 @@
       "Q4",
       "Q6",
       "Q7",
-      "TH1",
+      "Q4",
+      "Q6",
+      "Q7",
       "R56",
       "R56",
-      "R1"
+      "R58"
     ],
     "5": [
       "R71",
@@ -2175,7 +2175,17 @@
   "original_text_has_priority": true,
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
+  "projected_schematic_sha256": {
+    "BatteryMonitor.kicad_sch": "69647362ee174af5ec39366d27d5fd7094c11f222a7d56a4afd5c1e1d66697a4",
+    "Converter.kicad_sch": "6e679815375ccd17e53ba81ab01bd4f79d2e31a53fe12772741bbff01659b35a",
+    "Interconnect.kicad_sch": "fbeb4b58ac20f1634fba56deeba84ddda6c1aecaa107ff3b39227062ed71b7d4",
+    "LTO_Balancer.kicad_sch": "e1f7a7c99d0e6379657a43e2e8261c6dfc538053976b3a5e715d808e36bd9255",
+    "MeshRepeater2_Power.kicad_sch": "9f6fa2200729ae52fc28b5c7df1acebb4249c2812673f9b87039600a335f6b85",
+    "Thermal.kicad_sch": "5ee5f13f3dc0442f6575744915ec78557dbd8e6bb3b83705708d0b5fd20d2c73"
+  },
+  "bom_sha256": "b00c198e96d5e4c4df432f84c859eb12d8aa2fea0defdefa6de7ed56919def6c",
   "product": "v2",
   "version": "v2.11",
-  "board": "POWER"
+  "board": "POWER",
+  "assembly_variant": "LTO_2S"
 }

@@ -16,15 +16,15 @@ exit /b 1
 :board1
 if not exist "%~dp0third_party\NexusBV\0.9\NexusBV.exe" goto missing
 if not exist "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.11_POWER_LTO_2S.cad" goto missing
-if not exist "%~dp0v2\output\current\POWER\POWER_schematic.pdf" goto missing
-start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.11_POWER_LTO_2S.cad" "%~dp0v2\output\current\POWER\POWER_schematic.pdf"
+if not exist "%~dp0v2\output\current\POWER\POWER_LTO_2S_schematic.pdf" goto missing
+start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.11_POWER_LTO_2S.cad" "%~dp0v2\output\current\POWER\POWER_LTO_2S_schematic.pdf"
 if errorlevel 1 goto failed
 exit /b 0
 :board2
 if not exist "%~dp0third_party\NexusBV\0.9\NexusBV.exe" goto missing
 if not exist "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.11_LOGIC_LTO_2S.cad" goto missing
-if not exist "%~dp0v2\output\current\LOGIC\LOGIC_schematic.pdf" goto missing
-start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.11_LOGIC_LTO_2S.cad" "%~dp0v2\output\current\LOGIC\LOGIC_schematic.pdf"
+if not exist "%~dp0v2\output\current\LOGIC\LOGIC_LTO_2S_schematic.pdf" goto missing
+start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.11_LOGIC_LTO_2S.cad" "%~dp0v2\output\current\LOGIC\LOGIC_LTO_2S_schematic.pdf"
 if errorlevel 1 goto failed
 exit /b 0
 :board3
