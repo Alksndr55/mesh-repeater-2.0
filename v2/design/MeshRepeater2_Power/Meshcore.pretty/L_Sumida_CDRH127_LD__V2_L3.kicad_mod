@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Sumida CDRH127/LD; manufacturer two-land pattern 5.4x2.9mm, centers 9.9mm; 12.3x12.3x8.0mm max. F.Cu coil keepout; stencil windows are an engineering choice.")
-	(tags "inductor Sumida CDRH127 LD 2R4NC shielded")
+	(tags "inductor Sumida CDRH127 LDNP 100MC 10uH shielded")
 	(property "Reference" "REF**"
 		(at 0 0 270)
 		(layer "F.SilkS")
@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "Requested Sumida CDRH127/LD. Procurement and transient qualification remain open."
+	(property "Description" "Sumida CDRH127/LDNP-100MC, 10uH, first LC inductor. Verify saturation current and DCR in finished assembly."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -51,7 +51,7 @@
 			)
 		)
 	)
-	(property "MPN" "CDRH127/LDNP-2R4NC"
+	(property "MPN" "CDRH127/LDNP-100MC"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -123,7 +123,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "2.4uH"
+	(property "Value_NaIon" "10uH"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -135,7 +135,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "2.4uH"
+	(property "Value_LTO_2S" "10uH"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -171,7 +171,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "CDRH127/LDNP-2R4NC"
+	(property "MPN_NaIon" "CDRH127/LDNP-100MC"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -183,7 +183,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "CDRH127/LDNP-2R4NC"
+	(property "MPN_LTO_2S" "CDRH127/LDNP-100MC"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -207,7 +207,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "2.4uH"
+	(property "Value_NaIon_NoCold" "10uH"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -219,7 +219,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "CDRH127/LDNP-2R4NC"
+	(property "MPN_NaIon_NoCold" "CDRH127/LDNP-100MC"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -408,7 +408,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/Sumida_CDRH127_LD.step"
+	(model "${KIPRJMOD}/3dmodels/Sumida_CDRH127_LD_100.step"
 		(offset
 			(xyz 0 0 0)
 		)

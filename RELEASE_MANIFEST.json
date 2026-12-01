@@ -1,19 +1,28 @@
 {
   "format_version": 1,
   "product": "v2",
-  "version": "v2.12",
+  "version": "v2.21",
   "legacy_revision": "A6",
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "repository": "https://github.com/Alksndr55/mesh-repeater-2.0",
   "kicad_version": "10.0.7",
   "source_sha256": {
     "AGENTS.md": "cdb2eeb0ae17ec9be30d6353138e08081562800cbad86b00a68bd3648686c515",
-    "docs/ASSEMBLY_COMMON_RU.md": "a9258c5e6bf148df17f456f718cc07ee8490bf5e20a9afb0b27374621218eb5c",
-    "docs/LIMITATIONS_RU.md": "90622e056277989cd73d6c732595303509151f848c82b282cbfbd578907ac819",
-    "docs/ROUTING_RESULT_RU.md": "d71bfd6b645235f7c5e73ef072e482d153a5dad78e320edfb46e2253af542ea6",
+    "docs/ASSEMBLY_COMMON_RU.md": "ffcbfcdabd46660dcdeef979cb99f16080d13039b2df0662ed28d9f3457aa5fa",
+    "docs/AUDIT_v1.36_v2.19_RU.md": "96f414babb1d00e9abd0635cc683e5e247a842c11982694e2e771116d52d46ab",
+    "docs/AUDIT_v1.37_v2.20_RU.md": "ae7147c95b87aed65ced38621176c642b1ed64a40a5bed1db1c4bd64e093fc5c",
+    "docs/AUDIT_v2.21_RU.md": "a5e6b2f85ef140f4ee43d1203b4338608902f35e8f8a729f46589a1050cbb10c",
+    "docs/BATTERY_PROTECTION_RU.md": "4ed24d13e6cea3bd2bf23711e4bfbf9ad3c10af37a948868c79a09a2ff37b4d0",
+    "docs/LC_FILTER_RU.md": "85e34d41fe86d75452a8e1a71753bf0897880aa1b1dbc6bdabed2d4024427ca6",
+    "docs/LIFEPO4_1S_RU.md": "8440ef096f934cb1f80a98a2baaad281625d90fd58c8d2559dac5ca8c6147b78",
+    "docs/LIMITATIONS_RU.md": "056f57a43515e40af0bdfd5edfcc43b49a9aa0e7e3af98a2ec4f0961fe77d60b",
+    "docs/ROUTING_RESULT_RU.md": "2704037276877897cb9a355a34a4e8b6dcc4c75094a4c2819ecbaecbaad96245",
     "docs/ROUTING_RULES_RU.md": "26f038a39374ff1cfc7b3dcae02dad225e189007ad149e3b87bf90618bc5e0b9",
-    "docs/WORKFLOW_RU.md": "2fadd42a482a3bf2e5b185a9843fe9c1c2b3f1bb47c8656919911815ad2fe212",
-    "project.json": "ae9a9f90ab13a18535ab9b40ee4ed9606477f3775e06e80d8b4ba10fb854a20a",
+    "docs/WORKFLOW_RU.md": "ead7caedc32b1c20f3ac291ffa635eeff500b918c097467b6facce2213c49a0a",
+    "project.json": "c969a24802847ceef2e690cd630a6bdd326147d8dde5dcbf8aec54634c6c2bc4",
+    "reference/studies/lc-filter-ltspice/mesh-20261130-tp3-ripple.pwl": "1e2ee857a4c84058606463c0c74e92ddc83138bd69d5ca997b6e17ba5da230c6",
+    "reference/studies/lc-filter-ltspice/mesh-20261201-filter-final.cir": "0e0bb9f4d3973b3d220e5821e02a32f3a25dec4bf8037f78bdc6eb1e60bb9500",
+    "reference/studies/lc-filter-ltspice/mesh-20261201-filter-final.log": "f1cf5a924aab3bc49707d947b096754eadf9c3039f61134804fb96071e7406af",
     "shared/LICENSES/CC-BY-SA-4.0.txt": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
     "shared/LICENSES/GPL-3.0.txt": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
     "shared/LICENSES/KiCad-packages3D-LICENSE.md": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
@@ -21,6 +30,8 @@
     "shared/README.md": "2196a1344078aa9e17707691797c4e7a3dfe42b9b679e610102e00cb7c85c06e",
     "shared/schematic/3dmodels/Coilcraft_XGL4020.step": "b6bd76d01981e885ab7167550fa756113c7c8f41f9a80b5c0d8a5ae3be9c8e67",
     "shared/schematic/3dmodels/CR2032_Cell.step": "2e61853937eaed4a26c043eb43a569b183f40fc3d1a451455ee6cdb7bc57140e",
+    "shared/schematic/3dmodels/Degson_15EDGVC_1x02_P3.50mm_Approx.step": "9b35991d6a1cbeda9263205ab9f68e4368228f3a9ea928f38a3e2154c363f6f8",
+    "shared/schematic/3dmodels/Degson_15EDGVC_1x03_P3.50mm_Approx.step": "c654f5e19317526c28adad9ed16c977dc5eb25faaacead6395532de9226a8bcc",
     "shared/schematic/3dmodels/FB1_BLM21_0805.step": "751a8ae26d20698bfe8303aa2fc7ec986a8b9a7154699b94bf2a13d4ad401425",
     "shared/schematic/3dmodels/Heltec_HT_RA62_Approx.step": "8f01259c84ab23507bb623e440bbcba2db85635ddbbfbc85315013359566e15e",
     "shared/schematic/3dmodels/kicad_standard/Battery.3dshapes/BatteryHolder_Keystone_1060_1x2032.step": "221c5c6510ed7e6fa3bd621ccee0bb883d86eb1e0e34ab2e2a32fb4d4ae7548d",
@@ -29,10 +40,10 @@
     "shared/schematic/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step": "887e13de4f738fc711dad723623bb52ad8f0688a7e6c9319c5394b960618fff2",
     "shared/schematic/3dmodels/kicad_standard/Connector_Molex.3dshapes/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.step": "3da19b40bda2d292798cafcbcfaba62e7925ee5fbd0c99701aa26417d1683ba2",
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
-    "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step": "b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b",
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step": "30c87dd7aa515b02055124826d8c4054084971d49d819c644cd6b21295ac52c8",
     "shared/schematic/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
+    "shared/schematic/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
     "shared/schematic/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
     "shared/schematic/3dmodels/kicad_standard/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a",
     "shared/schematic/3dmodels/kicad_standard/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step": "6ad5e98224d02a427d9a6b929a28dbc158b9925fba5adec12db05079f1016948",
@@ -43,30 +54,36 @@
     "shared/schematic/3dmodels/kicad_standard/Resistor_SMD.3dshapes/R_2512_6332Metric.step": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
     "shared/schematic/3dmodels/KLS_TS6604_4p3.step": "12b3864afbb63c919c627dcfe6d0e122fcfd31d0f67970d48b67b4047a153e8a",
     "shared/schematic/3dmodels/NiceNano_Clone_Approx.step": "d0171b50564695dc8925d020891c3b814ea1b3340944900e3f424e6dfdfda088",
-    "shared/schematic/3dmodels/Panasonic_EEEFK1E471P.step": "8725db6b1c1b39e6fd1d8c27f2a8772d692146a237296cada7101262b555b776",
+    "shared/schematic/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step": "b0950e20c08644eec3db65772f8fb84f08d0c1d600cc0fa32169c0818a899f28",
     "shared/schematic/3dmodels/S869M000S003_Approx.step": "f014778833906a7ee87329e0ef6e8959c5eaa838f1694c58b1b39a34db635efd",
     "shared/schematic/3dmodels/SMA_KLS1_SMA002_B_Approx.step": "6d4fe1194d68cf1f6bb598c5a9eca8142b4ff96218b0d503e7e3cd4f3e645574",
     "shared/schematic/3dmodels/Sumida_CDRH127_LD.step": "94832871efb6205b0fb77c3eaac46e01d9efcbe52f2ebd014d618ab59f0b05be",
+    "shared/schematic/3dmodels/Sumida_CDRH127_LD_100.step": "d75e6f4d3cbc15356f402a08af059f69747d109662b5137d4802d7931b64d69e",
     "shared/schematic/3dmodels/Sumida_CDRH127_LD_101.step": "265f65dc07053daaac33a0108cd1bee9a0c71254f2f165f372a7b99773cb2199",
     "shared/schematic/3dmodels/TDK_B57861S_Vertical_Approx.step": "605a437a0adc4d4ea826ad05a57c8fddf7ad756bc49f4fd55659f5e829762dc2",
     "shared/schematic/3dmodels/TI_DCT0008A.step": "5507e436c9a888714db3be0ead2e8a9dd78ebebcb8ebf748070695de62ec673e",
     "shared/schematic/3dmodels/TPS63802_DLA0010A.step": "e5e3775caacbf170bd75cf228bb8f9e615edc705298a8c430399939a4b3fd667",
-    "shared/schematic/BatteryMonitor.kicad_sch": "75e1259cdeaeaec07447fb8987b52d63affad51b5ca59126d4b642d29c6d83f3",
-    "shared/schematic/Converter.kicad_sch": "4028abf4f34577e3ad2c9652c3af8b873183b59f15fac9db7875ec6e4f337cd1",
+    "shared/schematic/BatteryMonitor.kicad_sch": "c437eaa69661d1180d8158702e6c9f0b9426c5a6da3f20b393640a19d0830b79",
+    "shared/schematic/BatteryProtection.kicad_sch": "dbd7c676dc86e3e9fd2b017098a4a810035b58735ba3c7bf2a5b8b9dc1a9da4b",
+    "shared/schematic/Converter.kicad_sch": "860f993bfd16ef91bfe12c00533860d378e8209ad1ba49fb6b1348f79eb00925",
     "shared/schematic/datasheets/LM393XK-Runic-datasheet.pdf": "deef619283f72ffca88edec89b63f7bb21b92f39e30a4d77501c68f83325ef71",
     "shared/schematic/fp-lib-table": "929ebd8ad899d3a0c4231cffab5f806e51cf756a4f2dc32f538793e41bb6aac7",
-    "shared/schematic/LTO_Balancer.kicad_sch": "9fda95356f06a2c28a4019c9cf88150eb7823c19dd7c9e3121db1e1a019a4217",
-    "shared/schematic/Meshcore.kicad_sym": "19d4253538c44e5035b8866fef46422965dbf2c815ba1079547e4142a655886c",
+    "shared/schematic/LTO_Balancer.kicad_sch": "22445456894aebe8d44b9feb4e03cf4ab72b99cd3524d483bac04b8fdf8cb58d",
+    "shared/schematic/Meshcore.kicad_sym": "ffa91a9648ea4e3ef0d877036ff60543c685777d65a3d86295bb76a94f1b93e0",
     "shared/schematic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod": "318b78aa5d1358a85ee459ab3066c94891e282421ccde246afc1680b9b5e97f9",
     "shared/schematic/Meshcore.pretty/C_0805_2012Metric.kicad_mod": "0245e163141ea35355f5f869c5fbb49e9341062d4bf9fcfd2bc6828619e17b55",
     "shared/schematic/Meshcore.pretty/C_1206_3216Metric.kicad_mod": "f3edc714e67d7692a1b69be6d55d0510da3827e65e6e319a0f650d234eabc6df",
-    "shared/schematic/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod": "f168d5807d1652894dc96a4d313a880066dcec89e626523d0f15a3ff3040c895",
     "shared/schematic/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8.kicad_mod": "f708ddb39401254d61ae133a1c9fa7503bf0807057d07d5ae4a77ae8988d7a9d",
+    "shared/schematic/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod": "a77718a57d71b58470151204096c4f66a4cdb4d8a239657ae6a9840b96d821b4",
     "shared/schematic/Meshcore.pretty/D_SMB.kicad_mod": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
+    "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x02_P3.50mm.kicad_mod": "58766e37c41d583123bc8999a334bb19028b16203f3cf21cc7c28cede1052e32",
+    "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x03_P3.50mm.kicad_mod": "7f8bc0e0cc22bf6919fb1980280f8ef013401f8bc63cacd6e3710607b14ad130",
     "shared/schematic/Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod": "05ade9b3116576a9570b4b78f95209b59094b27b3fe21d523016d959f61f564b",
+    "shared/schematic/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod": "2e80c725959af26e62785975ac054d5ddd30382fb912c398384ee7c11dfa33e1",
     "shared/schematic/Meshcore.pretty/HT_RA62.kicad_mod": "fd2071032464197b8483f57a3e85ac808193e368e3865887e9ac70206697fe2b",
     "shared/schematic/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC_HandSolderUniversal.kicad_mod": "473b20fa7136b5122648a3611793aa0520de9c7f2236916fe187fa14f415b247",
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LD.kicad_mod": "a980e32083b08ff442be4d6ae5eaebdaf8918529ab5bb2e1a0a1922e431a0bb7",
+    "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_100MC.kicad_mod": "058fa209d14b32427b0e75965bf22607be7f213e7af9508b1ec754a2c9bef3fe",
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC.kicad_mod": "0e84c55693e604a1f3e7f6dbe43986e627c869f02617824f32395cc501e3d6c3",
     "shared/schematic/Meshcore.pretty/LED_0805_2012Metric.kicad_mod": "cf411dd95dab5fe0328bb91e21f50e36223e4f0ea61dfedc1127f34b468ccc8e",
     "shared/schematic/Meshcore.pretty/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.kicad_mod": "9333ce84456f5cbd85bcc36980085a2d2b35bf668a6043598612aae652f0f6bf",
@@ -74,7 +91,6 @@
     "shared/schematic/Meshcore.pretty/NiceNano_13x2_Socket.kicad_mod": "e7c3d67ad190087bc3815f1507128fc58edb6702c2933674df83903e69eae219",
     "shared/schematic/Meshcore.pretty/NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm.kicad_mod": "d1d75d6ce06cd9c54e9b9d8d969cc00ac04b1c8a635f03d6e85904852d00be19",
     "shared/schematic/Meshcore.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod": "90b45314629b57ac278649ebafdfa8aeb3f79c6e20bc71f294b279b784be02b5",
-    "shared/schematic/Meshcore.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod": "892f6289bf311ef6810ce42606e71cbaf4e4feb8493fb83b6d1391b6998f02c1",
     "shared/schematic/Meshcore.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod": "906bc3adf7c87d2b3496fe94df71a27770b52209927afba229bbe8897538df50",
     "shared/schematic/Meshcore.pretty/PinHeader_2x03_P2.54mm_Vertical.kicad_mod": "02640a7f224591afefc46b0772b221054f92a78501e62ded52c166c7e4b62344",
     "shared/schematic/Meshcore.pretty/R_0805_2012Metric.kicad_mod": "41c0c5c598372e0192c80b5da923156b1ebf0d448ba7594620b461b4558dfb7a",
@@ -83,7 +99,6 @@
     "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R1.kicad_mod": "2ce2c5b92ac40c28d7c12bf41822d00bb2753b40b98674b09341553ebe85a925",
     "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R40.kicad_mod": "9ae6f1bfb0e065070675e54da24667edacdf4301032bbccdf26df6660ea72ad5",
     "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R41.kicad_mod": "a2edca61e99f9d526fa3b20536bd9ac9954ef45d78458dc5fecb5ae142b5c0fd",
-    "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R55.kicad_mod": "dac7237fe73581b3e094456591c62bdec1719fe7a749c416e0a9d62c3f9678d3",
     "shared/schematic/Meshcore.pretty/RF_Cut_Link_0p6.kicad_mod": "73bd9b0b9a1fcfb75c49fc765fdea95ec68e9d3a96f232d7b901f4a69a8ef9ba",
     "shared/schematic/Meshcore.pretty/SAW_AEL_DCC6C_S869M000S003.kicad_mod": "3b08ea99d29618d691da35c6803a66b3714d391cc34756c790a8238b57be5f9b",
     "shared/schematic/Meshcore.pretty/SMA_KLS1_SMA002_B_Horizontal.kicad_mod": "a6ac815b98c0c3345ecf2bfcba79d1e8e9a8e513b828383c34a098945fcb21f4",
@@ -96,14 +111,14 @@
     "shared/schematic/Meshcore.pretty/TO-92_Inline.kicad_mod": "b3b1292f098ae1e8197761170e29fa91c56ddae16a96cb9936b6d893a1d7e778",
     "shared/schematic/Meshcore.pretty/TPS63802_DLA0010A.kicad_mod": "24d0f2becb9ec1c6b0840ecd46221e9e3a781b94c0cc926b18d09178c4b98952",
     "shared/schematic/Meshcore.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod": "13f3e661d41daf99a48abae25d82fff9e31d24f7361004050d3e087208ca7f5a",
-    "shared/schematic/MeshRepeater.kicad_pro": "803dbee50a78b732c6a49bb499e3ff0db99058fe5e3bbadee11c2f4d1a93c8e7",
-    "shared/schematic/MeshRepeater.kicad_sch": "79ebc9e4927ec3d1f5234a517e3c652eec7eeeb716266867f88ba1fcde093941",
-    "shared/schematic/Modules.kicad_sch": "cee0f969ea2eaf888e752c03698fe9c1fd7f6618aa6930cd359493c9fc4a1505",
-    "shared/schematic/RTC_IO.kicad_sch": "cffcff7343eb5a1df3f098f8521e3bf5ff31fae8c6e55f7b0e2f01f1eeaa2df8",
+    "shared/schematic/MeshRepeater.kicad_pro": "b5a3b5a13fe05efe62b57ff8734eca78883de712c5381efbe3c55b90149dede7",
+    "shared/schematic/MeshRepeater.kicad_sch": "2229055a72903d61014cfb11046c9f253b787368d775c692372a8dc4a60aab51",
+    "shared/schematic/Modules.kicad_sch": "9d6ec5508d3bd13e7809a4c2128b4095d9bdc049b83b37771e8d3ae19101808e",
+    "shared/schematic/RTC_IO.kicad_sch": "48ad3669cf6179bf44ca5dc7cb22b70dd9b9eada8731bbe06f6b2643eb8f5140",
     "shared/schematic/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "shared/schematic/Thermal.kicad_sch": "0a76470cef9ab0c903d9d4e81c6a3374c4c0b65f2c0a4ea2f1eaf3c8f2390180",
-    "shared/schematic/Watchdog.kicad_sch": "846032eadccb27833c476066867db0204c9d8953427cff4f57479079b8072749",
-    "shared/variants.json": "f05c7ee3616ff9d1c7ce586d497d73a0982ba30d1da486ff8c5676649d3b0c42",
+    "shared/schematic/Thermal.kicad_sch": "7f04cfd4f1a3ef77ed2dc090e83838c6c1d561a604ba9eb53c37df616d17c3b6",
+    "shared/schematic/Watchdog.kicad_sch": "80c86a0bb0aead4804e2dd2670a5fa393abf6188d61f21667d0ec89b37b8f9bf",
+    "shared/variants.json": "24e470324ca987fe0dad3fd008255b381942232105e4c8c87248bb2ab623ad17",
     "third_party/NexusBV/0.9/api-ms-win-core-console-l1-1-0.dll": "6b0c4b6372321d49d2e034108d32d6a98c6a14440585fcd177810510fa0f7d6a",
     "third_party/NexusBV/0.9/api-ms-win-core-console-l1-2-0.dll": "dae23a9777741f98cf74d6cd580e287d459baa81b00a18e9fa9b9db4e52858fc",
     "third_party/NexusBV/0.9/api-ms-win-core-datetime-l1-1-0.dll": "276db780115fcb521b5a8761d739f4b8cdcc8ecbfbb14eb6511147d09d79c630",
@@ -199,18 +214,18 @@
     "third_party/NexusBV/0.9/vcruntime140_threads.dll": "219915cf20822f34d5e7c1fdd4e21ae7f3396881096c51036225fb8f84b47afa",
     "tools/project/build_bom.py": "afd4fa60ed0b6184b1d399cff0b4fed72ff12a4d8c18751d0e2e8310cb58c6e0",
     "tools/project/circuit_io.py": "0b3ea20d82c7cf36cc74226cfd0ec413ed975a317c1a85ec88b9c73592f72c83",
-    "tools/project/release.py": "7b774da6c58084f74076c3b172cf3d8182c1addf6bec3e1955bf2caefcf22a20",
-    "tools/project/release_boardview.py": "1f680f36dd10d7cbe732db3804ba8ee6142034269c3e892ee4156226a404babf",
+    "tools/project/release.py": "fd9285c394fe47abc79b8115b78b1f4866f328097cbc409191fbf479115deb2b",
+    "tools/project/release_boardview.py": "16b5974077347d6de5978a5f2a4ebfbdc2234ebd0f7f40c5f34ba4a4ad38f12c",
     "tools/project/release_bom.py": "426c7d0bd949c369803714823c514504c45e5893d1688e40c4b01e6f814c523f",
-    "tools/project/release_pdf.py": "f01d8d7b3d9dd9905b0ad224c5875ddb208d4de2026acffd9ced3eabfc807915",
+    "tools/project/release_pdf.py": "2c31b64a5bfbfd3988a5d542244a8339e238eedd591177efb53fa1066f914a8e",
     "tools/project/release_routing.py": "2418c03a203bccb1ff85411d45d985687434538aa9a419853d1d88414b19fea3",
     "tools/project/release_watchdog.py": "dd8877a2d80b0f793fe7eb9aa446c73c11af1aaca35cba5fae1fa7cb37dde0c8",
     "tools/project/set_versions.py": "a131e3ef8b0ad2ec45ea80df0045d85d7ca03928fd72c2038e1ee6856bf2c7dc",
-    "tools/project/tests/test_release_boardview_export.py": "92b135dafd0a85d586d5c1676fc5cc5c34eacec7cd88276ef9ccdbcb6cb6993d",
+    "tools/project/tests/test_release_boardview_export.py": "28931a4054e521e3dc2041c2d6c63f0a07efc3dd6558504a10f76099f37757fa",
     "tools/project/tests/test_release_boardview_packaging.py": "6d08191a37efdffdea2b0bd7e61b94235668b0f892d4d5108a967e8f1bc14f47",
     "tools/project/tests/test_release_model_dependencies.py": "9c0ada30f313b991f1f95c8e341138ce429374bfa9f1e7421640ced20cc72475",
     "tools/project/tests/test_release_nexus_bundle.py": "bac9a923ac65d281486bc51d77186da7c69922a6b41ec2b68f48bc62676e17be",
-    "tools/project/tests/test_release_pdf.py": "1b9bafb070930439041572e5b860ad53611d49f10be837c6f25761891e615a06",
+    "tools/project/tests/test_release_pdf.py": "950e4b9697a9784f7d94c07ca133becac2c247d00e08914e04805d3bc2b658e8",
     "tools/project/tests/test_release_pdf_packaging.py": "773524fcb3bf68e668da54e9f359428d90793d7b3d6aac94849a4d018f7ac152",
     "tools/project/tests/test_release_routing.py": "6919319565873e1ce0db917eaca07979ef96cd11df56b3d3bf602bbfd69f7066",
     "tools/project/vendor/pypdf/__init__.py": "612ff566b4378c13c7b1180cb2da89ac0b6cde5500a63fe530e30ae6a88b1b9c",
@@ -272,7 +287,7 @@
     "tools/project/vendor/PYPDF_NOTICE.txt": "7e6ac13224e14af36c63e6680f2af27c60f723abf1fa70cc57f66ccb5ac43655",
     "tools/project/verify_circuit.py": "5243485bd74b6aa45fde5432697172f28d44f03e4815633fc3921e9c0d5c0b31",
     "v2/AGENTS.md": "48ef3458b3853e8e145c8231f7d5c054a6788c0d3460c8fcd225f61afce32d6b",
-    "v2/bom/COMPONENT_BOM.csv": "4f3b68d852efe312bc26899b62abe6bf83bcfda580c02c92c7ccfb8beed8bb0d",
+    "v2/bom/COMPONENT_BOM.csv": "9bd10d7bbf7a607374d66b384052a0d330c184806760d3aba039c2657aec259e",
     "v2/design/MeshRepeater2_Logic/3dmodels/Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror.step": "ed5ad656238fbe0fe461e4a34226c43435d43953d97af4fec3e923c6837a92d0",
     "v2/design/MeshRepeater2_Logic/3dmodels/Connfly_DS1022_1x04RUF11_B_Horizontal.step": "dd9d778a4e3e67b0018f1d884854148ae154d7562d92b23a8ad04a3e7930244b",
     "v2/design/MeshRepeater2_Logic/3dmodels/CR2032_Cell.step": "2e61853937eaed4a26c043eb43a569b183f40fc3d1a451455ee6cdb7bc57140e",
@@ -290,9 +305,9 @@
     "v2/design/MeshRepeater2_Logic/3dmodels/SMA_KLS1_SMA002_B_Approx.step": "6d4fe1194d68cf1f6bb598c5a9eca8142b4ff96218b0d503e7e3cd4f3e645574",
     "v2/design/MeshRepeater2_Logic/3dmodels/SW_TE_1825027_2_Side.step": "d53707421560c16fdad511f3a99bb7216d5d0036c81b053b67006d0c5dc47316",
     "v2/design/MeshRepeater2_Logic/3dmodels/TI_DCT0008A.step": "5507e436c9a888714db3be0ead2e8a9dd78ebebcb8ebf748070695de62ec673e",
-    "v2/design/MeshRepeater2_Logic/asset_manifest.json": "6d94b6f9a7400e957ffa0198538d578b07bfc775af750325f5ed268442cf6001",
+    "v2/design/MeshRepeater2_Logic/asset_manifest.json": "fc4bb2851e920c315c377f25b7eb0849b897015e48ae8f0feb2291c8bdc63942",
     "v2/design/MeshRepeater2_Logic/fp-lib-table": "171b2bbb3fe5852d6777efc914cd42ec7939276e17cd6028dc151abd75600aeb",
-    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "cda940ee75c5fd893f60d82f571eecb98e096ac2f97de0e5c9e6fa1ad8302fd4",
+    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "bf4c479c364a312a0ed3a928ee1727f361352566cac1e87ae099ca44a95bc3a7",
     "v2/design/MeshRepeater2_Logic/Meshcore.kicad_sym": "ad28b9cb641d3c7dd82e5880e678eb834fa577991ed7e45d8c2dcaaf6c53f699",
     "v2/design/MeshRepeater2_Logic/Meshcore.pretty/Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror__V2_J201.kicad_mod": "3ec8edc2e11cad50baa69746e523417f255058e59c72becee9c5c6ce0354457c",
     "v2/design/MeshRepeater2_Logic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032__V2_BT1.kicad_mod": "1501442f0893ddaf6552d40fc770de5f478827edf83f8359127041aca680467f",
@@ -352,22 +367,24 @@
     "v2/design/MeshRepeater2_Logic/Meshcore.pretty/TestPoint_Pad_D1.5mm__V2_TP7.kicad_mod": "e801fe860242115d0da7872680ede2db011a9be5354eb56417bdbcd4366ae96e",
     "v2/design/MeshRepeater2_Logic/Meshcore.pretty/TI_DCT0008A__V2_U7.kicad_mod": "74dfc7adb2ceac3dd76aa928b0c0afca2494c9ac51e5e6c7a5dfa71610fb1893",
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_dru": "90c9b0a954772947bd20337728bd640235bb508fba68315a820b7ea3f791c783",
-    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pcb": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pcb": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pro": "81c89780c7b6b28f7cc593de504cfa628e3be76e332baac1d168a309b145588f",
-    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "073770664ac6f4d5001656c11ad1ff2c7a8563e2dbe2f8e0af9c42cb77a92652",
-    "v2/design/MeshRepeater2_Logic/model.json": "64ebbf49ed1123068b727b7e7e82308d558ce92a2e7cd793ce3e1ff6698817ba",
-    "v2/design/MeshRepeater2_Logic/routing_review.json": "0453cbbf17ef109e08642a2f0117ec65c9387f858a7871d73ae24ff8e213d0de",
-    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "2c2da52d9ab00c21353bac8411722a257aa997d7752ad8558465a0912bd98126",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "2aeb18e1638632af716344a60599f05276417cb9599132cb2facb4b519326a76",
+    "v2/design/MeshRepeater2_Logic/model.json": "82fc8cd957ff4e1f1a075720b653c3ce0a6360828e794e502b2afd66a53aa89c",
+    "v2/design/MeshRepeater2_Logic/routing_review.json": "4af98cc43a9e51b0b14e079ebcb99750dcb05c5f58679c5974975822bbfe264a",
+    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "72eaec680291db98173b4d52230f52414daee6b694a8607ed24d708c039c36af",
     "v2/design/MeshRepeater2_Logic/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "e850c878375bb0f90a5b30c99319b6d4f209702a5c29a43f520e1fcfc2249b2e",
+    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "252e15a4939b47623fef3ccda167ac24e0c5144647ae7b07dcea2b209b85e1ab",
     "v2/design/MeshRepeater2_Power/3dmodels/Ali_PinHeader_2x06_P2.54_L35_A3C6.step": "6c3b89f1642be4b67bbb3d6e4cd25c2380da0effc8cfce1dea55820ecc9f2a53",
     "v2/design/MeshRepeater2_Power/3dmodels/Coilcraft_XGL4020.step": "b6bd76d01981e885ab7167550fa756113c7c8f41f9a80b5c0d8a5ae3be9c8e67",
     "v2/design/MeshRepeater2_Power/3dmodels/Connfly_DS1022_1x02RUF11_B_Horizontal.step": "97b34b324963c474facb9d156c2d171d65e83cca5a6062225a861bda1dc6cc93",
-    "v2/design/MeshRepeater2_Power/3dmodels/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step": "f7e2f9fd5ff4ac2a9f79f3db63ec7258d8404cd990eee6790a0b93cc10966912",
+    "v2/design/MeshRepeater2_Power/3dmodels/Degson_15EDGRC_1x02_P3.50mm_Approx.step": "3516f614910cf1c2de9d01f0b38a52e9392c504fe864fdd0d3b65a865e4541b9",
+    "v2/design/MeshRepeater2_Power/3dmodels/Degson_15EDGRC_1x03_P3.50mm_Approx.step": "9835fb1001a0887820f1cc588d237e0e2d67ffac5a9d7b2de805d95908e03a10",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/C_0805_2012Metric.step": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/C_1206_3216Metric.step": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step": "887e13de4f738fc711dad723623bb52ad8f0688a7e6c9319c5394b960618fff2",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
+    "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step": "6ad5e98224d02a427d9a6b929a28dbc158b9925fba5adec12db05079f1016948",
@@ -376,20 +393,21 @@
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Package_TO_SOT_THT.3dshapes/TO-92_Inline.step": "f0b61c32ecbf0067157adc5a3d4966ceadf5d6dafe93c51af35f76c41c71a54a",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Resistor_SMD.3dshapes/R_0805_2012Metric.step": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2",
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Resistor_SMD.3dshapes/R_2512_6332Metric.step": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
-    "v2/design/MeshRepeater2_Power/3dmodels/KLS_XH_L_KLS1_2_50_04_R_Horizontal.step": "9fa15b1ba0ef6d0b4f0b4fe803e9259a6695c6f5f259a4073ef069baa21bc8e7",
-    "v2/design/MeshRepeater2_Power/3dmodels/Panasonic_EEEFK1E471P.step": "8725db6b1c1b39e6fd1d8c27f2a8772d692146a237296cada7101262b555b776",
+    "v2/design/MeshRepeater2_Power/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step": "b0950e20c08644eec3db65772f8fb84f08d0c1d600cc0fa32169c0818a899f28",
     "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD.step": "94832871efb6205b0fb77c3eaac46e01d9efcbe52f2ebd014d618ab59f0b05be",
+    "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD_100.step": "d75e6f4d3cbc15356f402a08af059f69747d109662b5137d4802d7931b64d69e",
     "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD_101.step": "265f65dc07053daaac33a0108cd1bee9a0c71254f2f165f372a7b99773cb2199",
     "v2/design/MeshRepeater2_Power/3dmodels/TDK_B57861S_Vertical_Approx.step": "605a437a0adc4d4ea826ad05a57c8fddf7ad756bc49f4fd55659f5e829762dc2",
     "v2/design/MeshRepeater2_Power/3dmodels/TPS63802_DLA0010A.step": "e5e3775caacbf170bd75cf228bb8f9e615edc705298a8c430399939a4b3fd667",
-    "v2/design/MeshRepeater2_Power/asset_manifest.json": "761f77fd39866762638cc9c198cf2f60659489fb57145a6db6484ad336226e54",
-    "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "753e3a3c0215d70d369d789cab51799e0642ae5f2c38920cfe1f4d08dc0f5bc8",
-    "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "aa7caacb2c63193c80ce959e2ef39d4c96890accf3cde614ccece4f238c9bdce",
+    "v2/design/MeshRepeater2_Power/asset_manifest.json": "7d02b14e1f846aea9412b37d9ccd481d091d468d312fbe344d7cb1644b8e0a1e",
+    "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": "bc7a1d3d408efbb87444a89928168259917aec944b5ea71320f7d800baac5da3",
+    "v2/design/MeshRepeater2_Power/BatteryProtection.kicad_sch": "6e916de15c7506234f9aee3a4700734cea2fc5f67c5dd15854f5c5643c1d0a05",
+    "v2/design/MeshRepeater2_Power/Converter.kicad_sch": "a3f152edef17dbfaa5a6addde0cdfa58ccac4c4890d22d8a7d21d45d4793eb9b",
     "v2/design/MeshRepeater2_Power/datasheets/LM393XK-Runic-datasheet.pdf": "deef619283f72ffca88edec89b63f7bb21b92f39e30a4d77501c68f83325ef71",
     "v2/design/MeshRepeater2_Power/fp-lib-table": "171b2bbb3fe5852d6777efc914cd42ec7939276e17cd6028dc151abd75600aeb",
-    "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": "49fc32851654b9b15582ed0bf2f3d06ef13becf042e87d7a5d985ccaf4e6d628",
-    "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": "d1824f8d8469dc0cca0ac65bf9f9d7c0331528ce6ead5e87c5de220ec375767e",
-    "v2/design/MeshRepeater2_Power/Meshcore.kicad_sym": "2ad8b351c2560008a96639771e8f8bd6e2e47bcea14fab5304b9aba5095ac903",
+    "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": "9d734f0fdfc569a25a2eab49b01a9f058fe49fa69486869185cc3923350fc337",
+    "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": "c3a5da8e18dfbc74043a3b903f047a5ae96830ed74f78894a907801c5a72a5e4",
+    "v2/design/MeshRepeater2_Power/Meshcore.kicad_sym": "44cf1849a7fd4dea90778c21093034d73f88bfedcfa68069ef332c780a9e4d87",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101.kicad_mod": "e28fc64ab6aecd4f4aed892a02befae5d36b93b30e8d51706949f9218c567ba1",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric.kicad_mod": "7242d437b4826cde2a85ed7ef657becfe27591355e2783caf77168e4993aa13a",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric__V2_C12.kicad_mod": "8085cef41a66b31f80e812a0702a481c3443636255baf28d6228af9be2d3a9fa",
@@ -411,19 +429,20 @@
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric__V2_C7.kicad_mod": "4e299f689f60ebdf35ae0477b29a8011333210aaab58e185ec6362bdefddb1f9",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_1206_3216Metric__V2_C1.kicad_mod": "8a01df7b01d91fd0ed73e3ea6603dbcb0422463b8accedca7cfd04f3dff8bb78",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/Connfly_DS1022_1x02RUF11_B_Horizontal.kicad_mod": "c6c6e08d554fecda55f0758f1d7d6e34c45746aa2689e03f3b7804700015e73e",
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod": "f168d5807d1652894dc96a4d313a880066dcec89e626523d0f15a3ff3040c895",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8__V2_C8.kicad_mod": "cb8d3ea651fbb669b5fc1cf3738b58bfbc240886d8ecf6c3d3e06ed790736d27",
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod": "e2e012d9b92daaa1c33074a714dc9d68334716257d16ae31e087d1e4d296ca53",
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB.kicad_mod": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB__V2_D1.kicad_mod": "97f4805a14c76d95a23400dcacb1a4d269db24ba783ae372842c9a986de2a97c",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB__V2_D2.kicad_mod": "2a5b27f5f08cbf12513a200450ae10147e24e16c7f41a6b36bc317b6cc75410f",
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/Degson_15EDGRC_1x02_P3.50mm.kicad_mod": "b386190865b622e3c9be69857721d25bb999c7bd70889e4b3f9d73121a9210b6",
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/Degson_15EDGRC_1x03_P3.50mm.kicad_mod": "f6f8e6c74e1b246a3ad0eebc8a210b78bc93046240d4ac71081f3d2481fd6404",
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod": "2e80c725959af26e62785975ac054d5ddd30382fb912c398384ee7c11dfa33e1",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H1.kicad_mod": "43004e67ae19c935200823a61bb242979a41540bb9b4d76cc8e5dd06631a4068",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H2.kicad_mod": "af334217815225c99efff62c9b00e98c2ba024442e5620d396bd7317dc098eff",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H3.kicad_mod": "d302ba5070fd9057f15d9a8ee2dd18650be4fdf2d55ae46268a203f415e51234",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H4.kicad_mod": "0f6f065744b305815c720df542a2bf4e12df6cf26b82fd052a28e595c17cb2af",
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J7.kicad_mod": "323ca0f95785353e9108da8cb31e3fbca575a2642848b239bff686a9a9a23951",
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J8.kicad_mod": "82efab49123c34669a2a9c7ebe3fc45ae7fe27610cb4729cc5ae89a696f1f4c5",
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/KLS_XH_L_KLS1_2_50_04_R_Horizontal__V2_J12.kicad_mod": "ed19d58492cc72211feed44ba0f149fdd952df37f146a66cee28ed3ae4e16fce",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC_HandSolderUniversal.kicad_mod": "473b20fa7136b5122648a3611793aa0520de9c7f2236916fe187fa14f415b247",
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Sumida_CDRH127_LD__V2_L3.kicad_mod": "d319480f5245aaf00790f4ccc768cd755e306deee4319af87b5c414232f2d985",
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Sumida_CDRH127_LD__V2_L3.kicad_mod": "5b6fb8e02b720109a3abe19cf91aca1215d4964eb69ce121b2fc5ec001803d64",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Sumida_CDRH127_LD__V2_L4.kicad_mod": "1e7d7d138a8d991d5bb8c0b3c8f9a5bfbd9450fc39ddff761fdb8d9f5da1604d",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC__V2_L1.kicad_mod": "6e79a06523235fe6d2f0b417136f0346f8f7cfd9304bad49ff12338985a91b22",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/LED_0805_2012Metric__V2_D3.kicad_mod": "9f80251dc3013ed781879ec6009f164987a78cd7e1f987aa8c8599bb0a01e893",
@@ -473,7 +492,6 @@
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R1.kicad_mod": "2ce2c5b92ac40c28d7c12bf41822d00bb2753b40b98674b09341553ebe85a925",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R40.kicad_mod": "9ae6f1bfb0e065070675e54da24667edacdf4301032bbccdf26df6660ea72ad5",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R41.kicad_mod": "a2edca61e99f9d526fa3b20536bd9ac9954ef45d78458dc5fecb5ae142b5c0fd",
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R55.kicad_mod": "dac7237fe73581b3e094456591c62bdec1719fe7a749c416e0a9d62c3f9678d3",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm__V2_U10.kicad_mod": "cdb79a8524c0df9d432aec5c0e2fb1fff96ac018a51cb3b4cd4eaa5036f6affa",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm__V2_U12.kicad_mod": "3fd93fb406a24507edb69d761c8ced69d9ce69a67308b65d7b891b06baf26c38",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOT-23-5__V2_U8.kicad_mod": "cc3ad487c7fdbee6a49f2847b26c6831c9f3fa1561f328df2f124c6869604e84",
@@ -490,19 +508,19 @@
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/TPS63802_DLA0010A__V2_U2.kicad_mod": "88806889f539625f5f4933f8d87d052fccad25f1f2232866f763cdec13724c3f",
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/TSSOP-16_4.4x5mm_P0.65mm__V2_U1.kicad_mod": "03c725f2faefa23b61c822d0d304b53c44bbb41e8357c7da4c728e288c40e840",
     "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_dru": "7d26c90af126d96870bb398b1ebb9b4794a676f3d12924c3dccdce8b3135b116",
-    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pcb": "ad46433c7597ca96d42a6b1daf29a19e3b2a1aa4ef645e37f321cbe1ccfbb11a",
+    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pcb": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
     "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pro": "1636a5d25739cb9333e749735ecd56b54ea4e704ea0283fe3f85fa5177a5f10b",
-    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": "4b193b0546a6c9fcdae4ac1ede99c2c0fccd0ee4136d2a0f723f1249319c699d",
-    "v2/design/MeshRepeater2_Power/model.json": "250891ab441a93cc8deac12e54449a7602fe30597d07e1316c0957a117b92f70",
-    "v2/design/MeshRepeater2_Power/routing_review.json": "6762c5d7edb7f977837dd113aa4bf0050ada1d27e736baf17fc00edf77826028",
+    "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": "70f34114c44ea0d35f9610c05ffeb36e4016bf452345af5ce55eff52e1693112",
+    "v2/design/MeshRepeater2_Power/model.json": "10d7d8ef5845ed8d485eb6671cd6d82afcc26c94d744ebee04bdbb8607bf5a60",
+    "v2/design/MeshRepeater2_Power/routing_review.json": "a3309f68474664eaa6e581be658875fd38990152df1c8ed54ba297bd2b9d12e2",
     "v2/design/MeshRepeater2_Power/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": "68c43fd68d7a8b8e7eb4bec475445e83e629ffd3da092796a0ed3e4ad7203f17",
+    "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": "ea9965ecc01c8c3f4ae393dfce808b4dca5b444f3fca0babaae1e2c41ca84b52",
     "v2/design/MeshRepeater2_Shield/fp-lib-table": "e6ce915eabd35abb311f2c32f3508cac976df828b04bbd8b0d0f911ee8d1fea0",
     "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_dru": "7d26c90af126d96870bb398b1ebb9b4794a676f3d12924c3dccdce8b3135b116",
-    "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pcb": "8f7a013d0de4de1febcd16378dd3d02488d17276acca1ffff029464166e7d6f6",
-    "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pro": "c83b0c4fa0ae734d9c43ed2ed456a4738de551166f6c43e28463a343c41b773d",
+    "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pcb": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
+    "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pro": "03043f3b235a19ad5a6f2df4781dee94b3433540c2d435d216df3240a0f908da",
     "v2/design/MeshRepeater2_Shield/README_RU.md": "9e723ec484f76ff49e0954abd1ec26437df6de4cf9a4f3611a3f825320f2b996",
-    "v2/design/MeshRepeater2_Shield/routing_review.json": "85222457009856a83eb86159a17b2461429aa097162b3bacb9eb811df54d2596",
+    "v2/design/MeshRepeater2_Shield/routing_review.json": "724584613b2a27598248c4f44f40307ac08b87d0c58709aed472e377250a517d",
     "v2/design/MeshRepeater2_Shield/Shield.pretty/Shield_Foil_GND_Anchor.kicad_mod": "13baff5d722d05e927a9c7b2198ef4c31f3444121c72893afd1f44193698c71d",
     "v2/design/MeshRepeater2_Shield/Shield.pretty/Shield_Interconnect_Window17p2x6p8_R0p6.kicad_mod": "22ad511328b7de9f693717c69dddfaefa1b5d7033c9b5ae00ca7443a11b539a2",
     "v2/design/MeshRepeater2_Shield/Shield.pretty/Shield_NPTH_D3_2_ContactOD6.kicad_mod": "8a54bd74fa7e44aa39ab28628e31c599b9f1f920d75150c56d11efc7a04376e7",
@@ -512,7 +530,7 @@
     "v2/design/watchdog_reference/LICENSE.md": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
     "v2/design/watchdog_reference/main.c": "0c0f57a739c4bf24668ffb39984ebda6414ff91f85c58bf115416285744566f8",
     "v2/design/watchdog_reference/Makefile": "93f5776e2f76552c5dd94ef89edd210e4d29cce60c3cdf1d0f549b72c7ec35a7",
-    "v2/design/watchdog_reference/source_hashes.json": "689e267125b11c617b596c7d993cde37d479b1b73cacc8c4dab46c654d61ae6d",
+    "v2/design/watchdog_reference/source_hashes.json": "9cac9b74fef8e9c8d3e2f9b072d8267fc6071852cc9a57d21c4e6e05bd221474",
     "v2/design/watchdog_reference/tests/include/avr/interrupt.h": "4dc3bc43c08a1a4cdd078d6e4796edd891db446dc99fae527f2f94b0142f6b46",
     "v2/design/watchdog_reference/tests/include/avr/io.h": "f10cf62078112d6b6d31fcbd92b1f21f2f4780f26c39657698aa68d8a583041e",
     "v2/design/watchdog_reference/tests/include/avr/sleep.h": "2536b1349e31ee7f3c53d8965b46fdd228925a935132c75300a4fc8ace57e70f",
@@ -521,27 +539,30 @@
     "v2/design/watchdog_reference/tests/run.ps1": "61bacc678dab1951e3b1550f26acee57ac3119f24ba70db61d40970770cbd44e",
     "v2/design/watchdog_reference/tests/test_firmware.cpp": "8134fb6089879ff363ebabf8962412366ea5aedc4434742d0a6078baf79ded03",
     "v2/design/watchdog_reference/THIRD_PARTY_NOTICES.md": "ba902b91cc42baacd18386125c6f26ffa9951c5dc475d254dca4ba9df6b65096",
-    "v2/design/watchdog_reference/verification/integration_checks.json": "7076a8daeb549aee3e794984fc6b19fea5b4263cabbed65fb4df9956842801b5",
+    "v2/design/watchdog_reference/verification/integration_checks.json": "3bebde1b3d3975e1ca02d02187526b48886982acfb52fd0f814e4b7b43b7f11c",
     "v2/design/watchdog_reference/verification/software_checks.json": "c02723125be4484f4ba61636f63216670ba3bdc6591ff2ea1c4956add104232f",
     "v2/design/watchdog_reference/VERSION": "80aabb827ab4678bd7b1a0a681191b1899eefe630accdcb1c265f70f73132ed4",
     "v2/design/watchdog_reference/watchdog.hex": "f3309241f54871913d068f74021697b4a4a3982eab620c1d9da5364b210b788b",
-    "v2/docs/ASSEMBLY_RU.md": "37f789763e1858594917daa65876ab8d45a07e746c688ee4ae3c24c8acddf73c",
+    "v2/docs/ASSEMBLY_RU.md": "3f85506a97634dd7eb00dede5e223d8258380a7719d0a1e22d04da662ac3a6a9",
     "v2/docs/LICENSING_RU_EN.md": "d3243afa31d5ac2754d83f540a7fce3673757bd747e93eb24ba06db6e82bff44",
-    "v2/docs/MECHANICS_RU.md": "0abd50d4d325520c50fd920c090e58635cd6bf72c03565d0ae8f3ed5e7f279fb",
+    "v2/docs/MECHANICS_RU.md": "d3bd1b132684ea61786790495d7b6f78d8fcd72f966ab3566dfce746cdcd5be0",
     "v2/LICENSE": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
     "v2/LICENSE.md": "913904cb227382764ad24a57eb8a7ac1501207102e6c9060f901ee46d70117f9",
+    "v2/LICENSES/BATTERY_PROTECTION_ASSETS_RU.md": "8c8e7b4d801a780133ea6cb07acc26a1feddde9baa695d6a20f7800f34bc6e2e",
     "v2/LICENSES/CC-BY-NC-SA-4.0.txt": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
     "v2/LICENSES/CC-BY-SA-4.0.txt": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
     "v2/LICENSES/CERN-OHL-P-2.0.txt": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded",
+    "v2/LICENSES/Degson_15EDG_MODELS_RU.md": "eeea487b135e0f28e8a1497214dccba23883a736a363389939c567f7eef90bb6",
     "v2/LICENSES/KiCad-Libraries-LICENSE.md": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
-    "v2/LICENSES/KiCad-standard-3D-SOURCES.json": "a47a17328de0391e51ad0de41dfe886150160ea2258763a0370269c80f23e830",
-    "v2/README.md": "b0703b4e7fd41e56a82e5ca0c8c4d910067bafe6019438cac67a460cd9243cdb",
+    "v2/LICENSES/KiCad-standard-3D-SOURCES.json": "6f16b9daff52205b1f41382e917d36bf18da7db730f4b821acd7ddb16ff8b0ed",
+    "v2/README.md": "83211c63b23f950eed661b06aeb07596fd6996cc1854558ec573a451dfaf28a0",
     "v2/THIRD_PARTY_NOTICES.md": "2d8db678b7b942ceea9d807214343794308e23d7dd314aa0a555362cfa5b87cf"
   },
   "local_dependencies": {
     "POWER": {
       "schematics": [
         "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch",
+        "v2/design/MeshRepeater2_Power/BatteryProtection.kicad_sch",
         "v2/design/MeshRepeater2_Power/Converter.kicad_sch",
         "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch",
         "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch",
@@ -550,8 +571,8 @@
       ],
       "footprints": [
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101.kicad_mod",
-        "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8__V2_C8.kicad_mod",
+        "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric__V2_C12.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric__V2_C14.kicad_mod",
@@ -572,15 +593,16 @@
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric__V2_C7.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_1206_3216Metric__V2_C1.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/Connfly_DS1022_1x02RUF11_B_Horizontal.kicad_mod",
+        "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB__V2_D1.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB__V2_D2.kicad_mod",
+        "v2/design/MeshRepeater2_Power/Meshcore.pretty/Degson_15EDGRC_1x02_P3.50mm.kicad_mod",
+        "v2/design/MeshRepeater2_Power/Meshcore.pretty/Degson_15EDGRC_1x03_P3.50mm.kicad_mod",
+        "v2/design/MeshRepeater2_Power/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H1.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H2.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H3.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H4.kicad_mod",
-        "v2/design/MeshRepeater2_Power/Meshcore.pretty/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J7.kicad_mod",
-        "v2/design/MeshRepeater2_Power/Meshcore.pretty/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J8.kicad_mod",
-        "v2/design/MeshRepeater2_Power/Meshcore.pretty/KLS_XH_L_KLS1_2_50_04_R_Horizontal__V2_J12.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/LED_0805_2012Metric__V2_D3.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/LED_0805_2012Metric__V2_D4.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC_HandSolderUniversal.kicad_mod",
@@ -632,7 +654,6 @@
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R1.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R40.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R41.kicad_mod",
-        "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R55.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm__V2_U10.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm__V2_U12.kicad_mod",
         "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOT-23-5__V2_U8.kicad_mod",
@@ -653,10 +674,11 @@
         "v2/design/MeshRepeater2_Power/3dmodels/Ali_PinHeader_2x06_P2.54_L35_A3C6.step",
         "v2/design/MeshRepeater2_Power/3dmodels/Coilcraft_XGL4020.step",
         "v2/design/MeshRepeater2_Power/3dmodels/Connfly_DS1022_1x02RUF11_B_Horizontal.step",
-        "v2/design/MeshRepeater2_Power/3dmodels/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step",
-        "v2/design/MeshRepeater2_Power/3dmodels/KLS_XH_L_KLS1_2_50_04_R_Horizontal.step",
-        "v2/design/MeshRepeater2_Power/3dmodels/Panasonic_EEEFK1E471P.step",
+        "v2/design/MeshRepeater2_Power/3dmodels/Degson_15EDGRC_1x02_P3.50mm_Approx.step",
+        "v2/design/MeshRepeater2_Power/3dmodels/Degson_15EDGRC_1x03_P3.50mm_Approx.step",
+        "v2/design/MeshRepeater2_Power/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step",
         "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD.step",
+        "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD_100.step",
         "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD_101.step",
         "v2/design/MeshRepeater2_Power/3dmodels/TDK_B57861S_Vertical_Approx.step",
         "v2/design/MeshRepeater2_Power/3dmodels/TPS63802_DLA0010A.step",
@@ -664,6 +686,7 @@
         "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
         "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
         "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step",
+        "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step",
         "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step",
         "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
         "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step",
@@ -772,6 +795,7 @@
     "COMMON_CIRCUIT": {
       "schematics": [
         "shared/schematic/BatteryMonitor.kicad_sch",
+        "shared/schematic/BatteryProtection.kicad_sch",
         "shared/schematic/Converter.kicad_sch",
         "shared/schematic/LTO_Balancer.kicad_sch",
         "shared/schematic/MeshRepeater.kicad_sch",
@@ -782,23 +806,26 @@
       ],
       "footprints": [
         "shared/schematic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod",
-        "shared/schematic/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod",
         "shared/schematic/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8.kicad_mod",
+        "shared/schematic/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod",
         "shared/schematic/Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "shared/schematic/Meshcore.pretty/C_1206_3216Metric.kicad_mod",
         "shared/schematic/Meshcore.pretty/D_SMB.kicad_mod",
+        "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x02_P3.50mm.kicad_mod",
+        "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x03_P3.50mm.kicad_mod",
         "shared/schematic/Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod",
+        "shared/schematic/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod",
         "shared/schematic/Meshcore.pretty/HT_RA62.kicad_mod",
         "shared/schematic/Meshcore.pretty/LED_0805_2012Metric.kicad_mod",
         "shared/schematic/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC_HandSolderUniversal.kicad_mod",
         "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LD.kicad_mod",
+        "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_100MC.kicad_mod",
         "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC.kicad_mod",
         "shared/schematic/Meshcore.pretty/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.kicad_mod",
         "shared/schematic/Meshcore.pretty/NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm.kicad_mod",
         "shared/schematic/Meshcore.pretty/NetTie_2_SMD_Power_Star_A3.kicad_mod",
         "shared/schematic/Meshcore.pretty/NiceNano_13x2_Socket.kicad_mod",
         "shared/schematic/Meshcore.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
-        "shared/schematic/Meshcore.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod",
         "shared/schematic/Meshcore.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod",
         "shared/schematic/Meshcore.pretty/PinHeader_2x03_P2.54mm_Vertical.kicad_mod",
         "shared/schematic/Meshcore.pretty/RF_Cut_Link_0p6.kicad_mod",
@@ -808,7 +835,6 @@
         "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R1.kicad_mod",
         "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R40.kicad_mod",
         "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R41.kicad_mod",
-        "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R55.kicad_mod",
         "shared/schematic/Meshcore.pretty/SAW_AEL_DCC6C_S869M000S003.kicad_mod",
         "shared/schematic/Meshcore.pretty/SMA_KLS1_SMA002_B_Horizontal.kicad_mod",
         "shared/schematic/Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
@@ -824,14 +850,17 @@
       "models": [
         "shared/schematic/3dmodels/CR2032_Cell.step",
         "shared/schematic/3dmodels/Coilcraft_XGL4020.step",
+        "shared/schematic/3dmodels/Degson_15EDGVC_1x02_P3.50mm_Approx.step",
+        "shared/schematic/3dmodels/Degson_15EDGVC_1x03_P3.50mm_Approx.step",
         "shared/schematic/3dmodels/FB1_BLM21_0805.step",
         "shared/schematic/3dmodels/Heltec_HT_RA62_Approx.step",
         "shared/schematic/3dmodels/KLS_TS6604_4p3.step",
         "shared/schematic/3dmodels/NiceNano_Clone_Approx.step",
-        "shared/schematic/3dmodels/Panasonic_EEEFK1E471P.step",
+        "shared/schematic/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step",
         "shared/schematic/3dmodels/S869M000S003_Approx.step",
         "shared/schematic/3dmodels/SMA_KLS1_SMA002_B_Approx.step",
         "shared/schematic/3dmodels/Sumida_CDRH127_LD.step",
+        "shared/schematic/3dmodels/Sumida_CDRH127_LD_100.step",
         "shared/schematic/3dmodels/Sumida_CDRH127_LD_101.step",
         "shared/schematic/3dmodels/TDK_B57861S_Vertical_Approx.step",
         "shared/schematic/3dmodels/TI_DCT0008A.step",
@@ -842,10 +871,10 @@
         "shared/schematic/3dmodels/kicad_standard/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
         "shared/schematic/3dmodels/kicad_standard/Connector_Molex.3dshapes/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.step",
         "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
-        "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step",
         "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step",
         "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step",
         "shared/schematic/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step",
+        "shared/schematic/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step",
         "shared/schematic/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step",
         "shared/schematic/3dmodels/kicad_standard/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
         "shared/schematic/3dmodels/kicad_standard/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step",
@@ -869,40 +898,76 @@
       "bytes": 7289
     },
     "RELEASE_README_RU.txt": {
-      "sha256": "0a5d0f36dc576ca3cd1377f9bface0c92c73b2db703d57420f65d75d069f459a",
-      "bytes": 3263
+      "sha256": "c81ef7fa6685a88ad893c3d9b5b0bd57fad797a21d4ee2ff2ea5af17c4fae478",
+      "bytes": 4003
     },
     "START_LTO_2S.cmd": {
-      "sha256": "741e5ad04596b5469ee6b67c95a85702f34bd27e0ed9d3e61859ef00f8730fae",
+      "sha256": "4c398f29ee791c50f304a84d935f1e2eb3865368b0c1cdf2c50a433282513d07",
       "bytes": 1873
     },
     "START_NaIon_COLD.cmd": {
-      "sha256": "c6c0426a35a9d9f2f409d2421c9c6975c7a7d0c4e2e072dd5389c0b21f66a11d",
+      "sha256": "2c24e04969ff777792a2898d27022f908085aa9e18dc820fcd35e2d9471131e1",
       "bytes": 1917
     },
     "docs/ASSEMBLY_COMMON_RU.md": {
-      "sha256": "a9258c5e6bf148df17f456f718cc07ee8490bf5e20a9afb0b27374621218eb5c",
-      "bytes": 9783
+      "sha256": "ffcbfcdabd46660dcdeef979cb99f16080d13039b2df0662ed28d9f3457aa5fa",
+      "bytes": 13141
+    },
+    "docs/AUDIT_v1.36_v2.19_RU.md": {
+      "sha256": "96f414babb1d00e9abd0635cc683e5e247a842c11982694e2e771116d52d46ab",
+      "bytes": 7565
+    },
+    "docs/AUDIT_v1.37_v2.20_RU.md": {
+      "sha256": "ae7147c95b87aed65ced38621176c642b1ed64a40a5bed1db1c4bd64e093fc5c",
+      "bytes": 14018
+    },
+    "docs/AUDIT_v2.21_RU.md": {
+      "sha256": "a5e6b2f85ef140f4ee43d1203b4338608902f35e8f8a729f46589a1050cbb10c",
+      "bytes": 7944
+    },
+    "docs/BATTERY_PROTECTION_RU.md": {
+      "sha256": "4ed24d13e6cea3bd2bf23711e4bfbf9ad3c10af37a948868c79a09a2ff37b4d0",
+      "bytes": 3737
+    },
+    "docs/LC_FILTER_RU.md": {
+      "sha256": "85e34d41fe86d75452a8e1a71753bf0897880aa1b1dbc6bdabed2d4024427ca6",
+      "bytes": 7622
+    },
+    "docs/LIFEPO4_1S_RU.md": {
+      "sha256": "8440ef096f934cb1f80a98a2baaad281625d90fd58c8d2559dac5ca8c6147b78",
+      "bytes": 10170
     },
     "docs/LIMITATIONS_RU.md": {
-      "sha256": "90622e056277989cd73d6c732595303509151f848c82b282cbfbd578907ac819",
-      "bytes": 18581
+      "sha256": "056f57a43515e40af0bdfd5edfcc43b49a9aa0e7e3af98a2ec4f0961fe77d60b",
+      "bytes": 19979
     },
     "docs/ROUTING_RESULT_RU.md": {
-      "sha256": "d71bfd6b645235f7c5e73ef072e482d153a5dad78e320edfb46e2253af542ea6",
-      "bytes": 15235
+      "sha256": "2704037276877897cb9a355a34a4e8b6dcc4c75094a4c2819ecbaecbaad96245",
+      "bytes": 22070
     },
     "docs/ROUTING_RULES_RU.md": {
       "sha256": "26f038a39374ff1cfc7b3dcae02dad225e189007ad149e3b87bf90618bc5e0b9",
       "bytes": 7751
     },
     "docs/WORKFLOW_RU.md": {
-      "sha256": "2fadd42a482a3bf2e5b185a9843fe9c1c2b3f1bb47c8656919911815ad2fe212",
-      "bytes": 15605
+      "sha256": "ead7caedc32b1c20f3ac291ffa635eeff500b918c097467b6facce2213c49a0a",
+      "bytes": 16468
     },
     "project.json": {
-      "sha256": "12bd22bb63415327348e3d6a9d5c7b34b0a5b463ebd7f08b08086325a256a092",
-      "bytes": 1684
+      "sha256": "1ee48653448e129fa749bedb95ee02e84d1034248e08746f5d8207cf0a06c5f0",
+      "bytes": 2136
+    },
+    "reference/studies/lc-filter-ltspice/mesh-20261130-tp3-ripple.pwl": {
+      "sha256": "1e2ee857a4c84058606463c0c74e92ddc83138bd69d5ca997b6e17ba5da230c6",
+      "bytes": 1250000
+    },
+    "reference/studies/lc-filter-ltspice/mesh-20261201-filter-final.cir": {
+      "sha256": "0e0bb9f4d3973b3d220e5821e02a32f3a25dec4bf8037f78bdc6eb1e60bb9500",
+      "bytes": 2023
+    },
+    "reference/studies/lc-filter-ltspice/mesh-20261201-filter-final.log": {
+      "sha256": "f1cf5a924aab3bc49707d947b096754eadf9c3039f61134804fb96071e7406af",
+      "bytes": 1770
     },
     "shared/LICENSES/CC-BY-SA-4.0.txt": {
       "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
@@ -925,8 +990,8 @@
       "bytes": 8450
     },
     "shared/output/pdf/MeshRepeater_schematic.pdf": {
-      "sha256": "74cabf2ae1ef2d297c1cdaf4f54a110074f9e8f738d2ce40d9dbb8478ae1da21",
-      "bytes": 1901176
+      "sha256": "7e4a1e0c5fc9ea4e0b2299ed311aa576494c6022ea66de76b9c72ae18df7df94",
+      "bytes": 2003427
     },
     "shared/schematic/3dmodels/CR2032_Cell.step": {
       "sha256": "2e61853937eaed4a26c043eb43a569b183f40fc3d1a451455ee6cdb7bc57140e",
@@ -935,6 +1000,14 @@
     "shared/schematic/3dmodels/Coilcraft_XGL4020.step": {
       "sha256": "b6bd76d01981e885ab7167550fa756113c7c8f41f9a80b5c0d8a5ae3be9c8e67",
       "bytes": 285066
+    },
+    "shared/schematic/3dmodels/Degson_15EDGVC_1x02_P3.50mm_Approx.step": {
+      "sha256": "9b35991d6a1cbeda9263205ab9f68e4368228f3a9ea928f38a3e2154c363f6f8",
+      "bytes": 79867
+    },
+    "shared/schematic/3dmodels/Degson_15EDGVC_1x03_P3.50mm_Approx.step": {
+      "sha256": "c654f5e19317526c28adad9ed16c977dc5eb25faaacead6395532de9226a8bcc",
+      "bytes": 111670
     },
     "shared/schematic/3dmodels/FB1_BLM21_0805.step": {
       "sha256": "751a8ae26d20698bfe8303aa2fc7ec986a8b9a7154699b94bf2a13d4ad401425",
@@ -952,9 +1025,9 @@
       "sha256": "d0171b50564695dc8925d020891c3b814ea1b3340944900e3f424e6dfdfda088",
       "bytes": 2792450
     },
-    "shared/schematic/3dmodels/Panasonic_EEEFK1E471P.step": {
-      "sha256": "8725db6b1c1b39e6fd1d8c27f2a8772d692146a237296cada7101262b555b776",
-      "bytes": 551743
+    "shared/schematic/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step": {
+      "sha256": "b0950e20c08644eec3db65772f8fb84f08d0c1d600cc0fa32169c0818a899f28",
+      "bytes": 14649
     },
     "shared/schematic/3dmodels/S869M000S003_Approx.step": {
       "sha256": "f014778833906a7ee87329e0ef6e8959c5eaa838f1694c58b1b39a34db635efd",
@@ -967,6 +1040,10 @@
     "shared/schematic/3dmodels/Sumida_CDRH127_LD.step": {
       "sha256": "94832871efb6205b0fb77c3eaac46e01d9efcbe52f2ebd014d618ab59f0b05be",
       "bytes": 344068
+    },
+    "shared/schematic/3dmodels/Sumida_CDRH127_LD_100.step": {
+      "sha256": "d75e6f4d3cbc15356f402a08af059f69747d109662b5137d4802d7931b64d69e",
+      "bytes": 299637
     },
     "shared/schematic/3dmodels/Sumida_CDRH127_LD_101.step": {
       "sha256": "265f65dc07053daaac33a0108cd1bee9a0c71254f2f165f372a7b99773cb2199",
@@ -1008,10 +1085,6 @@
       "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
       "bytes": 75616
     },
-    "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step": {
-      "sha256": "b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b",
-      "bytes": 110633
-    },
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step": {
       "sha256": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
       "bytes": 145684
@@ -1023,6 +1096,10 @@
     "shared/schematic/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step": {
       "sha256": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
       "bytes": 70508
+    },
+    "shared/schematic/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step": {
+      "sha256": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
+      "bytes": 40429
     },
     "shared/schematic/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step": {
       "sha256": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
@@ -1057,40 +1134,44 @@
       "bytes": 40272
     },
     "shared/schematic/BatteryMonitor.kicad_sch": {
-      "sha256": "75e1259cdeaeaec07447fb8987b52d63affad51b5ca59126d4b642d29c6d83f3",
-      "bytes": 122108
+      "sha256": "c437eaa69661d1180d8158702e6c9f0b9426c5a6da3f20b393640a19d0830b79",
+      "bytes": 178367
+    },
+    "shared/schematic/BatteryProtection.kicad_sch": {
+      "sha256": "dbd7c676dc86e3e9fd2b017098a4a810035b58735ba3c7bf2a5b8b9dc1a9da4b",
+      "bytes": 27519
     },
     "shared/schematic/Converter.kicad_sch": {
-      "sha256": "4028abf4f34577e3ad2c9652c3af8b873183b59f15fac9db7875ec6e4f337cd1",
-      "bytes": 233347
+      "sha256": "860f993bfd16ef91bfe12c00533860d378e8209ad1ba49fb6b1348f79eb00925",
+      "bytes": 331499
     },
     "shared/schematic/LTO_Balancer.kicad_sch": {
-      "sha256": "9fda95356f06a2c28a4019c9cf88150eb7823c19dd7c9e3121db1e1a019a4217",
-      "bytes": 143291
+      "sha256": "22445456894aebe8d44b9feb4e03cf4ab72b99cd3524d483bac04b8fdf8cb58d",
+      "bytes": 203465
     },
     "shared/schematic/MeshRepeater.kicad_pro": {
-      "sha256": "803dbee50a78b732c6a49bb499e3ff0db99058fe5e3bbadee11c2f4d1a93c8e7",
-      "bytes": 7958
+      "sha256": "b5a3b5a13fe05efe62b57ff8734eca78883de712c5381efbe3c55b90149dede7",
+      "bytes": 7960
     },
     "shared/schematic/MeshRepeater.kicad_sch": {
-      "sha256": "79ebc9e4927ec3d1f5234a517e3c652eec7eeeb716266867f88ba1fcde093941",
-      "bytes": 242155
+      "sha256": "2229055a72903d61014cfb11046c9f253b787368d775c692372a8dc4a60aab51",
+      "bytes": 329886
     },
     "shared/schematic/Meshcore.kicad_sym": {
-      "sha256": "19d4253538c44e5035b8866fef46422965dbf2c815ba1079547e4142a655886c",
-      "bytes": 86339
+      "sha256": "ffa91a9648ea4e3ef0d877036ff60543c685777d65a3d86295bb76a94f1b93e0",
+      "bytes": 141938
     },
     "shared/schematic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod": {
       "sha256": "318b78aa5d1358a85ee459ab3066c94891e282421ccde246afc1680b9b5e97f9",
       "bytes": 10958
     },
-    "shared/schematic/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod": {
-      "sha256": "f168d5807d1652894dc96a4d313a880066dcec89e626523d0f15a3ff3040c895",
-      "bytes": 3035
-    },
     "shared/schematic/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8.kicad_mod": {
       "sha256": "f708ddb39401254d61ae133a1c9fa7503bf0807057d07d5ae4a77ae8988d7a9d",
       "bytes": 5626
+    },
+    "shared/schematic/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod": {
+      "sha256": "a77718a57d71b58470151204096c4f66a4cdb4d8a239657ae6a9840b96d821b4",
+      "bytes": 1822
     },
     "shared/schematic/Meshcore.pretty/C_0805_2012Metric.kicad_mod": {
       "sha256": "0245e163141ea35355f5f869c5fbb49e9341062d4bf9fcfd2bc6828619e17b55",
@@ -1104,9 +1185,21 @@
       "sha256": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
       "bytes": 4829
     },
+    "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x02_P3.50mm.kicad_mod": {
+      "sha256": "58766e37c41d583123bc8999a334bb19028b16203f3cf21cc7c28cede1052e32",
+      "bytes": 2227
+    },
+    "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x03_P3.50mm.kicad_mod": {
+      "sha256": "7f8bc0e0cc22bf6919fb1980280f8ef013401f8bc63cacd6e3710607b14ad130",
+      "bytes": 2317
+    },
     "shared/schematic/Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod": {
       "sha256": "05ade9b3116576a9570b4b78f95209b59094b27b3fe21d523016d959f61f564b",
       "bytes": 1370
+    },
+    "shared/schematic/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod": {
+      "sha256": "2e80c725959af26e62785975ac054d5ddd30382fb912c398384ee7c11dfa33e1",
+      "bytes": 1988
     },
     "shared/schematic/Meshcore.pretty/HT_RA62.kicad_mod": {
       "sha256": "fd2071032464197b8483f57a3e85ac808193e368e3865887e9ac70206697fe2b",
@@ -1123,6 +1216,10 @@
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LD.kicad_mod": {
       "sha256": "a980e32083b08ff442be4d6ae5eaebdaf8918529ab5bb2e1a0a1922e431a0bb7",
       "bytes": 2500
+    },
+    "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_100MC.kicad_mod": {
+      "sha256": "058fa209d14b32427b0e75965bf22607be7f213e7af9508b1ec754a2c9bef3fe",
+      "bytes": 2520
     },
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC.kicad_mod": {
       "sha256": "0e84c55693e604a1f3e7f6dbe43986e627c869f02617824f32395cc501e3d6c3",
@@ -1147,10 +1244,6 @@
     "shared/schematic/Meshcore.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod": {
       "sha256": "90b45314629b57ac278649ebafdfa8aeb3f79c6e20bc71f294b279b784be02b5",
       "bytes": 3007
-    },
-    "shared/schematic/Meshcore.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod": {
-      "sha256": "892f6289bf311ef6810ce42606e71cbaf4e4feb8493fb83b6d1391b6998f02c1",
-      "bytes": 3142
     },
     "shared/schematic/Meshcore.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod": {
       "sha256": "906bc3adf7c87d2b3496fe94df71a27770b52209927afba229bbe8897538df50",
@@ -1187,10 +1280,6 @@
     "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R41.kicad_mod": {
       "sha256": "a2edca61e99f9d526fa3b20536bd9ac9954ef45d78458dc5fecb5ae142b5c0fd",
       "bytes": 5934
-    },
-    "shared/schematic/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R55.kicad_mod": {
-      "sha256": "dac7237fe73581b3e094456591c62bdec1719fe7a749c416e0a9d62c3f9678d3",
-      "bytes": 5984
     },
     "shared/schematic/Meshcore.pretty/SAW_AEL_DCC6C_S869M000S003.kicad_mod": {
       "sha256": "3b08ea99d29618d691da35c6803a66b3714d391cc34756c790a8238b57be5f9b",
@@ -1237,20 +1326,20 @@
       "bytes": 1854
     },
     "shared/schematic/Modules.kicad_sch": {
-      "sha256": "cee0f969ea2eaf888e752c03698fe9c1fd7f6618aa6930cd359493c9fc4a1505",
-      "bytes": 205154
+      "sha256": "9d6ec5508d3bd13e7809a4c2128b4095d9bdc049b83b37771e8d3ae19101808e",
+      "bytes": 278615
     },
     "shared/schematic/RTC_IO.kicad_sch": {
-      "sha256": "cffcff7343eb5a1df3f098f8521e3bf5ff31fae8c6e55f7b0e2f01f1eeaa2df8",
-      "bytes": 186259
+      "sha256": "48ad3669cf6179bf44ca5dc7cb22b70dd9b9eada8731bbe06f6b2643eb8f5140",
+      "bytes": 256406
     },
     "shared/schematic/Thermal.kicad_sch": {
-      "sha256": "0a76470cef9ab0c903d9d4e81c6a3374c4c0b65f2c0a4ea2f1eaf3c8f2390180",
-      "bytes": 200081
+      "sha256": "7f04cfd4f1a3ef77ed2dc090e83838c6c1d561a604ba9eb53c37df616d17c3b6",
+      "bytes": 273132
     },
     "shared/schematic/Watchdog.kicad_sch": {
-      "sha256": "846032eadccb27833c476066867db0204c9d8953427cff4f57479079b8072749",
-      "bytes": 133270
+      "sha256": "80c86a0bb0aead4804e2dd2670a5fa393abf6188d61f21667d0ec89b37b8f9bf",
+      "bytes": 190802
     },
     "shared/schematic/datasheets/LM393XK-Runic-datasheet.pdf": {
       "sha256": "deef619283f72ffca88edec89b63f7bb21b92f39e30a4d77501c68f83325ef71",
@@ -1265,12 +1354,12 @@
       "bytes": 179
     },
     "shared/variants.json": {
-      "sha256": "f05c7ee3616ff9d1c7ce586d497d73a0982ba30d1da486ff8c5676649d3b0c42",
-      "bytes": 29493
+      "sha256": "24e470324ca987fe0dad3fd008255b381942232105e4c8c87248bb2ab623ad17",
+      "bytes": 28512
     },
     "shared/verification/circuit.json": {
-      "sha256": "0f2a0b6d6385e89ae9d5592fead7ca2335d01f431f14913f0dbc155cca43fb07",
-      "bytes": 21502
+      "sha256": "2fa70c41eb49ee823db79e74ff9f0dab312774c06a8f160f66d1fa1d902b8da6",
+      "bytes": 23293
     },
     "third_party/NexusBV/0.9/NOTICE_RU.txt": {
       "sha256": "2f6de38fdea4612bf3e744aff3806e0be11a9df27342496e4ec2860632cb46b8",
@@ -1653,20 +1742,20 @@
       "bytes": 3424
     },
     "tools/project/release.py": {
-      "sha256": "7b774da6c58084f74076c3b172cf3d8182c1addf6bec3e1955bf2caefcf22a20",
-      "bytes": 44800
+      "sha256": "fd9285c394fe47abc79b8115b78b1f4866f328097cbc409191fbf479115deb2b",
+      "bytes": 45652
     },
     "tools/project/release_boardview.py": {
-      "sha256": "1f680f36dd10d7cbe732db3804ba8ee6142034269c3e892ee4156226a404babf",
-      "bytes": 28580
+      "sha256": "16b5974077347d6de5978a5f2a4ebfbdc2234ebd0f7f40c5f34ba4a4ad38f12c",
+      "bytes": 31343
     },
     "tools/project/release_bom.py": {
       "sha256": "426c7d0bd949c369803714823c514504c45e5893d1688e40c4b01e6f814c523f",
       "bytes": 7519
     },
     "tools/project/release_pdf.py": {
-      "sha256": "f01d8d7b3d9dd9905b0ad224c5875ddb208d4de2026acffd9ced3eabfc807915",
-      "bytes": 28873
+      "sha256": "2c31b64a5bfbfd3988a5d542244a8339e238eedd591177efb53fa1066f914a8e",
+      "bytes": 29365
     },
     "tools/project/release_routing.py": {
       "sha256": "2418c03a203bccb1ff85411d45d985687434538aa9a419853d1d88414b19fea3",
@@ -1681,8 +1770,8 @@
       "bytes": 7115
     },
     "tools/project/tests/test_release_boardview_export.py": {
-      "sha256": "92b135dafd0a85d586d5c1676fc5cc5c34eacec7cd88276ef9ccdbcb6cb6993d",
-      "bytes": 6993
+      "sha256": "28931a4054e521e3dc2041c2d6c63f0a07efc3dd6558504a10f76099f37757fa",
+      "bytes": 8924
     },
     "tools/project/tests/test_release_boardview_packaging.py": {
       "sha256": "6d08191a37efdffdea2b0bd7e61b94235668b0f892d4d5108a967e8f1bc14f47",
@@ -1697,8 +1786,8 @@
       "bytes": 13521
     },
     "tools/project/tests/test_release_pdf.py": {
-      "sha256": "1b9bafb070930439041572e5b860ad53611d49f10be837c6f25761891e615a06",
-      "bytes": 7788
+      "sha256": "950e4b9697a9784f7d94c07ca133becac2c247d00e08914e04805d3bc2b658e8",
+      "bytes": 8800
     },
     "tools/project/tests/test_release_pdf_packaging.py": {
       "sha256": "773524fcb3bf68e668da54e9f359428d90793d7b3d6aac94849a4d018f7ac152",
@@ -1952,6 +2041,10 @@
       "sha256": "913904cb227382764ad24a57eb8a7ac1501207102e6c9060f901ee46d70117f9",
       "bytes": 3994
     },
+    "v2/LICENSES/BATTERY_PROTECTION_ASSETS_RU.md": {
+      "sha256": "8c8e7b4d801a780133ea6cb07acc26a1feddde9baa695d6a20f7800f34bc6e2e",
+      "bytes": 570
+    },
     "v2/LICENSES/CC-BY-NC-SA-4.0.txt": {
       "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
       "bytes": 20850
@@ -1964,93 +2057,97 @@
       "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded",
       "bytes": 8852
     },
+    "v2/LICENSES/Degson_15EDG_MODELS_RU.md": {
+      "sha256": "eeea487b135e0f28e8a1497214dccba23883a736a363389939c567f7eef90bb6",
+      "bytes": 1353
+    },
     "v2/LICENSES/KiCad-Libraries-LICENSE.md": {
       "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
       "bytes": 2105
     },
     "v2/LICENSES/KiCad-standard-3D-SOURCES.json": {
-      "sha256": "a47a17328de0391e51ad0de41dfe886150160ea2258763a0370269c80f23e830",
-      "bytes": 119703
+      "sha256": "6f16b9daff52205b1f41382e917d36bf18da7db730f4b821acd7ddb16ff8b0ed",
+      "bytes": 118926
     },
     "v2/README.md": {
-      "sha256": "b0703b4e7fd41e56a82e5ca0c8c4d910067bafe6019438cac67a460cd9243cdb",
-      "bytes": 1929
+      "sha256": "83211c63b23f950eed661b06aeb07596fd6996cc1854558ec573a451dfaf28a0",
+      "bytes": 1943
     },
     "v2/THIRD_PARTY_NOTICES.md": {
       "sha256": "2d8db678b7b942ceea9d807214343794308e23d7dd314aa0a555362cfa5b87cf",
       "bytes": 11602
     },
     "v2/audit/current/LOGIC/drc.json": {
-      "sha256": "2dfbcdabd3e37b0eb2e72058ea4c50dfe1f89b864c14f76095dbe92fc979158c",
+      "sha256": "e4cd9ddebf1e44cdae53eef0308855589e8763684342250c1c2155c66a017966",
       "bytes": 415
     },
     "v2/audit/current/LOGIC/erc.json": {
-      "sha256": "4484786efafdc94bb2e41291d79b7f56c2f519ce4e1738332991580b118d6671",
+      "sha256": "24eda5a0b0fa586fec6b1f40613ecd9a56dce686b678293b60845d28c33f6a47",
       "bytes": 1090
     },
     "v2/audit/current/LOGIC/netlist.xml": {
-      "sha256": "355283219de3465f128d91b7064b962e3bd7535032ff1545cb6e7b7d601dbfbc",
-      "bytes": 204869
+      "sha256": "986c488fe9cbb8b1891a6eb07f5036fe94407b7b6bb98d7060302ff6de398e98",
+      "bytes": 204844
     },
     "v2/audit/current/POWER/drc.json": {
-      "sha256": "0aa326403551a4816d91069a81ea1e776dbb4aec448dff987e889dd76cf3e630",
+      "sha256": "d3d63e3558589239f2796220bd617216a3474fed1532f5fd85c00e6204950aca",
       "bytes": 415
     },
     "v2/audit/current/POWER/erc.json": {
-      "sha256": "80c232eea232c5863b897dd5349c877716744a61bf25d0c4e91c8a5a204b86a1",
-      "bytes": 1492
+      "sha256": "1b01c2870da79c8b55b63fa62968e80b8c5177bdcfef0af52330dd36a2bc615e",
+      "bytes": 1696
     },
     "v2/audit/current/POWER/netlist.xml": {
-      "sha256": "ce7be304c9d39e886e61c32077a483e9d058ca930beb14519b3fee92f656caac",
-      "bytes": 354505
+      "sha256": "f643e803dd0ae17084fd070dbc3d296065160efbfef7163dfa8a8263a3306493",
+      "bytes": 379127
     },
     "v2/audit/current/SHIELD/drc.json": {
-      "sha256": "00f9e26ccccf8dccb9cadccfe4e4d048f0ddbc06fb461e6e64d890b8deb51e59",
+      "sha256": "8bba679fcd0bdb8643d474ea8e75489e157b1267e2fd454f5f0f7fab4535c887",
       "bytes": 416
     },
     "v2/audit/current/bom.json": {
-      "sha256": "969251cee3574839fd4a1e3998cfefd3f07d28c8f5eef287c4c126dd09edc269",
+      "sha256": "82a06ccfbd46f864e1c8e487d543f9796c0a4e67346db6f91fe22a66cc492823",
       "bytes": 692
     },
     "v2/audit/current/checks.json": {
-      "sha256": "1dda2783f75e5b4029522208e2f0c60a8058d824c6039ed269241e508639322d",
-      "bytes": 82352
+      "sha256": "3da6b1135c752c3c9e04610d7f084e878ae6ced97c46f3b50d2fa6701939d9c7",
+      "bytes": 84532
     },
     "v2/audit/current/circuit/COMMON.xml": {
-      "sha256": "d96db136a53c1c9018ed49817341c0f9b0983a13ed346c656309154772a4851d",
-      "bytes": 517623
+      "sha256": "d430800fda659e16a5ba7c5e3cdecf760a9c8b6aaa49d9217f09aa8b3811c995",
+      "bytes": 541898
     },
     "v2/audit/current/circuit/COMMON_erc.json": {
-      "sha256": "323002b9e673d119a9e8749daf7c6f42ee2edd09736a6c9159e2d3a4ed64c88a",
-      "bytes": 1868
+      "sha256": "838cb3c9b470ca16a882082634acdded7d377aabc868d42fe48eaa3044d8cf14",
+      "bytes": 2072
     },
     "v2/audit/current/circuit/circuit.json": {
-      "sha256": "0f2a0b6d6385e89ae9d5592fead7ca2335d01f431f14913f0dbc155cca43fb07",
-      "bytes": 21502
+      "sha256": "2fa70c41eb49ee823db79e74ff9f0dab312774c06a8f160f66d1fa1d902b8da6",
+      "bytes": 23293
     },
     "v2/audit/current/circuit/v2_LOGIC.xml": {
-      "sha256": "db85a58268220244625893de0ac26f45270c08714b51cfbc6103b71168b590d7",
-      "bytes": 204869
+      "sha256": "ffa155ae5969b70715c579ae9e894bfbec487e0c3ab0798e07a57033d4304f00",
+      "bytes": 204844
     },
     "v2/audit/current/circuit/v2_POWER.xml": {
-      "sha256": "91311ce66fb7de97128017ce91e26e38af2ba7873baf765628677e3ee7a70b6e",
-      "bytes": 354505
+      "sha256": "8d61aa40d863f4d9f6d74e9ce8e291247a2e6b59ea81cbd91d7d4ca192c9844c",
+      "bytes": 379127
     },
     "v2/audit/current/exports.json": {
-      "sha256": "c5f7ea005d104961110cd6d18e8679e139bb0670330d24bd76c8348ca44537de",
-      "bytes": 83627
+      "sha256": "d407318d71eca5fef2d40cc94906604ef561f39b8d6fba3f34b14e7c3e86a08a",
+      "bytes": 85589
     },
     "v2/audit/current/routing.json": {
-      "sha256": "869422021329f1e8f4e0f055f5fa67c91321bda51bf9d7c7f9bd1d54b08294e1",
+      "sha256": "9126086296ed0e710a241906157fcb336742ed5c918f77520ed5a0af0d184596",
       "bytes": 3557
     },
     "v2/audit/current/watchdog.json": {
-      "sha256": "89dcfba6f2ec029a9353013d397f56b057db6dcfa25e26afef3876bf4f69e983",
-      "bytes": 568
+      "sha256": "f8a7d961ed1cb6f0ce7194af953df2959aa1975b1a94dabd69cf854d1685fb9b",
+      "bytes": 567
     },
     "v2/bom/COMPONENT_BOM.csv": {
-      "sha256": "4f3b68d852efe312bc26899b62abe6bf83bcfda580c02c92c7ccfb8beed8bb0d",
-      "bytes": 76216
+      "sha256": "9bd10d7bbf7a607374d66b384052a0d330c184806760d3aba039c2657aec259e",
+      "bytes": 79567
     },
     "v2/design/MeshRepeater2_Logic/3dmodels/Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror.step": {
       "sha256": "ed5ad656238fbe0fe461e4a34226c43435d43953d97af4fec3e923c6837a92d0",
@@ -2121,7 +2218,7 @@
       "bytes": 40592
     },
     "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": {
-      "sha256": "cda940ee75c5fd893f60d82f571eecb98e096ac2f97de0e5c9e6fa1ad8302fd4",
+      "sha256": "bf4c479c364a312a0ed3a928ee1727f361352566cac1e87ae099ca44a95bc3a7",
       "bytes": 197968
     },
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_dru": {
@@ -2129,15 +2226,15 @@
       "bytes": 494
     },
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pcb": {
-      "sha256": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
-      "bytes": 974579
+      "sha256": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
+      "bytes": 974565
     },
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pro": {
       "sha256": "81c89780c7b6b28f7cc593de504cfa628e3be76e332baac1d168a309b145588f",
       "bytes": 14002
     },
     "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": {
-      "sha256": "073770664ac6f4d5001656c11ad1ff2c7a8563e2dbe2f8e0af9c42cb77a92652",
+      "sha256": "2aeb18e1638632af716344a60599f05276417cb9599132cb2facb4b519326a76",
       "bytes": 289483
     },
     "v2/design/MeshRepeater2_Logic/Meshcore.kicad_sym": {
@@ -2373,28 +2470,28 @@
       "bytes": 5050
     },
     "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": {
-      "sha256": "2c2da52d9ab00c21353bac8411722a257aa997d7752ad8558465a0912bd98126",
+      "sha256": "72eaec680291db98173b4d52230f52414daee6b694a8607ed24d708c039c36af",
       "bytes": 268709
     },
     "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": {
-      "sha256": "e850c878375bb0f90a5b30c99319b6d4f209702a5c29a43f520e1fcfc2249b2e",
+      "sha256": "252e15a4939b47623fef3ccda167ac24e0c5144647ae7b07dcea2b209b85e1ab",
       "bytes": 201865
     },
     "v2/design/MeshRepeater2_Logic/asset_manifest.json": {
-      "sha256": "6d94b6f9a7400e957ffa0198538d578b07bfc775af750325f5ed268442cf6001",
-      "bytes": 362989
+      "sha256": "fc4bb2851e920c315c377f25b7eb0849b897015e48ae8f0feb2291c8bdc63942",
+      "bytes": 363092
     },
     "v2/design/MeshRepeater2_Logic/fp-lib-table": {
       "sha256": "171b2bbb3fe5852d6777efc914cd42ec7939276e17cd6028dc151abd75600aeb",
       "bytes": 167
     },
     "v2/design/MeshRepeater2_Logic/model.json": {
-      "sha256": "64ebbf49ed1123068b727b7e7e82308d558ce92a2e7cd793ce3e1ff6698817ba",
-      "bytes": 148785
+      "sha256": "82fc8cd957ff4e1f1a075720b653c3ce0a6360828e794e502b2afd66a53aa89c",
+      "bytes": 148787
     },
     "v2/design/MeshRepeater2_Logic/routing_review.json": {
-      "sha256": "0453cbbf17ef109e08642a2f0117ec65c9387f858a7871d73ae24ff8e213d0de",
-      "bytes": 13436
+      "sha256": "4af98cc43a9e51b0b14e079ebcb99750dcb05c5f58679c5974975822bbfe264a",
+      "bytes": 12933
     },
     "v2/design/MeshRepeater2_Logic/sym-lib-table": {
       "sha256": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
@@ -2412,21 +2509,25 @@
       "sha256": "97b34b324963c474facb9d156c2d171d65e83cca5a6062225a861bda1dc6cc93",
       "bytes": 40266
     },
-    "v2/design/MeshRepeater2_Power/3dmodels/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step": {
-      "sha256": "f7e2f9fd5ff4ac2a9f79f3db63ec7258d8404cd990eee6790a0b93cc10966912",
-      "bytes": 23164
+    "v2/design/MeshRepeater2_Power/3dmodels/Degson_15EDGRC_1x02_P3.50mm_Approx.step": {
+      "sha256": "3516f614910cf1c2de9d01f0b38a52e9392c504fe864fdd0d3b65a865e4541b9",
+      "bytes": 94116
     },
-    "v2/design/MeshRepeater2_Power/3dmodels/KLS_XH_L_KLS1_2_50_04_R_Horizontal.step": {
-      "sha256": "9fa15b1ba0ef6d0b4f0b4fe803e9259a6695c6f5f259a4073ef069baa21bc8e7",
-      "bytes": 34124
+    "v2/design/MeshRepeater2_Power/3dmodels/Degson_15EDGRC_1x03_P3.50mm_Approx.step": {
+      "sha256": "9835fb1001a0887820f1cc588d237e0e2d67ffac5a9d7b2de805d95908e03a10",
+      "bytes": 133038
     },
-    "v2/design/MeshRepeater2_Power/3dmodels/Panasonic_EEEFK1E471P.step": {
-      "sha256": "8725db6b1c1b39e6fd1d8c27f2a8772d692146a237296cada7101262b555b776",
-      "bytes": 551743
+    "v2/design/MeshRepeater2_Power/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step": {
+      "sha256": "b0950e20c08644eec3db65772f8fb84f08d0c1d600cc0fa32169c0818a899f28",
+      "bytes": 14649
     },
     "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD.step": {
       "sha256": "94832871efb6205b0fb77c3eaac46e01d9efcbe52f2ebd014d618ab59f0b05be",
       "bytes": 344068
+    },
+    "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD_100.step": {
+      "sha256": "d75e6f4d3cbc15356f402a08af059f69747d109662b5137d4802d7931b64d69e",
+      "bytes": 299637
     },
     "v2/design/MeshRepeater2_Power/3dmodels/Sumida_CDRH127_LD_101.step": {
       "sha256": "265f65dc07053daaac33a0108cd1bee9a0c71254f2f165f372a7b99773cb2199",
@@ -2455,6 +2556,10 @@
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step": {
       "sha256": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
       "bytes": 70508
+    },
+    "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step": {
+      "sha256": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
+      "bytes": 40429
     },
     "v2/design/MeshRepeater2_Power/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step": {
       "sha256": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
@@ -2489,52 +2594,56 @@
       "bytes": 40272
     },
     "v2/design/MeshRepeater2_Power/BatteryMonitor.kicad_sch": {
-      "sha256": "753e3a3c0215d70d369d789cab51799e0642ae5f2c38920cfe1f4d08dc0f5bc8",
-      "bytes": 184708
+      "sha256": "bc7a1d3d408efbb87444a89928168259917aec944b5ea71320f7d800baac5da3",
+      "bytes": 185032
+    },
+    "v2/design/MeshRepeater2_Power/BatteryProtection.kicad_sch": {
+      "sha256": "6e916de15c7506234f9aee3a4700734cea2fc5f67c5dd15854f5c5643c1d0a05",
+      "bytes": 27543
     },
     "v2/design/MeshRepeater2_Power/Converter.kicad_sch": {
-      "sha256": "aa7caacb2c63193c80ce959e2ef39d4c96890accf3cde614ccece4f238c9bdce",
-      "bytes": 221957
+      "sha256": "a3f152edef17dbfaa5a6addde0cdfa58ccac4c4890d22d8a7d21d45d4793eb9b",
+      "bytes": 318400
     },
     "v2/design/MeshRepeater2_Power/Interconnect.kicad_sch": {
-      "sha256": "49fc32851654b9b15582ed0bf2f3d06ef13becf042e87d7a5d985ccaf4e6d628",
+      "sha256": "9d734f0fdfc569a25a2eab49b01a9f058fe49fa69486869185cc3923350fc337",
       "bytes": 183388
     },
     "v2/design/MeshRepeater2_Power/LTO_Balancer.kicad_sch": {
-      "sha256": "d1824f8d8469dc0cca0ac65bf9f9d7c0331528ce6ead5e87c5de220ec375767e",
-      "bytes": 202654
+      "sha256": "c3a5da8e18dfbc74043a3b903f047a5ae96830ed74f78894a907801c5a72a5e4",
+      "bytes": 209026
     },
     "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_dru": {
       "sha256": "7d26c90af126d96870bb398b1ebb9b4794a676f3d12924c3dccdce8b3135b116",
       "bytes": 13
     },
     "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pcb": {
-      "sha256": "ad46433c7597ca96d42a6b1daf29a19e3b2a1aa4ef645e37f321cbe1ccfbb11a",
-      "bytes": 1415029
+      "sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+      "bytes": 1467372
     },
     "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_pro": {
       "sha256": "1636a5d25739cb9333e749735ecd56b54ea4e704ea0283fe3f85fa5177a5f10b",
       "bytes": 16745
     },
     "v2/design/MeshRepeater2_Power/MeshRepeater2_Power.kicad_sch": {
-      "sha256": "4b193b0546a6c9fcdae4ac1ede99c2c0fccd0ee4136d2a0f723f1249319c699d",
-      "bytes": 316163
+      "sha256": "70f34114c44ea0d35f9610c05ffeb36e4016bf452345af5ce55eff52e1693112",
+      "bytes": 325517
     },
     "v2/design/MeshRepeater2_Power/Meshcore.kicad_sym": {
-      "sha256": "2ad8b351c2560008a96639771e8f8bd6e2e47bcea14fab5304b9aba5095ac903",
-      "bytes": 136314
+      "sha256": "44cf1849a7fd4dea90778c21093034d73f88bfedcfa68069ef332c780a9e4d87",
+      "bytes": 144100
     },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101.kicad_mod": {
       "sha256": "e28fc64ab6aecd4f4aed892a02befae5d36b93b30e8d51706949f9218c567ba1",
       "bytes": 8531
     },
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod": {
-      "sha256": "f168d5807d1652894dc96a4d313a880066dcec89e626523d0f15a3ff3040c895",
-      "bytes": 3035
-    },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8__V2_C8.kicad_mod": {
       "sha256": "cb8d3ea651fbb669b5fc1cf3738b58bfbc240886d8ecf6c3d3e06ed790736d27",
       "bytes": 11888
+    },
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod": {
+      "sha256": "e2e012d9b92daaa1c33074a714dc9d68334716257d16ae31e087d1e4d296ca53",
+      "bytes": 1424
     },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/C_0805_2012Metric.kicad_mod": {
       "sha256": "7242d437b4826cde2a85ed7ef657becfe27591355e2783caf77168e4993aa13a",
@@ -2616,6 +2725,10 @@
       "sha256": "c6c6e08d554fecda55f0758f1d7d6e34c45746aa2689e03f3b7804700015e73e",
       "bytes": 1272
     },
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB.kicad_mod": {
+      "sha256": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
+      "bytes": 4829
+    },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB__V2_D1.kicad_mod": {
       "sha256": "97f4805a14c76d95a23400dcacb1a4d269db24ba783ae372842c9a986de2a97c",
       "bytes": 8462
@@ -2623,6 +2736,18 @@
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/D_SMB__V2_D2.kicad_mod": {
       "sha256": "2a5b27f5f08cbf12513a200450ae10147e24e16c7f41a6b36bc317b6cc75410f",
       "bytes": 8429
+    },
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/Degson_15EDGRC_1x02_P3.50mm.kicad_mod": {
+      "sha256": "b386190865b622e3c9be69857721d25bb999c7bd70889e4b3f9d73121a9210b6",
+      "bytes": 2125
+    },
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/Degson_15EDGRC_1x03_P3.50mm.kicad_mod": {
+      "sha256": "f6f8e6c74e1b246a3ad0eebc8a210b78bc93046240d4ac71081f3d2481fd6404",
+      "bytes": 2215
+    },
+    "v2/design/MeshRepeater2_Power/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod": {
+      "sha256": "2e80c725959af26e62785975ac054d5ddd30382fb912c398384ee7c11dfa33e1",
+      "bytes": 1988
     },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H1.kicad_mod": {
       "sha256": "43004e67ae19c935200823a61bb242979a41540bb9b4d76cc8e5dd06631a4068",
@@ -2639,18 +2764,6 @@
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/GND_M3_D3.2_OD6__V2_H4.kicad_mod": {
       "sha256": "0f6f065744b305815c720df542a2bf4e12df6cf26b82fd052a28e595c17cb2af",
       "bytes": 4947
-    },
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J7.kicad_mod": {
-      "sha256": "323ca0f95785353e9108da8cb31e3fbca575a2642848b239bff686a9a9a23951",
-      "bytes": 5830
-    },
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J8.kicad_mod": {
-      "sha256": "82efab49123c34669a2a9c7ebe3fc45ae7fe27610cb4729cc5ae89a696f1f4c5",
-      "bytes": 5828
-    },
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/KLS_XH_L_KLS1_2_50_04_R_Horizontal__V2_J12.kicad_mod": {
-      "sha256": "ed19d58492cc72211feed44ba0f149fdd952df37f146a66cee28ed3ae4e16fce",
-      "bytes": 6272
     },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/LED_0805_2012Metric__V2_D3.kicad_mod": {
       "sha256": "9f80251dc3013ed781879ec6009f164987a78cd7e1f987aa8c8599bb0a01e893",
@@ -2669,8 +2782,8 @@
       "bytes": 8319
     },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Sumida_CDRH127_LD__V2_L3.kicad_mod": {
-      "sha256": "d319480f5245aaf00790f4ccc768cd755e306deee4319af87b5c414232f2d985",
-      "bytes": 8057
+      "sha256": "5b6fb8e02b720109a3abe19cf91aca1215d4964eb69ce121b2fc5ec001803d64",
+      "bytes": 8091
     },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/L_Sumida_CDRH127_LD__V2_L4.kicad_mod": {
       "sha256": "1e7d7d138a8d991d5bb8c0b3c8f9a5bfbd9450fc39ddff761fdb8d9f5da1604d",
@@ -2856,10 +2969,6 @@
       "sha256": "a2edca61e99f9d526fa3b20536bd9ac9954ef45d78458dc5fecb5ae142b5c0fd",
       "bytes": 5934
     },
-    "v2/design/MeshRepeater2_Power/Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R55.kicad_mod": {
-      "sha256": "dac7237fe73581b3e094456591c62bdec1719fe7a749c416e0a9d62c3f9678d3",
-      "bytes": 5984
-    },
     "v2/design/MeshRepeater2_Power/Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm__V2_U10.kicad_mod": {
       "sha256": "cdb79a8524c0df9d432aec5c0e2fb1fff96ac018a51cb3b4cd4eaa5036f6affa",
       "bytes": 10358
@@ -2921,12 +3030,12 @@
       "bytes": 869
     },
     "v2/design/MeshRepeater2_Power/Thermal.kicad_sch": {
-      "sha256": "68c43fd68d7a8b8e7eb4bec475445e83e629ffd3da092796a0ed3e4ad7203f17",
+      "sha256": "ea9965ecc01c8c3f4ae393dfce808b4dca5b444f3fca0babaae1e2c41ca84b52",
       "bytes": 278769
     },
     "v2/design/MeshRepeater2_Power/asset_manifest.json": {
-      "sha256": "761f77fd39866762638cc9c198cf2f60659489fb57145a6db6484ad336226e54",
-      "bytes": 544638
+      "sha256": "7d02b14e1f846aea9412b37d9ccd481d091d468d312fbe344d7cb1644b8e0a1e",
+      "bytes": 554250
     },
     "v2/design/MeshRepeater2_Power/datasheets/LM393XK-Runic-datasheet.pdf": {
       "sha256": "deef619283f72ffca88edec89b63f7bb21b92f39e30a4d77501c68f83325ef71",
@@ -2937,12 +3046,12 @@
       "bytes": 167
     },
     "v2/design/MeshRepeater2_Power/model.json": {
-      "sha256": "250891ab441a93cc8deac12e54449a7602fe30597d07e1316c0957a117b92f70",
-      "bytes": 257444
+      "sha256": "10d7d8ef5845ed8d485eb6671cd6d82afcc26c94d744ebee04bdbb8607bf5a60",
+      "bytes": 267803
     },
     "v2/design/MeshRepeater2_Power/routing_review.json": {
-      "sha256": "6762c5d7edb7f977837dd113aa4bf0050ada1d27e736baf17fc00edf77826028",
-      "bytes": 10000
+      "sha256": "a3309f68474664eaa6e581be658875fd38990152df1c8ed54ba297bd2b9d12e2",
+      "bytes": 11874
     },
     "v2/design/MeshRepeater2_Power/sym-lib-table": {
       "sha256": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
@@ -2953,12 +3062,12 @@
       "bytes": 13
     },
     "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pcb": {
-      "sha256": "8f7a013d0de4de1febcd16378dd3d02488d17276acca1ffff029464166e7d6f6",
+      "sha256": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
       "bytes": 31138
     },
     "v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pro": {
-      "sha256": "c83b0c4fa0ae734d9c43ed2ed456a4738de551166f6c43e28463a343c41b773d",
-      "bytes": 17321
+      "sha256": "03043f3b235a19ad5a6f2df4781dee94b3433540c2d435d216df3240a0f908da",
+      "bytes": 17157
     },
     "v2/design/MeshRepeater2_Shield/README_RU.md": {
       "sha256": "9e723ec484f76ff49e0954abd1ec26437df6de4cf9a4f3611a3f825320f2b996",
@@ -2981,8 +3090,8 @@
       "bytes": 150
     },
     "v2/design/MeshRepeater2_Shield/routing_review.json": {
-      "sha256": "85222457009856a83eb86159a17b2461429aa097162b3bacb9eb811df54d2596",
-      "bytes": 2724
+      "sha256": "724584613b2a27598248c4f44f40307ac08b87d0c58709aed472e377250a517d",
+      "bytes": 2494
     },
     "v2/design/MeshRepeater2_Shield/sym-lib-table": {
       "sha256": "05c9cca5d94b52e1428a38a991d8aeedc9e4d7dadb5d9c4fd20b09825952933c",
@@ -3017,7 +3126,7 @@
       "bytes": 5840
     },
     "v2/design/watchdog_reference/source_hashes.json": {
-      "sha256": "689e267125b11c617b596c7d993cde37d479b1b73cacc8c4dab46c654d61ae6d",
+      "sha256": "9cac9b74fef8e9c8d3e2f9b072d8267fc6071852cc9a57d21c4e6e05bd221474",
       "bytes": 5719
     },
     "v2/design/watchdog_reference/tests/README.md": {
@@ -3049,7 +3158,7 @@
       "bytes": 5773
     },
     "v2/design/watchdog_reference/verification/integration_checks.json": {
-      "sha256": "7076a8daeb549aee3e794984fc6b19fea5b4263cabbed65fb4df9956842801b5",
+      "sha256": "3bebde1b3d3975e1ca02d02187526b48886982acfb52fd0f814e4b7b43b7f11c",
       "bytes": 3958
     },
     "v2/design/watchdog_reference/verification/software_checks.json": {
@@ -3061,128 +3170,128 @@
       "bytes": 1523
     },
     "v2/docs/ASSEMBLY_RU.md": {
-      "sha256": "37f789763e1858594917daa65876ab8d45a07e746c688ee4ae3c24c8acddf73c",
-      "bytes": 2506
+      "sha256": "3f85506a97634dd7eb00dede5e223d8258380a7719d0a1e22d04da662ac3a6a9",
+      "bytes": 3242
     },
     "v2/docs/LICENSING_RU_EN.md": {
       "sha256": "d3243afa31d5ac2754d83f540a7fce3673757bd747e93eb24ba06db6e82bff44",
       "bytes": 10417
     },
     "v2/docs/MECHANICS_RU.md": {
-      "sha256": "0abd50d4d325520c50fd920c090e58635cd6bf72c03565d0ae8f3ed5e7f279fb",
-      "bytes": 1467
+      "sha256": "d3bd1b132684ea61786790495d7b6f78d8fcd72f966ab3566dfce746cdcd5be0",
+      "bytes": 2357
     },
     "v2/output/current/LOGIC/LOGIC_LTO_2S_boardview.json": {
-      "sha256": "d398ad666d25ea92e53a44a9f7c9d4eec39ddfd6078c462cee09aae268ffca31",
-      "bytes": 4982
+      "sha256": "d4fb70273f5546ac40c25693ebeb844a47f79f21154a60c97118af33d2067847",
+      "bytes": 5045
     },
     "v2/output/current/LOGIC/LOGIC_LTO_2S_pdf_clickmap.json": {
-      "sha256": "e34aa1f5b99024d4991baee316e53711f04073e2425ad619b6d2841e0b59fe87",
+      "sha256": "3f619e3842c75e41b4751d4a7584a9df6c7be1cc9b45d02528af9edeb4ee3d50",
       "bytes": 26377
     },
     "v2/output/current/LOGIC/LOGIC_LTO_2S_schematic.pdf": {
-      "sha256": "59554bf1a44e3d92ba4285ee4f651b6ed6e4c7e4372b6c63ffa85b5683564274",
-      "bytes": 891238
+      "sha256": "16d76c3add135f13cc6f5978bd5d57b8d13329606180f720dc71068397865a69",
+      "bytes": 890914
     },
     "v2/output/current/LOGIC/LOGIC_NaIon_COLD_boardview.json": {
-      "sha256": "c1f7461a64f9eef2fd3f0490cd610aff3dea9af9b425cf4386d8318b6a5ff3f9",
-      "bytes": 4990
+      "sha256": "f5f68355556b4f5a749bbe9ac91bcab13e6a2a9aba6ccffe6d97cdd7b6a93bb4",
+      "bytes": 5053
     },
     "v2/output/current/LOGIC/LOGIC_NaIon_COLD_pdf_clickmap.json": {
-      "sha256": "26fc3733aa8c00895232c6bd9187b45bf0aceb3ea729337fa66f71a39e3610a4",
+      "sha256": "53f429b2dcf20e1ed41cd81f8cd73280afde267cc1e1076510907c7a5f2f06b7",
       "bytes": 26381
     },
     "v2/output/current/LOGIC/LOGIC_NaIon_COLD_schematic.pdf": {
-      "sha256": "3d7eeefd56846ea127a99a76a3d05bf1001bd8f062408922d4a53251dbb88b72",
-      "bytes": 891315
+      "sha256": "9159a790fae7ee7c45eec6ca287bc2af746eb245db0a0f7a978ebf20b5907380",
+      "bytes": 891006
     },
     "v2/output/current/LOGIC/LOGIC_back.svg": {
-      "sha256": "c2052f43a06f7dbf8c7d9f79157e911317aa5a970c7ef795ad5623144e525436",
+      "sha256": "8b044e48fbe1f50e1ee7927ad939409c58120a8508609de4bf7c1146a1cb4304",
       "bytes": 348435
     },
     "v2/output/current/LOGIC/LOGIC_front.svg": {
-      "sha256": "226b6fec52becc6cc16a106a7228a08d8fc60317b98b799e3296b54ae6420cc6",
-      "bytes": 433415
+      "sha256": "459e2ce0afc4f8aba2438ac00afda716a6d1ab66b95b2e43781b2fd4e6a59328",
+      "bytes": 433297
     },
-    "v2/output/current/LOGIC/Mesh_Repeater_v2.12_LOGIC_LTO_2S.cad": {
-      "sha256": "2862ab27fb497ca07cf078b5c43a18504e4e6bdd8807f48be8b3f1827decd1b3",
-      "bytes": 139597
+    "v2/output/current/LOGIC/Mesh_Repeater_v2.21_LOGIC_LTO_2S.cad": {
+      "sha256": "e9f7310e1d28d4e6f9737776603b4969c9c76e204df0dca4a7f3fd5a987bc677",
+      "bytes": 139595
     },
-    "v2/output/current/LOGIC/Mesh_Repeater_v2.12_LOGIC_NaIon_COLD.cad": {
-      "sha256": "2862ab27fb497ca07cf078b5c43a18504e4e6bdd8807f48be8b3f1827decd1b3",
-      "bytes": 139597
+    "v2/output/current/LOGIC/Mesh_Repeater_v2.21_LOGIC_NaIon_COLD.cad": {
+      "sha256": "e9f7310e1d28d4e6f9737776603b4969c9c76e204df0dca4a7f3fd5a987bc677",
+      "bytes": 139595
     },
-    "v2/output/current/POWER/Mesh_Repeater_v2.12_POWER_LTO_2S.cad": {
-      "sha256": "29607e97fb419cfb670d1abf193757eecc444793848467512c3a3ac65339ed7c",
-      "bytes": 301877
+    "v2/output/current/POWER/Mesh_Repeater_v2.21_POWER_LTO_2S.cad": {
+      "sha256": "ac29ef866b46dedcf03c89818975cb2047d1dd78280fb067895d132a8821e5a7",
+      "bytes": 322873
     },
-    "v2/output/current/POWER/Mesh_Repeater_v2.12_POWER_NaIon_COLD.cad": {
-      "sha256": "ea51d84d3c2429d804bc46c86a15116d930bb45807c0ce9de55eb23c4bcc7f14",
-      "bytes": 301685
+    "v2/output/current/POWER/Mesh_Repeater_v2.21_POWER_NaIon_COLD.cad": {
+      "sha256": "e82fe0cb6c16bf043a7c2ef403bbd259e3237d19a8c99421701b34970c1896dd",
+      "bytes": 322717
     },
     "v2/output/current/POWER/POWER_LTO_2S_boardview.json": {
-      "sha256": "80e1510a6837b77443a67281c0d758a4095e584c7cc770ee1028955084542246",
-      "bytes": 8167
+      "sha256": "859d42f933d8527e83b2368b82535a3fd502acf1652ced3fe7621421ebc7a38b",
+      "bytes": 8720
     },
     "v2/output/current/POWER/POWER_LTO_2S_pdf_clickmap.json": {
-      "sha256": "d4e0477dd5af18a5935faedc274e0ff05562d511dd10612fbec8af4337cfa8d8",
-      "bytes": 48990
+      "sha256": "2fef8d016a2a53ca453001d9e950372b1e2ea8868ec33e55ad34aaca48ce29e8",
+      "bytes": 52424
     },
     "v2/output/current/POWER/POWER_LTO_2S_schematic.pdf": {
-      "sha256": "52cdb532afb24268890a4e76be9ad5d9da08fb4ff97ad2214cb6ef75bc664a5f",
-      "bytes": 1309328
+      "sha256": "babffead0cba362c236c73256623b10e23df3bb1eef6146054ac8137860761a4",
+      "bytes": 1421425
     },
     "v2/output/current/POWER/POWER_NaIon_COLD_boardview.json": {
-      "sha256": "aaffc971e7daca7a7505856dda28ace1e849ab6b98b0681e17153e8056732a3e",
-      "bytes": 8102
+      "sha256": "3c36519c477195d26552b0d8ac0cb82d6b9bfe5743ccee9095f0ccf07415db6a",
+      "bytes": 8669
     },
     "v2/output/current/POWER/POWER_NaIon_COLD_pdf_clickmap.json": {
-      "sha256": "c54f69682de56dde6cc14ad1165c1e86feed7a9b211d5e8cb91b5016c3c7febf",
-      "bytes": 48994
+      "sha256": "e29df5b2553a01ecf525ac927c0b6209f72c1cd23e0534234885f61c44faf9cc",
+      "bytes": 52428
     },
     "v2/output/current/POWER/POWER_NaIon_COLD_schematic.pdf": {
-      "sha256": "d313f09f48c252b293d9d218e73bf52fa658341170f274b98dd1b19c3a568819",
-      "bytes": 1306764
+      "sha256": "e623650654c58670dec79e3a2b3e49023130326fb6b8e3dd798b9bb59cbcbde7",
+      "bytes": 1417896
     },
     "v2/output/current/POWER/POWER_back.svg": {
-      "sha256": "1a2cfba3c4feed0488886d6320548fb59510b9dec4b438794fe4e9519493975a",
-      "bytes": 445050
+      "sha256": "6d48101dff50fa196f0b6dd7b0b88da70099230d4246f8433860192368c0f762",
+      "bytes": 478445
     },
     "v2/output/current/POWER/POWER_front.svg": {
-      "sha256": "1178e31d29fc3393e4064fd68f6066f92455dfd25bdd0fe7ad414bfb12926cf6",
-      "bytes": 573241
+      "sha256": "91625edf75c311a9b9b4a4f5e8c97c940cc057561771201b05b7b675ccef4e3f",
+      "bytes": 605687
     },
-    "v2/output/current/SHIELD/Mesh_Repeater_v2.12_SHIELD_LTO_2S.cad": {
-      "sha256": "e8aca9e3f184aba189a16e0cb56bb56cd22ae8094156dd23f1a29427a346936b",
+    "v2/output/current/SHIELD/Mesh_Repeater_v2.21_SHIELD_LTO_2S.cad": {
+      "sha256": "9cd3e1b81b2a17b5a2a91f2c51cdb547bef30cfdc129bcab498bb4692c0b3e92",
       "bytes": 6979
     },
-    "v2/output/current/SHIELD/Mesh_Repeater_v2.12_SHIELD_NaIon_COLD.cad": {
-      "sha256": "e8aca9e3f184aba189a16e0cb56bb56cd22ae8094156dd23f1a29427a346936b",
+    "v2/output/current/SHIELD/Mesh_Repeater_v2.21_SHIELD_NaIon_COLD.cad": {
+      "sha256": "9cd3e1b81b2a17b5a2a91f2c51cdb547bef30cfdc129bcab498bb4692c0b3e92",
       "bytes": 6979
     },
     "v2/output/current/SHIELD/SHIELD_LTO_2S_boardview.json": {
-      "sha256": "a1c04e0e83362c688d87287b72bb3a5e26f47e62107cf2939e6b21f4c0cc5bd2",
-      "bytes": 1694
+      "sha256": "81b19b85c7ab50ab1f381538ae12dd188cbbabf686d85a5fddab69ed937cdcf6",
+      "bytes": 1757
     },
     "v2/output/current/SHIELD/SHIELD_NaIon_COLD_boardview.json": {
-      "sha256": "45b45e48f7c3a130466e31301d4ed35da4b2d5adf3d7b83a67096629eb2354b1",
-      "bytes": 1702
+      "sha256": "293e45969570e2093654736821a123564491afa3a157d4cd183a023dbbe40117",
+      "bytes": 1765
     },
     "v2/output/current/SHIELD/SHIELD_back.svg": {
-      "sha256": "6595643858df3aeb9c903492e80a29b50e49f8b8cb9019f470fced817957fed2",
+      "sha256": "4bb6aff1ef6aec23dc17bd2097ffee6d0ce16605448008ede9013e5f1dfb7985",
       "bytes": 193303
     },
     "v2/output/current/SHIELD/SHIELD_front.svg": {
-      "sha256": "d7e44d31b0275b12f8bd3a974b3eceb40f4fffa704dfeeec048101c3e430a969",
+      "sha256": "cd021eaeff4939dc4ea6fa9aae6d7c8f631c6139156761fa443328c97b3cc684",
       "bytes": 199151
     },
     "v2/output/current/shared_pdf_clickmap.json": {
-      "sha256": "6ed900c706eda809b11f8360fa1bd82baedef7479f50beccf27a1df2a6e1b44a",
-      "bytes": 68122
+      "sha256": "d8ad9fa86c4a2d3ccd892a8fc488f36d5d636a67aeacd311eac0ecbb194f17fc",
+      "bytes": 71467
     },
     "v2/output/current/shared_schematic.pdf": {
-      "sha256": "74cabf2ae1ef2d297c1cdaf4f54a110074f9e8f738d2ce40d9dbb8478ae1da21",
-      "bytes": 1901176
+      "sha256": "7e4a1e0c5fc9ea4e0b2299ed311aa576494c6022ea66de76b9c72ae18df7df94",
+      "bytes": 2003427
     }
   },
   "note": "Manifest excludes its own recursive checksum. ZIP checksum is provided separately."

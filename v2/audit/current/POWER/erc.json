@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-29T17:27:46",
+    "date": "2026-12-01T16:20:13",
     "ignored_checks": [],
     "included_severities": [
         "error",
@@ -38,6 +38,11 @@
         {
             "path": "/6. Interconnect/",
             "uuid_path": "/4936dedf-697f-5d13-9744-01d670b7457a/ee8c890a-b94c-5d31-a2d6-e6deaf06236d",
+            "violations": []
+        },
+        {
+            "path": "/7. BatteryProtection/",
+            "uuid_path": "/4936dedf-697f-5d13-9744-01d670b7457a/73f1fb06-5a15-53fc-8513-f4926e6e33cf",
             "violations": []
         }
     ],

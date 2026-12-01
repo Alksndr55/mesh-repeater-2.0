@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v2.12",
-  "date": "2026-11-29",
-  "pcb_sha256": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
-  "reviewer": "Codex: TPS63802 two-face copper review, geometry delta, and KiCad parity",
+  "product_version": "v2.21",
+  "date": "2026-12-01",
+  "pcb_sha256": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
+  "reviewer": "Codex: independent v2.21 RF CPW gap, two-face track and thermal review; native DRC and schematic parity checked.",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -361,38 +361,29 @@
       "electrical_reason": "Preserved RF CPW return zone: continuous coplanar ground and fixed .25mm RF clearance, not an ordinary solder-pad thermal zone"
     }
   ],
-  "audited_candidate_sha256": "d331288ce1fa1f90cac63273c9e1b29bb9a290a48af0c03ee827af7e165b9ba4",
-  "copper_unchanged_after_version_date_labels": {
-    "segment": true,
-    "via": true,
-    "arc": true,
-    "zone": true,
-    "net": true,
-    "layers": true,
-    "setup": true,
-    "general": true,
-    "footprint": true
-  },
-  "scope": "User-listed and analogous pad approaches, whole paths, parallel groups, GND overlays, real thermal reliefs, width changes, grid and exceptions. Preserves component/zone geometry, RF and critical returns. Native/static CAD evidence; no physical bench or RF approval.",
+  "audited_candidate_sha256": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
+  "scope": "LOGIC v2.21: /ANT_RF corner from FL1/NT1 to M2 changed from 90 to 45 degrees at unchanged 0.8 mm width. RF CPW ground-pour gap remains 0.251 mm, other copper and all GND vias unchanged. Native/static CAD evidence; RF bench measurement remains open.",
   "evidence": [
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/REVIEW_RU.md",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/LOGIC.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/LOGIC_F_Cu.png",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/LOGIC_B_Cu.png",
-    "history/assembly-standard-2026-11-06/footprints/thermals-final/LOGIC.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/reviewed_geometry_freeze.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/reviewed_geometry_current.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/render_manifest.json",
-    "history/assembly-standard-2026-11-06/footprints/thermals-final/render_manifest.json",
-    "history/assembly-standard-2026-11-06/footprints/thermals-final/LOGIC_copper.png"
+    "docs/AUDIT_v2.21_RU.md",
+    "output/c15-audit/rf_before_after.png",
+    "output/v2-routing-recheck/logic_candidate/combined_drc.json"
   ],
   "skipped_grid_points": [],
-  "current_revision_review": "C65 is on F.Cu, with a direct MCU_RESET segment and a thermal GND pad. Reviewed local filled copper on both sides; inherited tracks, vias and exception geometry compared with the previous revision.",
+  "current_revision_review": "106 GND vias removed before routing and restored with the same UUID/coordinates. Two /ANT_RF segments rerouted 0.381 mm shorter; no other track or via geometry changed. CPW gap to filled GND remains 0.251 mm, DRC/parity clear.",
   "change_review": {
-    "previous_pcb_sha256": "935860417efbabe50d9e7fed09c9e3ac01d739e80921fbb498e8877676aba8a4",
-    "scope_ru": "Проверено совпадение геометрии меди с базовой версией. Изменены реквизиты выпуска.",
+    "previous_pcb_sha256": "29b3381774d7507f02b6e59e5edc16b938c68d254e2265ea833e90102153bb5f",
+    "scope_ru": "Устранён прямой угол на /ANT_RF между FL1/NT1 и M2, сохранены 0,8 мм ширины и прежний зазор CPW до GND.",
+    "direct_branch_length_mm": 0,
+    "modified_nets": [
+      "/ANT_RF"
+    ],
     "ground_grid_change_mm": [],
-    "ground_grid_change_reason_ru": "",
-    "existing_tracks_and_vias_with_same_uuid_unchanged": true
+    "ground_grid_change_reason_ru": "Все 106 исходных GND-переходов возвращены с прежними UUID и координатами."
+  },
+  "ground_via_process": {
+    "removed_before_routing": 106,
+    "intermediate_zero_via_pcb_sha256": "c2922e46c45bdb22335158a0e2c9026bd03ab54aafdc28e6e74e219338d27b67",
+    "restored_after_routing": 106,
+    "all_original_ground_via_uuids_and_positions_preserved": true
   }
 }

@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "name": "Mesh Repeater",
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "circuit": {
     "project": "shared/schematic/MeshRepeater.kicad_pro",
     "schematic": "shared/schematic/MeshRepeater.kicad_sch",
@@ -9,7 +9,7 @@
   },
   "products": {
     "v2": {
-      "version": "v2.12",
+      "version": "v2.21",
       "legacy_revision": "A6",
       "root": "v2",
       "repository": "https://github.com/Alksndr55/mesh-repeater-2.0",
@@ -42,7 +42,16 @@
         "v2/docs/LICENSING_RU_EN.md",
         "docs/LIMITATIONS_RU.md",
         "docs/ROUTING_RULES_RU.md",
-        "docs/ROUTING_RESULT_RU.md"
+        "docs/ROUTING_RESULT_RU.md",
+        "docs/BATTERY_PROTECTION_RU.md",
+        "docs/LIFEPO4_1S_RU.md",
+        "docs/LC_FILTER_RU.md",
+        "reference/studies/lc-filter-ltspice/mesh-20261201-filter-final.cir",
+        "reference/studies/lc-filter-ltspice/mesh-20261201-filter-final.log",
+        "reference/studies/lc-filter-ltspice/mesh-20261130-tp3-ripple.pwl",
+        "docs/AUDIT_v1.36_v2.19_RU.md",
+        "docs/AUDIT_v1.37_v2.20_RU.md",
+        "docs/AUDIT_v2.21_RU.md"
       ]
     }
   },

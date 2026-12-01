@@ -4,7 +4,12 @@
 	(generator_version "10.0")
 	(uuid "f4d27169-138a-5b14-b93c-a8580fb00be3")
 	(paper "A3")
-	(title_block (title "INA219 / батарея и ток") (date "2026-11-29") (rev "v2.12") (comment 1 "Электрическая принципиальная; прототип"))
+	(title_block
+		(title "INA219 / батарея и ток")
+		(date "2026-12-01")
+		(rev "v2.21")
+		(comment 1 "Электрическая принципиальная; прототип")
+	)
 	(lib_symbols
 		(symbol "Meshcore:ATtiny13A"
 			(pin_names
@@ -9242,12 +9247,6 @@
 		(uuid "ff17cae7-9669-4f6f-877f-d1601131fbfa")
 	)
 	(junction
-		(at 198.12 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "242dd4d4-a1fd-4033-b533-c1a5f6403b8f")
-	)
-	(junction
 		(at 134.62 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9300,6 +9299,16 @@
 			(type default)
 		)
 		(uuid "0f5d5e8e-0b62-4fec-9e66-3cf78b711c5a")
+	)
+	(wire
+		(pts
+			(xy 139.7 50.8) (xy 198.12 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10d6199a-600e-5eb8-b81d-5d7b62b9d1f8")
 	)
 	(wire
 		(pts
@@ -9390,6 +9399,16 @@
 			(type default)
 		)
 		(uuid "9a4b1663-3ea9-45fc-add6-91974d0f446e")
+	)
+	(wire
+		(pts
+			(xy 222.25 50.8) (xy 226.06 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aff217af-7d62-58d8-a91c-83b3f9ff349b")
 	)
 	(wire
 		(pts
@@ -9493,16 +9512,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 50.8) (xy 226.06 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f895f310-5f5c-40e6-bd42-16cbbf4e4fc6")
-	)
-	(wire
-		(pts
 			(xy 134.62 76.2) (xy 180.34 76.2)
 		)
 		(stroke
@@ -9523,6 +9532,28 @@
 		(uuid "1aca24fe-170e-4cac-820a-3a290f7b0ecb")
 		(property "Intersheetrefs" ""
 			(at 121.92 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "BAT_CONN"
+		(shape input)
+		(at 222.25 50.8 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "31194823-17a5-5b2f-81e2-3604fc1ccffc")
+		(property "Intersheetrefs" ""
+			(at 222.25 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11181,7 +11212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Meshcore:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J8"
+		(property "Footprint" "Meshcore:Degson_15EDGRC_1x02_P3.50mm"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11192,7 +11223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.degson.com/content/details_552_4151738.html?lang=en"
 			(at 236.22 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11202,7 +11233,7 @@
 				)
 			)
 		)
-		(property "Description" "Mechanical v2 package; original functional pin numbers retained."
+		(property "Description" "Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-02P. Na-ion: 1 PACK+, 2 GND."
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11213,7 +11244,7 @@
 				)
 			)
 		)
-		(property "MPN" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN" "15EDGRC-3.5-02P"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11235,7 +11266,7 @@
 				)
 			)
 		)
-		(property "Vendor" "Danomsk"
+		(property "Vendor" "Degson"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11246,7 +11277,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/167075-cwf-2r-xh-02mr-s2b-xh-a-lf-sn-vilka-na-platu-uglovaya-2-50mm-uglovaya-zakrytaya-jst/"
+		(property "Vendor URL" "https://www.degson.com/content/details_552_4151738.html?lang=en"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11323,7 +11354,7 @@
 				)
 			)
 		)
-		(property "MPN_NaIon" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN_NaIon" "15EDGRC-3.5-02P"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11334,7 +11365,7 @@
 				)
 			)
 		)
-		(property "MPN_LTO_2S" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN_LTO_2S" "15EDGRC-3.5-02P"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11367,7 +11398,7 @@
 				)
 			)
 		)
-		(property "MPN_NaIon_NoCold" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN_NaIon_NoCold" "15EDGRC-3.5-02P"
 			(at 236.22 53.34 0)
 			(hide yes)
 			(show_name no)

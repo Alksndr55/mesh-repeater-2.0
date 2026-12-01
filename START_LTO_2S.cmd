@@ -1,6 +1,6 @@
 @echo off
 setlocal DisableDelayedExpansion
-echo Mesh Repeater v2.12 - LTO_2S
+echo Mesh Repeater v2.21 - LTO_2S
 echo.
 echo 1. POWER
 echo 2. LOGIC
@@ -15,22 +15,22 @@ if errorlevel 1 goto board1
 exit /b 1
 :board1
 if not exist "%~dp0third_party\NexusBV\0.9\NexusBV.exe" goto missing
-if not exist "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.12_POWER_LTO_2S.cad" goto missing
+if not exist "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.21_POWER_LTO_2S.cad" goto missing
 if not exist "%~dp0v2\output\current\POWER\POWER_LTO_2S_schematic.pdf" goto missing
-start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.12_POWER_LTO_2S.cad" "%~dp0v2\output\current\POWER\POWER_LTO_2S_schematic.pdf"
+start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\POWER\Mesh_Repeater_v2.21_POWER_LTO_2S.cad" "%~dp0v2\output\current\POWER\POWER_LTO_2S_schematic.pdf"
 if errorlevel 1 goto failed
 exit /b 0
 :board2
 if not exist "%~dp0third_party\NexusBV\0.9\NexusBV.exe" goto missing
-if not exist "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.12_LOGIC_LTO_2S.cad" goto missing
+if not exist "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.21_LOGIC_LTO_2S.cad" goto missing
 if not exist "%~dp0v2\output\current\LOGIC\LOGIC_LTO_2S_schematic.pdf" goto missing
-start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.12_LOGIC_LTO_2S.cad" "%~dp0v2\output\current\LOGIC\LOGIC_LTO_2S_schematic.pdf"
+start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\LOGIC\Mesh_Repeater_v2.21_LOGIC_LTO_2S.cad" "%~dp0v2\output\current\LOGIC\LOGIC_LTO_2S_schematic.pdf"
 if errorlevel 1 goto failed
 exit /b 0
 :board3
 if not exist "%~dp0third_party\NexusBV\0.9\NexusBV.exe" goto missing
-if not exist "%~dp0v2\output\current\SHIELD\Mesh_Repeater_v2.12_SHIELD_LTO_2S.cad" goto missing
-start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\SHIELD\Mesh_Repeater_v2.12_SHIELD_LTO_2S.cad"
+if not exist "%~dp0v2\output\current\SHIELD\Mesh_Repeater_v2.21_SHIELD_LTO_2S.cad" goto missing
+start "" /D "%~dp0third_party\NexusBV\0.9" "%~dp0third_party\NexusBV\0.9\NexusBV.exe" "%~dp0v2\output\current\SHIELD\Mesh_Repeater_v2.21_SHIELD_LTO_2S.cad"
 if errorlevel 1 goto failed
 exit /b 0
 :missing

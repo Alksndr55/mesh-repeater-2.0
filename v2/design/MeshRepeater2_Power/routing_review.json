@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v2.12",
-  "date": "2026-11-29",
-  "pcb_sha256": "ad46433c7597ca96d42a6b1daf29a19e3b2a1aa4ef645e37f321cbe1ccfbb11a",
-  "reviewer": "Codex: TPS63802 two-face copper review, geometry delta, and KiCad parity",
+  "product_version": "v2.21",
+  "date": "2026-12-01",
+  "pcb_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+  "reviewer": "Codex: independent v2.21 two-face native copper, pad thermals, whole-path style, GND grid, KiCad DRC and schematic parity review.",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -122,6 +122,15 @@
       ],
       "category": "local_return",
       "electrical_reason": "Local CN3722 U1 ground return at pins2/3, keeping a close low-inductance controller ground connection to bottom plane; same F.Cu polygon also contains C8.2."
+    },
+    {
+      "uuid": "a9fc7694-02d5-4003-b044-623804a382ec",
+      "xy_mm": [
+        26.8,
+        7.0
+      ],
+      "category": "local_return",
+      "electrical_reason": "Переход соединяет локально изолированный участок B.Cu вокруг J8.2 с полигоном F.Cu. Проверено удалением перехода и повторной заливкой."
     }
   ],
   "retained_ground_tracks": [
@@ -205,30 +214,15 @@
       "electrical_reason": "Ground test-point copper land, no soldered component; direct ground reference retained."
     }
   ],
-  "audited_candidate_sha256": "67f7a7818e6325b9d909d72db6f41bc6f4d2948ec15d36a09e418f1d15139274",
-  "copper_unchanged_after_version_date_labels": {
-    "segment": true,
-    "via": true,
-    "arc": true,
-    "zone": true,
-    "net": true,
-    "layers": true,
-    "setup": true,
-    "general": true,
-    "footprint": true
-  },
-  "scope": "User-listed and analogous pad approaches, whole paths, parallel groups, GND overlays, real thermal reliefs, width changes, grid and exceptions. Preserves component/zone geometry, RF and critical returns. Native/static CAD evidence; no physical bench or RF approval.",
+  "audited_candidate_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+  "scope": "POWER v2.21: full F.Cu/B.Cu GND-pour exclusion beneath L3/L4; B.Cu RADIO_3V3 bypass; BAT rerouted outside J8 and farther from J12; C15/C16 B.Cu bends shortened; FILTER_OUT widened; no changes to component placement, RF star or Kelvin nets. Native/static CAD evidence; bench EMI and formed-lead fit remain open.",
   "evidence": [
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/REVIEW_RU.md",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/POWER.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/POWER_F_Cu.png",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/POWER_B_Cu.png",
-    "history/assembly-standard-2026-11-06/footprints/thermals-final/POWER.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/reviewed_geometry_freeze.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/reviewed_geometry_current.json",
-    "history/assembly-standard-2026-11-06/footprints/geometry-final/render_manifest.json",
-    "history/assembly-standard-2026-11-06/footprints/thermals-final/render_manifest.json",
-    "history/assembly-standard-2026-11-06/footprints/thermals-final/POWER_copper.png"
+    "docs/AUDIT_v2.21_RU.md",
+    "output/v2-routing-recheck/candidate/combined_drc.json",
+    "output/v2-combined-review/bat_branch_wide/drc.json",
+    "output/keepout-study/full_f_l3l4_refill_drc.json",
+    "output/v2-routing-recheck/visual/POWER_after_F.png",
+    "output/v2-routing-recheck/visual/POWER_after_B.png"
   ],
   "skipped_grid_points": [
     {
@@ -244,14 +238,57 @@
         20
       ],
       "electrical_reason": "L4.2 FILTER_OUT land shifted +1.5 mm X leaves only 0.01623 mm to the ground via at (80,20), below required 0.20 mm"
+    },
+    {
+      "xy_mm": [
+        10.0,
+        15.0
+      ],
+      "electrical_reason": "Площадка катода D6 занимает точку сетки."
+    },
+    {
+      "xy_mm": [
+        30.0,
+        10.0
+      ],
+      "electrical_reason": "Площадка F2 и её зазор занимают точку сетки."
     }
   ],
-  "current_revision_review": "Version text and date update; compared inherited paths, vias and ground exception geometry with prior board.",
+  "current_revision_review": "103 GND vias removed before routing and restored with the same UUID/coordinates. L3/L4 full body projection has 0 mm2 filled GND on both faces after refill; necessary F.Cu pads/feed tracks remain. BAT B.Cu bypasses J8 left at 1.0 mm except the short 0.64 mm via entry; no new acute junction. J12 BAT pad clearance rises about 0.225 to 0.525 mm. C15/C69 and C16/C70 have four F.Cu and four B.Cu thermal spokes each. FILTER_OUT L4.2-J11.1 is 1.2 mm. D5 and all Kelvin paths preserved.",
   "change_review": {
-    "previous_pcb_sha256": "50df8529b4b8939cd6d75f66b0da8f5f9725dbb194023157c291fb6fd932c995",
-    "scope_ru": "SYS_PRE, SYS_LC_IN, площадки конденсаторов и R55. Проверены обе стороны, тепловые контакты и переходы. Добавлены локальные ответвления R75 и R76. Зазоры, вводы в площадки и геометрия 45/90 проверены.",
+    "previous_pcb_sha256": "33f54bb0caa949c79a0d0eb1b074b253ff76c0733d21b64b3c7c0ef7a2ce7f03",
+    "scope_ru": "С обеих сторон под L3/L4 исключена заливка GND; нижняя RADIO_3V3 проложена в обход. BAT выведена из промежутка J8, увеличен зазор у J12 и сглажен силовой угол. Пары C15/C69 и C16/C70 подключены короче, без прежних прямых углов; FILTER_OUT к J11 расширен до 1,2 мм.",
+    "modified_nets": [
+      "BAT",
+      "BAT_SYS",
+      "FILTER_OUT",
+      "Net-(C15-Pad1)",
+      "Net-(C16-Pad1)",
+      "RADIO_3V3"
+    ],
     "ground_grid_change_mm": [],
-    "ground_grid_change_reason_ru": "",
-    "existing_tracks_and_vias_with_same_uuid_unchanged": true
+    "ground_grid_change_reason_ru": "Все 103 исходных GND-перехода возвращены с прежними UUID и координатами; новые окна не требуют вне-сеточных точек."
+  },
+  "ground_via_process": {
+    "removed_before_routing": 103,
+    "intermediate_zero_via_pcb_sha256": "8bafa277b72e954c0fecbf523a91a51eb28e58df53e12dd569c97cc439ae55d8",
+    "restored_after_routing": 103,
+    "all_original_ground_via_uuids_and_positions_preserved": true
+  },
+  "mechanical_review": {
+    "body_and_courtyard_clearance_mm": {
+      "C15_to_TP3_courtyard_y": 0.509,
+      "C15_to_R40_courtyard_y": 0.57,
+      "C69_to_R40_courtyard_y": 0.57,
+      "C16_to_R41_courtyard_y": 0.57,
+      "C15_to_C69_courtyard_x": 0.41,
+      "C69_to_C16_courtyard_x": 0.61,
+      "L4_to_C70_courtyard_x": 0.11,
+      "C70_body_to_PCB_edge_x": 1.35,
+      "C70_body_to_H4_y": 1.804
+    },
+    "tented_ground_vias_under_four_bodies": 19,
+    "mask_gerber_no_via_center_opening": true,
+    "assembly_caution": "Use an insulating support/adhesive under each horizontal can and secure its body; verify formed leads, sleeve tolerance and fit on an actual assembly. Tented vias in the PCB/CAM are not a mechanical spacer."
   }
 }

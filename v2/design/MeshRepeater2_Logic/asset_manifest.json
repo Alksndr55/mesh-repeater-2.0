@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "revision": "v2.12",
-  "date": "2026-11-29",
-  "board_sha256": "014c3b9b3a6f14b18e2ca074d25a7e220f342c789824d7fabcf090216011fff2",
+  "revision": "v2.21",
+  "date": "2026-12-01",
+  "board_sha256": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
   "scope": "Current local assets, preserving previously recorded origin and licensing. References are derived from current model/footprint assignments.",
   "license_scope": "Original project_generated contributions remain CC-BY-NC-SA-4.0. Previously attributed KiCad assets retain their KiCad library licence and exception. Unrecorded provenance remains unknown; no ownership or new licence is inferred.",
   "assets": [
@@ -64,7 +64,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Coilcraft_XGL4020.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -157,7 +157,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Connfly_DS1027_2BBN1.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -218,7 +218,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/CR2032_Cell.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -279,7 +279,7 @@
       "historical_source_record": "design/audit_modem_s4_9.py",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/FB1_BLM21_0805.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -346,7 +346,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Heltec_HT_RA62_Approx.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -578,7 +578,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/KLS_TS6604_4p3.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -655,7 +655,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/NiceNano_Clone_Approx.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -712,7 +712,7 @@
       "references": [],
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/README_RU.txt",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -741,7 +741,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/S869M000S003_Approx.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -800,7 +800,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Shield_Frame_76x43.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -878,7 +878,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Shield_Lid_76x43.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -933,7 +933,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/SMA_KLS1_SMA002_B_Approx.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -993,7 +993,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Sumida_CDRH127_LD.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -1058,7 +1058,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Sumida_CDRH127_LD_101.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -1124,7 +1124,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/TDK_B57861S_Vertical_Approx.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -1180,7 +1180,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/TI_DCT0008A.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -1243,7 +1243,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/TPS63802_DLA0010A.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -1328,7 +1328,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "3dmodels/Vishay_WSL1206.step",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -1422,7 +1422,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -1466,7 +1466,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for BT1.",
         "record_before_refresh": {
@@ -1508,7 +1508,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0603_1608Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -1552,7 +1552,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -1622,7 +1622,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C21.",
         "record_before_refresh": {
@@ -1692,7 +1692,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C22.",
         "record_before_refresh": {
@@ -1762,7 +1762,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C23.",
         "record_before_refresh": {
@@ -1832,7 +1832,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C24.",
         "record_before_refresh": {
@@ -1902,7 +1902,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C25.",
         "record_before_refresh": {
@@ -1972,7 +1972,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C26.",
         "record_before_refresh": {
@@ -2042,7 +2042,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C27.",
         "record_before_refresh": {
@@ -2112,7 +2112,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C33.",
         "record_before_refresh": {
@@ -2182,7 +2182,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C56.",
         "record_before_refresh": {
@@ -2252,7 +2252,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for C57.",
         "record_before_refresh": {
@@ -2320,7 +2320,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_1206_3216Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2365,7 +2365,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/C_1812_4532Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2481,7 +2481,7 @@
       "historical_source_record": "audit/s4_6_danomsk_20261009/make_footprints.py",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2525,7 +2525,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/D_SMB.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2568,7 +2568,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2612,7 +2612,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for FB1.",
         "record_before_refresh": {
@@ -2711,7 +2711,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/HT_RA62.kicad_mod",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -2753,7 +2753,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/HT_RA62.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for M2.",
         "record_before_refresh": {
@@ -2833,7 +2833,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/L_Coilcraft_XGL4020_471MEC.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2873,7 +2873,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/L_Coilcraft_XGL4020_471MEC.kicad_mod",
         "attribution_basis": "Engineering extension of the explicitly retained XGL4020 source footprint.",
         "record_before_refresh": {
@@ -2915,7 +2915,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/L_Sumida_CDRH127_LD.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2956,7 +2956,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -2997,7 +2997,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/LED_0805_2012Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3040,7 +3040,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3084,7 +3084,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for J4.",
         "record_before_refresh": {
@@ -3126,7 +3126,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/MountingHole_3.2mm_M3.kicad_mod",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -3181,7 +3181,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/NiceNano_13x2_Socket.kicad_mod",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -3225,7 +3225,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/NiceNano_13x2_Socket.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for M1.",
         "record_before_refresh": {
@@ -3264,7 +3264,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3313,7 +3313,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3357,7 +3357,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3399,7 +3399,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3442,7 +3442,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/PinHeader_2x03_P2.54mm_Vertical.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3486,7 +3486,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/PinHeader_2x03_P2.54mm_Vertical.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for J10.",
         "record_before_refresh": {
@@ -3528,7 +3528,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -3630,7 +3630,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R21.",
         "record_before_refresh": {
@@ -3732,7 +3732,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R23.",
         "record_before_refresh": {
@@ -3834,7 +3834,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R24.",
         "record_before_refresh": {
@@ -3936,7 +3936,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R25.",
         "record_before_refresh": {
@@ -4038,7 +4038,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R26.",
         "record_before_refresh": {
@@ -4140,7 +4140,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R27.",
         "record_before_refresh": {
@@ -4242,7 +4242,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R28.",
         "record_before_refresh": {
@@ -4344,7 +4344,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R29.",
         "record_before_refresh": {
@@ -4446,7 +4446,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R30.",
         "record_before_refresh": {
@@ -4548,7 +4548,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R31.",
         "record_before_refresh": {
@@ -4650,7 +4650,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R33.",
         "record_before_refresh": {
@@ -4752,7 +4752,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R35.",
         "record_before_refresh": {
@@ -4854,7 +4854,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R36.",
         "record_before_refresh": {
@@ -4956,7 +4956,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R37.",
         "record_before_refresh": {
@@ -5058,7 +5058,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R38.",
         "record_before_refresh": {
@@ -5160,7 +5160,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R39.",
         "record_before_refresh": {
@@ -5262,7 +5262,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R42.",
         "record_before_refresh": {
@@ -5364,7 +5364,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R43.",
         "record_before_refresh": {
@@ -5466,7 +5466,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R44.",
         "record_before_refresh": {
@@ -5568,7 +5568,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R45.",
         "record_before_refresh": {
@@ -5670,7 +5670,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_0805_2012Metric.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for R46.",
         "record_before_refresh": {
@@ -5770,7 +5770,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_1206_3216Metric.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -5809,7 +5809,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/R_Vishay_WSL1206_18.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -5843,7 +5843,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/RF_Cut_Link_0p6.kicad_mod",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -5877,7 +5877,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/RF_Cut_Link_0p6.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for NT1.",
         "record_before_refresh": {
@@ -5911,7 +5911,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SAW_AEL_DCC6C_S869M000S003.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -5949,7 +5949,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SAW_AEL_DCC6C_S869M000S003.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for FL1.",
         "record_before_refresh": {
@@ -5985,7 +5985,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/Shield_Frame_76x43.kicad_mod",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -6019,7 +6019,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SMA_KLS1_SMA002_B_Horizontal.kicad_mod",
         "attribution_basis": "Byte-identical SHA256 to the recorded source asset.",
         "record_before_refresh": {
@@ -6057,7 +6057,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SMA_KLS1_SMA002_B_Horizontal.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for J13.",
         "record_before_refresh": {
@@ -6096,7 +6096,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6143,7 +6143,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for U4.",
         "record_before_refresh": {
@@ -6190,7 +6190,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for U6.",
         "record_before_refresh": {
@@ -6235,7 +6235,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOT-23-5.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6278,7 +6278,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOT-23.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6328,7 +6328,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOT-23.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for Q2.",
         "record_before_refresh": {
@@ -6378,7 +6378,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SOT-23.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for Q3.",
         "record_before_refresh": {
@@ -6425,7 +6425,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/SW_Push_KLS7_TS6604_4_3_180.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6501,7 +6501,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TestPoint_Pad_D1.5mm.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6550,7 +6550,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TestPoint_Pad_D1.5mm.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for TP4.",
         "record_before_refresh": {
@@ -6599,7 +6599,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TestPoint_Pad_D1.5mm.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for TP7.",
         "record_before_refresh": {
@@ -6649,7 +6649,7 @@
       "historical_source_record": "design/build_gps_footprint_s4_7.py",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TI_DCT0008A.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6700,7 +6700,7 @@
       "historical_source_record": "design/build_gps_footprint_s4_7.py",
       "used_by_current_board": true,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TI_DCT0008A.kicad_mod",
         "attribution_basis": "Explicit source_footprint_before_v2_graphic_variant in model.json for U7.",
         "record_before_refresh": {
@@ -6743,7 +6743,7 @@
       "attribution": "KiCad Libraries contributors",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TO-92_Inline.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6781,7 +6781,7 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "own_contribution_license_scope": "Original Mesh Repeater contributions only; existing third-party material retains its applicable terms.",
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TPS63802_DLA0010A.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {
@@ -6822,7 +6822,7 @@
       "modifications": "Local library name, model links and display fields may differ; preserve upstream geometric-description metadata.",
       "used_by_current_board": false,
       "source_asset_record": {
-        "manifest": "v1/design/Meshcore_NaIon/asset_manifest.json",
+        "manifest": "v1/design/MeshRepeater_v1/asset_manifest.json",
         "file": "Meshcore.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod",
         "attribution_basis": "Same local asset identity in the shared v1-led component library; current hash separately recorded.",
         "record_before_refresh": {

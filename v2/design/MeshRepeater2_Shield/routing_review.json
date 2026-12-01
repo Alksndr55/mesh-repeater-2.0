@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v2.12",
-  "date": "2026-11-29",
-  "pcb_sha256": "8f7a013d0de4de1febcd16378dd3d02488d17276acca1ffff029464166e7d6f6",
-  "reviewer": "Codex: TPS63802 two-face copper review, geometry delta, and KiCad parity",
+  "product_version": "v2.21",
+  "date": "2026-12-01",
+  "pcb_sha256": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
+  "reviewer": "Codex: v2.21 SHIELD F.Cu/B.Cu and unchanged mechanical copper verified after version label update.",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -41,7 +41,7 @@
       "electrical_reason": "Continuous shield foil and its GF1 ground contact; mechanical RF shield, no ordinary soldered electronic pad."
     }
   ],
-  "audited_candidate_sha256": "7dd86d370a6cc74904aa8b963e915371235fd3133e3891c3768b5186fc33587d",
+  "audited_candidate_sha256": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
   "copper_unchanged_after_version_date_labels": {
     "segment": true,
     "via": true,
@@ -53,18 +53,18 @@
     "general": true,
     "footprint": true
   },
-  "scope": "User-listed and analogous pad approaches, whole paths, parallel groups, GND overlays, real thermal reliefs, width changes, grid and exceptions. Preserves component/zone geometry, RF and critical returns. Native/static CAD evidence; no physical bench or RF approval.",
+  "scope": "SHIELD v2.21: version label only. Mechanical ground foil and board geometry retained; native DRC checked.",
   "evidence": [
-    "history/assembly-standard-2026-11-06/SHIELD_both.png",
-    "history/assembly-standard-2026-11-06/SHIELD_final_drc.json"
+    "docs/AUDIT_v2.21_RU.md"
   ],
   "skipped_grid_points": [],
-  "current_revision_review": "Version text and date update; compared inherited paths, vias and ground exception geometry with prior board.",
+  "current_revision_review": "Only version metadata and board text changed; copper, pads, vias and outline unchanged.",
   "change_review": {
-    "previous_pcb_sha256": "97145afe5c78e68c451fa44a865fe25efb9fe9d9d63f150eaa3fe29927ecb2ed",
-    "scope_ru": "Проверено совпадение геометрии меди с базовой версией. Изменены реквизиты выпуска.",
+    "previous_pcb_sha256": "92d8525c68812a9e2852e4e90c10a4de947504bfd24f35fd18bcd35b488243ac",
+    "scope_ru": "Только маркировка версии; механика и медь не менялись.",
+    "direct_branch_length_mm": 0,
+    "modified_nets": [],
     "ground_grid_change_mm": [],
-    "ground_grid_change_reason_ru": "",
-    "existing_tracks_and_vias_with_same_uuid_unchanged": true
+    "ground_grid_change_reason_ru": "Переходов GND нет; полигон экрана не менялся."
   }
 }

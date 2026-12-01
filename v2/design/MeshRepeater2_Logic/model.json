@@ -1,7 +1,7 @@
 {
   "project": "MeshRepeater2_Logic",
-  "revision": "v2.12",
-  "schematic_revision": "v2.12",
+  "revision": "v2.21",
+  "schematic_revision": "v2.21",
   "schematic_date": "2026-10-24",
   "board": {
     "width": 90,
@@ -2706,7 +2706,7 @@
     "silk": "Reference and bare nominal beside component, grouped callout if space is insufficient"
   },
   "product_name": "Mesh Repeater",
-  "product_version": "2.0",
+  "product_version": "v2.18",
   "designed_by": "@Alksndritm",
   "en_assembly_variants": {
     "Na-ion": {

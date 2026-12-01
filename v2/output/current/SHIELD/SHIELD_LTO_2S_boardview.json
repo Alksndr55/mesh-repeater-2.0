@@ -2,15 +2,16 @@
   "status": "PASS",
   "format": "GenCAD 1.4",
   "units": "THOU",
-  "pcb_sha256": "8f7a013d0de4de1febcd16378dd3d02488d17276acca1ffff029464166e7d6f6",
-  "cad_sha256": "e8aca9e3f184aba189a16e0cb56bb56cd22ae8094156dd23f1a29427a346936b",
-  "native_export_sha256": "7accea4af60142505f9f67062341938e3bb14dc6f91244db52d547bbf93e85ca",
+  "pcb_sha256": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
+  "cad_sha256": "9cd3e1b81b2a17b5a2a91f2c51cdb547bef30cfdc129bcab498bb4692c0b3e92",
+  "native_export_sha256": "ed126720edc8c9d6496694f62655f66a8e2fa3536d65d893edfc7544fb903e21",
   "pcb_file": "MeshRepeater2_Shield.kicad_pcb",
-  "cad_file": "Mesh_Repeater_v2.12_SHIELD_LTO_2S.cad",
-  "revision": "v2.12",
+  "cad_file": "Mesh_Repeater_v2.21_SHIELD_LTO_2S.cad",
+  "revision": "v2.21",
   "kicad_version": "10.0.7",
   "removed_non_copper_pads": 0,
   "repaired_padstacks": 0,
+  "fab_body_edges_added": 0,
   "components": 6,
   "pads": 5,
   "drilled_pads": 4,
@@ -28,6 +29,7 @@
     "H304": "Shield_NPTH_D3_2_ContactOD6",
     "HS1": "ОКНО МЕЖПЛАТНОГО РАЗЪЁМА"
   },
+  "filter_cap_body_outlines": [],
   "assembly_variant": "LTO_2S",
   "component_fitted": {
     "GF1": true,
@@ -49,6 +51,6 @@
   "model_unchanged": true,
   "validation_scope": "Native PCB/file comparison only; this build does not claim a GUI check.",
   "product": "v2",
-  "version": "v2.12",
+  "version": "v2.21",
   "board": "SHIELD"
 }

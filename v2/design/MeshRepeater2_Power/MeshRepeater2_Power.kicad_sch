@@ -4,7 +4,12 @@
 	(generator_version "10.0")
 	(uuid "4936dedf-697f-5d13-9744-01d670b7457a")
 	(paper "A3")
-	(title_block (title "CN3722 / зарядка Na-ion и LTO") (date "2026-11-29") (rev "v2.12") (comment 1 "Электрическая принципиальная; прототип"))
+	(title_block
+		(title "Mesh Repeater v2 POWER")
+		(date "2026-12-01")
+		(rev "v2.21")
+		(comment 1 "Электрическая принципиальная; прототип")
+	)
 	(lib_symbols
 		(symbol "Meshcore:ATtiny13A"
 			(pin_names
@@ -9105,7 +9110,17 @@
 		)
 		(uuid "2bc54a2c-d664-4421-96dc-9665d19a2889")
 	)
-	(text "RC0805FR-07100KL" (exclude_from_sim no) (at 49.53 111.76 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "308cc660-a1b0-4a42-8ac7-4ad9b0696cd4"))
+	(text "RC0805FR-07100KL"
+		(exclude_from_sim no)
+		(at 49.53 111.76 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "308cc660-a1b0-4a42-8ac7-4ad9b0696cd4")
+	)
 	(text "0805"
 		(exclude_from_sim no)
 		(at 72.39 74.93 0)
@@ -9128,7 +9143,17 @@
 		)
 		(uuid "37d16573-9c56-453e-9e75-e7ed2db616fd")
 	)
-	(text "MPPT: Vmp ≈ 11,44 В.\nR7/R8 = 100/10 кОм.\nVmp ≈ 18 В: изменить R7." (exclude_from_sim no) (at 20.32 148.59 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "3a58d7c8-3e8a-4888-8b9b-f4a266c229ce"))
+	(text "MPPT: Vmp ≈ 11,44 В.\nR7/R8 = 100/10 кОм.\nVmp ≈ 18 В: изменить R7."
+		(exclude_from_sim no)
+		(at 20.32 148.59 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "3a58d7c8-3e8a-4888-8b9b-f4a266c229ce")
+	)
 	(text "0805 (2012)"
 		(exclude_from_sim no)
 		(at 311.15 175.26 0)
@@ -9151,7 +9176,17 @@
 		)
 		(uuid "44dccf0f-659b-42a3-b97b-d148329a2cbc")
 	)
-	(text "RC0805FR-071ML" (exclude_from_sim no) (at 99.06 157.48 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "44df4cbc-f7f4-4304-a015-2f0f09bfd52e"))
+	(text "RC0805FR-071ML"
+		(exclude_from_sim no)
+		(at 99.06 157.48 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "44df4cbc-f7f4-4304-a015-2f0f09bfd52e")
+	)
 	(text "0805"
 		(exclude_from_sim no)
 		(at 194.31 130.81 0)
@@ -9195,7 +9230,17 @@
 		)
 		(uuid "5961f9da-0c07-4f09-a066-01558090932a")
 	)
-	(text "RC0805FR-07100KL" (exclude_from_sim no) (at 279.4 127 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "62f4460e-c7b4-48d6-a581-8cb6d3dfdea4"))
+	(text "RC0805FR-07100KL"
+		(exclude_from_sim no)
+		(at 279.4 127 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "62f4460e-c7b4-48d6-a581-8cb6d3dfdea4")
+	)
 	(text "CL21B104KBCNNNC"
 		(exclude_from_sim no)
 		(at 175.26 157.48 0)
@@ -9389,7 +9434,17 @@
 		)
 		(uuid "a941bfb8-7d63-4e4b-8ba4-82306b52cb49")
 	)
-	(text "Na-ion: R3 60,4k / R4 100k; C30 12pF; CV тип. 3,878 В; расч. max 3,982 В\nLTO 2S: R3 118k / R4 100k; C30 6,8pF; CV тип. 5,273 В; расч. max 5,452 В\n1%; ТКС ±100 ppm/°C; ΔT=65°C. Установившийся режим; выбросы не учтены." (exclude_from_sim no) (at 304.8 119.38 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "b07eba52-9c27-4a5c-9770-5428b2de2e9b"))
+	(text "Na-ion: R3 60,4k / R4 100k; C30 12pF; CV тип. 3,878 В; расч. max 3,982 В\nLTO 2S: R3 118k / R4 100k; C30 6,8pF; CV тип. 5,273 В; расч. max 5,452 В\n1%; ТКС ±100 ppm/°C; ΔT=65°C. Установившийся режим; выбросы не учтены."
+		(exclude_from_sim no)
+		(at 304.8 119.38 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "b07eba52-9c27-4a5c-9770-5428b2de2e9b")
+	)
 	(text "Na-ion / опция: R56 = 1,8 Ом; холод ≈ 96 мА; тепло ≈ 665 мА. Управление: лист 4.\nLTO / без опции: R56 = 0 Ом; узел Thermal не ставить. R1 = 0,28 Ом: ток ≈ 714 мА, максимум ≈ 784 мА."
 		(exclude_from_sim no)
 		(at 101.6 181.61 0)
@@ -9467,7 +9522,6 @@
 		)
 		(uuid "beea7f97-4a0a-4179-9d6a-3e2d9a8742e7")
 	)
-	(text "RC0805FR-0760K4L" (exclude_from_sim no) (at 279.4 104.14 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "c2f7a680-8ce8-4c21-aeeb-9446fc332b48"))
 	(text "RC0805FR-07120RL"
 		(exclude_from_sim no)
 		(at 143.51 158.75 0)
@@ -9543,7 +9597,17 @@
 		)
 		(uuid "d8d25883-2768-4fd8-882c-5c601ecab71e")
 	)
-	(text "RC0805FR-0710KL" (exclude_from_sim no) (at 49.53 132.08 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "df014100-5953-44e5-85d3-2b741667f074"))
+	(text "RC0805FR-0710KL"
+		(exclude_from_sim no)
+		(at 49.53 132.08 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "df014100-5953-44e5-85d3-2b741667f074")
+	)
 	(text "SMB / DO-214AA"
 		(exclude_from_sim no)
 		(at 160.02 72.39 0)
@@ -9619,17 +9683,6 @@
 			(justify left)
 		)
 		(uuid "ed530735-0e86-4d3c-a15c-abd133102b1e")
-	)
-	(text "CC0805JRNPO9BN120"
-		(exclude_from_sim no)
-		(at 302.26 109.22 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left)
-		)
-		(uuid "f8bcbb4f-24dd-4a0c-8d56-2f1b649bd537")
 	)
 	(text "12.3 x 12.3 x 8 mm"
 		(exclude_from_sim no)
@@ -10315,7 +10368,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 45.72) (xy 275.59 93.98)
+			(xy 275.59 45.72) (xy 275.59 78.74)
 		)
 		(stroke
 			(width 0)
@@ -10332,6 +10385,16 @@
 			(type default)
 		)
 		(uuid "977bb7fb-b619-4dc0-9d8d-1b19a480bb51")
+	)
+	(wire
+		(pts
+			(xy 275.59 88.9) (xy 275.59 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9792330a-80aa-4625-b2fd-84261dd8d5b8")
 	)
 	(wire
 		(pts
@@ -10535,6 +10598,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 91.44) (xy 275.59 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d516faf7-7507-46de-86cd-fbaef39dff5d")
+	)
+	(wire
+		(pts
 			(xy 160.02 116.84) (xy 167.64 116.84)
 		)
 		(stroke
@@ -10672,6 +10745,16 @@
 			(justify left bottom)
 		)
 		(uuid "6cab43f1-a3a4-430c-abc9-e5e6073bb920")
+	)
+	(label "CHG_VSET_TRIM"
+		(at 275.59 91.44 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left bottom)
+		)
+		(uuid "c491c3e7-d4e8-4f30-90bc-51d011f529ca")
 	)
 	(global_label "CHRG"
 		(shape input)
@@ -12221,7 +12304,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Meshcore:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J7"
+		(property "Footprint" "Meshcore:Degson_15EDGRC_1x02_P3.50mm"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12232,7 +12315,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.degson.com/content/details_552_4151738.html?lang=en"
 			(at 25.4 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12242,7 +12325,7 @@
 				)
 			)
 		)
-		(property "Description" "Mechanical v2 package; original functional pin numbers retained."
+		(property "Description" "Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-02P. Solar panel: 1 SOLAR+, 2 GND."
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12253,7 +12336,7 @@
 				)
 			)
 		)
-		(property "MPN" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN" "15EDGRC-3.5-02P"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12275,7 +12358,7 @@
 				)
 			)
 		)
-		(property "Vendor" "Danomsk"
+		(property "Vendor" "Degson"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12286,7 +12369,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/167075-cwf-2r-xh-02mr-s2b-xh-a-lf-sn-vilka-na-platu-uglovaya-2-50mm-uglovaya-zakrytaya-jst/"
+		(property "Vendor URL" "https://www.degson.com/content/details_552_4151738.html?lang=en"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12363,7 +12446,7 @@
 				)
 			)
 		)
-		(property "MPN_NaIon" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN_NaIon" "15EDGRC-3.5-02P"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12374,7 +12457,7 @@
 				)
 			)
 		)
-		(property "MPN_LTO_2S" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN_LTO_2S" "15EDGRC-3.5-02P"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12407,7 +12490,7 @@
 				)
 			)
 		)
-		(property "MPN_NaIon_NoCold" "JST S2B-XH-A(LF)(SN)"
+		(property "MPN_NaIon_NoCold" "15EDGRC-3.5-02P"
 			(at 25.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13144,7 +13227,263 @@
 			)
 		)
 	)
-	(symbol (lib_id "Meshcore:R_V") (at 275.59 99.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "455160df-957f-5295-a05f-209fbc1ea940") (property "Reference" "R3" (at 279.4 97.79 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "60.4k 1%" (at 279.4 100.33 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Meshcore:R_0805_2012Metric__V2_R3" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 275.59 99.06 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "S4.22 user-approved CN3722 CV upper resistor:60.4k1% Na-ion /118k1% LTO; R4=100k1%. Calculated steady-state maxima including resistor1%, TCR100ppm/C and deltaT65C:3.98183V /5.45218V. Not a startup/load-disconnection transient or fault guarantee." (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value display 1" "60.4k 1%" (at 279.4 100.33 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "RC0805FR-0760K4L" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "LCSC" "C2084414" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor" "Danomsk" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/155888-chip-0805-60-4k-1-rc0805fr-0760k4l-yageo/" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon" "yes" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_LTO_2S" "yes" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon" "60.4k 1%" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_LTO_2S" "118k 1%" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Assembly" "Na-ion: FIT; LTO 2S: FIT" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Nominal" "Na:60.4k\nLTO:118k" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon" "RC0805FR-0760K4L" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_LTO_2S" "RC0805FR-07118KL" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon_NoCold" "yes" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon_NoCold" "60.4k 1%" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon_NoCold" "RC0805FR-0760K4L" (at 275.59 99.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "8db98efc-96f5-41b6-836f-f8d76c8b64c7")) (pin "2" (uuid "1ace5fd9-af9b-476c-9fb5-c2a3aa606941")) (instances (project "MeshRepeater2_Power" (path "/4936dedf-697f-5d13-9744-01d670b7457a" (reference "R3") (unit 1)))))
+	(symbol
+		(lib_id "Meshcore:R_V")
+		(at 275.59 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "455160df-957f-5295-a05f-209fbc1ea940")
+		(property "Reference" "R3"
+			(at 279.4 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "60.4k 1%"
+			(at 279.4 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric__V2_R3"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "S4.22 user-approved CN3722 CV upper resistor:60.4k1% Na-ion /118k1% LTO; R4=100k1%. Calculated steady-state maxima including resistor1%, TCR100ppm/C and deltaT65C:3.98183V /5.45218V. Not a startup/load-disconnection transient or fault guarantee."
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value display 1" "60.4k 1%"
+			(at 279.4 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-0760K4L"
+			(at 279.4 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C2084414"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" "Danomsk"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/155888-chip-0805-60-4k-1-rc0805fr-0760k4l-yageo/"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "yes"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "60.4k 1%"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "118k 1%"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "Na:60.4k\nLTO:118k"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "RC0805FR-0760K4L"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07118KL"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "yes"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "60.4k 1%"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "RC0805FR-0760K4L"
+			(at 275.59 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8db98efc-96f5-41b6-836f-f8d76c8b64c7")
+		)
+		(pin "2"
+			(uuid "1ace5fd9-af9b-476c-9fb5-c2a3aa606941")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Meshcore:R_H")
 		(at 257.81 45.72 0)
@@ -14347,7 +14686,263 @@
 			)
 		)
 	)
-	(symbol (lib_id "Meshcore:R_V") (at 275.59 121.92 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "75ad1dd9-75bb-5b5b-b08d-9eb7c2a62e13") (property "Reference" "R4" (at 279.4 120.65 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100k 1%" (at 279.4 123.19 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Meshcore:R_0805_2012Metric__V2_R4" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 275.59 121.92 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. CN3722 lower CV resistor:100k." (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value display 1" "100k 1%" (at 279.4 123.19 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "RC0805FR-07100KL" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "LCSC" "C110775" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor" "Danomsk" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/134751-chip-0805-100k-1-rc0805fr-07100k-yageo/" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon" "yes" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_LTO_2S" "yes" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon" "100k 1%" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_LTO_2S" "100k 1%" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Assembly" "Na-ion: FIT; LTO 2S: FIT" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Nominal" "Na:100k\nLTO:100k" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon" "RC0805FR-07100KL" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_LTO_2S" "RC0805FR-07100KL" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon_NoCold" "yes" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon_NoCold" "100k 1%" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon_NoCold" "RC0805FR-07100KL" (at 275.59 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "bf9d71a0-fb77-49f3-9824-f59594b059ac")) (pin "2" (uuid "5c1cc77a-6275-446d-a1fc-1c9a7d455bca")) (instances (project "MeshRepeater2_Power" (path "/4936dedf-697f-5d13-9744-01d670b7457a" (reference "R4") (unit 1)))))
+	(symbol
+		(lib_id "Meshcore:R_V")
+		(at 275.59 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75ad1dd9-75bb-5b5b-b08d-9eb7c2a62e13")
+		(property "Reference" "R4"
+			(at 279.4 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k 1%"
+			(at 279.4 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric__V2_R4"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. CN3722 lower CV resistor:100k."
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value display 1" "100k 1%"
+			(at 279.4 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C110775"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" "Danomsk"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/134751-chip-0805-100k-1-rc0805fr-07100k-yageo/"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "yes"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "100k 1%"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "100k 1%"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "Na:100k\nLTO:100k"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "RC0805FR-07100KL"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07100KL"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "yes"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "100k 1%"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "RC0805FR-07100KL"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf9d71a0-fb77-49f3-9824-f59594b059ac")
+		)
+		(pin "2"
+			(uuid "5c1cc77a-6275-446d-a1fc-1c9a7d455bca")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Meshcore:R_H")
 		(at 207.01 45.72 0)
@@ -14912,7 +15507,251 @@
 			)
 		)
 	)
-	(symbol (lib_id "Meshcore:R_V") (at 45.72 127 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "89f158b5-daa5-5421-a83d-58ea735ad669") (property "Reference" "R8" (at 49.53 125.73 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10k 1%" (at 49.53 128.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Meshcore:R_0805_2012Metric__V2_R8" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 45.72 127 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. " (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN" "RC0805FR-0710KL" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "LCSC" "" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor" "Danomsk" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/140222-chip-0805-10k-1-rc0805fr-0710kl-yageo/" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon" "yes" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_LTO_2S" "yes" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon" "10k 1%" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_LTO_2S" "10k 1%" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Assembly" "Na-ion: FIT; LTO 2S: FIT" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Nominal" "10k" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon" "RC0805FR-0710KL" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_LTO_2S" "RC0805FR-0710KL" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon_NoCold" "yes" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon_NoCold" "10k 1%" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon_NoCold" "RC0805FR-0710KL" (at 45.72 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "064f913a-66a6-4bdd-a913-bf59f8414ad9")) (pin "2" (uuid "ce69c9d8-0a48-49a6-ab56-1ee967e2951d")) (instances (project "MeshRepeater2_Power" (path "/4936dedf-697f-5d13-9744-01d670b7457a" (reference "R8") (unit 1)))))
+	(symbol
+		(lib_id "Meshcore:R_V")
+		(at 45.72 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89f158b5-daa5-5421-a83d-58ea735ad669")
+		(property "Reference" "R8"
+			(at 49.53 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 49.53 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric__V2_R8"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded."
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" "Danomsk"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/140222-chip-0805-10k-1-rc0805fr-0710kl-yageo/"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "yes"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "10k 1%"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "10k 1%"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "10k"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "RC0805FR-0710KL"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-0710KL"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "yes"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "10k 1%"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "RC0805FR-0710KL"
+			(at 45.72 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "064f913a-66a6-4bdd-a913-bf59f8414ad9")
+		)
+		(pin "2"
+			(uuid "ce69c9d8-0a48-49a6-ab56-1ee967e2951d")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Meshcore:D_H")
 		(at 148.59 45.72 0)
@@ -15721,7 +16560,251 @@
 			)
 		)
 	)
-	(symbol (lib_id "Meshcore:R_V") (at 45.72 106.68 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b15de92b-8fe9-5eda-a872-15989bb2bbf0") (property "Reference" "R7" (at 49.53 105.41 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100k 1%" (at 49.53 107.95 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Meshcore:R_0805_2012Metric__V2_R7" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 45.72 106.68 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. MPPT divider upper100k; R8 lower10k." (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN" "RC0805FR-07100KL" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "LCSC" "C856623" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor" "Danomsk" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/134751-chip-0805-100k-1-rc0805fr-07100k-yageo/" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon" "yes" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_LTO_2S" "yes" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon" "100k 1%" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_LTO_2S" "100k 1%" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Assembly" "Na-ion: FIT; LTO 2S: FIT" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Nominal" "100k" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon" "RC0805FR-07100KL" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_LTO_2S" "RC0805FR-07100KL" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon_NoCold" "yes" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon_NoCold" "100k 1%" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon_NoCold" "RC0805FR-07100KL" (at 45.72 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "77063f30-4c43-4703-b472-7858bc0ae027")) (pin "2" (uuid "0c8b10c9-b943-4d43-b9b5-6de40c311eda")) (instances (project "MeshRepeater2_Power" (path "/4936dedf-697f-5d13-9744-01d670b7457a" (reference "R7") (unit 1)))))
+	(symbol
+		(lib_id "Meshcore:R_V")
+		(at 45.72 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b15de92b-8fe9-5eda-a872-15989bb2bbf0")
+		(property "Reference" "R7"
+			(at 49.53 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k 1%"
+			(at 49.53 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric__V2_R7"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. MPPT divider upper100k; R8 lower10k."
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C856623"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" "Danomsk"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/134751-chip-0805-100k-1-rc0805fr-07100k-yageo/"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "yes"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "100k 1%"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "100k 1%"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "100k"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "RC0805FR-07100KL"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07100KL"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "yes"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "100k 1%"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "RC0805FR-07100KL"
+			(at 45.72 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77063f30-4c43-4703-b472-7858bc0ae027")
+		)
+		(pin "2"
+			(uuid "0c8b10c9-b943-4d43-b9b5-6de40c311eda")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Meshcore:CN3722")
 		(at 139.7 101.6 0)
@@ -16002,6 +17085,263 @@
 			(project "MeshRepeater2_Power"
 				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:R_V")
+		(at 275.59 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb2d3c81-cbc7-4e66-a604-c2cdeeb511e6")
+		(property "Reference" "R77"
+			(at 279.4 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 279.4 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric__V2_R3"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CN3722 upper charge-voltage divider trim; fit 0 ohms by default."
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value display 1" "0R"
+			(at 279.4 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-070RL"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" ""
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "yes"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "0R"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "0R"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "0R"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "RC0805FR-070RL"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-070RL"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "yes"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "0R"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "RC0805FR-070RL"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34d71ffd-75ef-47c1-8b8c-2ec89ec9597b")
+		)
+		(pin "2"
+			(uuid "5bd87136-0f0b-438c-bfb2-9466001226de")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -17789,14 +19129,14 @@
 			)
 		)
 		(property "MPN" "CC0805JRNPO9BN120"
-			(at 298.45 104.14 0)
-			(hide yes)
+			(at 302.26 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 0.95 0.95)
 				)
+				(justify left)
 			)
 		)
 		(property "LCSC" ""
@@ -18043,7 +19383,251 @@
 			)
 		)
 	)
-	(symbol (lib_id "Meshcore:R_V") (at 95.25 152.4 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ed774627-238e-5233-8943-f27c4f54d07b") (property "Reference" "R5" (at 85.09 151.13 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))) (property "Value" "1M 1%" (at 85.09 153.67 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))) (property "Footprint" "Meshcore:R_0805_2012Metric__V2_R5" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 95.25 152.4 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. " (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN" "RC0805FR-071ML" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "LCSC" "" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor" "Danomsk" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/136361-chip-0805-1-0m-1-rc0805fr-071ml-yageo/" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon" "yes" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_LTO_2S" "yes" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon" "1M 1%" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_LTO_2S" "1M 1%" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Assembly" "Na-ion: FIT; LTO 2S: FIT" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Nominal" "1M" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon" "RC0805FR-071ML" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_LTO_2S" "RC0805FR-071ML" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Fit_NaIon_NoCold" "yes" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value_NaIon_NoCold" "1M 1%" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "MPN_NaIon_NoCold" "RC0805FR-071ML" (at 95.25 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "24313a63-5ff9-4fde-80c8-7c39957fdfd7")) (pin "2" (uuid "5b7fa8e5-1507-4b63-b8f6-a3950b8a21df")) (instances (project "MeshRepeater2_Power" (path "/4936dedf-697f-5d13-9744-01d670b7457a" (reference "R5") (unit 1)))))
+	(symbol
+		(lib_id "Meshcore:R_V")
+		(at 95.25 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed774627-238e-5233-8943-f27c4f54d07b")
+		(property "Reference" "R5"
+			(at 85.09 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1M 1%"
+			(at 85.09 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric__V2_R5"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded."
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-071ML"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" "Danomsk"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/136361-chip-0805-1-0m-1-rc0805fr-071ml-yageo/"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "yes"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "1M 1%"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "1M 1%"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "1M"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "RC0805FR-071ML"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-071ML"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "yes"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "1M 1%"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "RC0805FR-071ML"
+			(at 95.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24313a63-5ff9-4fde-80c8-7c39957fdfd7")
+		)
+		(pin "2"
+			(uuid "5b7fa8e5-1507-4b63-b8f6-a3950b8a21df")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Meshcore:C_V")
 		(at 327.66 59.69 0)
@@ -18405,6 +19989,52 @@
 			(project "MeshRepeater2_Power"
 				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 255.27)
+		(size 48.26 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "73f1fb06-5a15-53fc-8513-f4926e6e33cf")
+		(property "Sheetname" "7. BatteryProtection"
+			(at 15.24 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BatteryProtection.kicad_sch"
+			(at 15.24 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a"
+					(page "7")
 				)
 			)
 		)

@@ -1,4 +1,4 @@
-Mesh Repeater v2.12
+Mesh Repeater v2.21
 
 Полностью распакуйте ZIP в обычную папку перед открытием файлов.
 Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка не требуется.
@@ -11,16 +11,23 @@ Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка
   LOGIC: v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_pro
   SHIELD: v2/design/MeshRepeater2_Shield/MeshRepeater2_Shield.kicad_pro
 Все используемые 3D-модели включены и используют относительные пути.
+Если открыть .kicad_pcb прямо внутри ZIP, Windows запускает временную копию
+без папки 3dmodels: по Alt+3 будет видна только плата.
+Открывайте .kicad_pro из полностью распакованной папки.
 Для 3D включите категории «Модели выводные» и «Модели SMD».
+D5 — необязательный TVS, DNP во всех сборках. Его STEP включён, но
+KiCad скрывает DNP в обычном 3D-виде. Для просмотра D5 включите
+«Показывать 3D-модели с пометкой Не устанавливать (DNP)».
 Общая схема: shared/schematic/MeshRepeater.kicad_sch
 У общей схемы нет собственной PCB; физические платы перечислены выше.
 Boardview с номиналами: откройте CAD через File → Open в NexusBV:
-  v2/output/current/POWER/Mesh_Repeater_v2.12_POWER_NaIon_COLD.cad
-  v2/output/current/POWER/Mesh_Repeater_v2.12_POWER_LTO_2S.cad
-  v2/output/current/LOGIC/Mesh_Repeater_v2.12_LOGIC_NaIon_COLD.cad
-  v2/output/current/LOGIC/Mesh_Repeater_v2.12_LOGIC_LTO_2S.cad
-  v2/output/current/SHIELD/Mesh_Repeater_v2.12_SHIELD_NaIon_COLD.cad
-  v2/output/current/SHIELD/Mesh_Repeater_v2.12_SHIELD_LTO_2S.cad
+  v2/output/current/POWER/Mesh_Repeater_v2.21_POWER_NaIon_COLD.cad
+  v2/output/current/POWER/Mesh_Repeater_v2.21_POWER_LTO_2S.cad
+  v2/output/current/LOGIC/Mesh_Repeater_v2.21_LOGIC_NaIon_COLD.cad
+  v2/output/current/LOGIC/Mesh_Repeater_v2.21_LOGIC_LTO_2S.cad
+  v2/output/current/SHIELD/Mesh_Repeater_v2.21_SHIELD_NaIon_COLD.cad
+  v2/output/current/SHIELD/Mesh_Repeater_v2.21_SHIELD_LTO_2S.cad
+NexusBV показывает двумерные контуры корпусов; STEP-модели смотрите в KiCad.
 NaIon_COLD — натрий с COLD-защитой; LTO_2S — LTO 2S.
 Номиналы соответствуют сборке; DNP означает «не устанавливать».
 Top / Bottom — стороны; номинал виден в Info и карточке компонента.

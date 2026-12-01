@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "watchdog_version": "v1.00",
-  "product_version": "v2.12",
+  "product_version": "v2.21",
   "canonical": {
     "root": "../../../watchdog",
     "release_url": "https://github.com/Alksndr55/watchdog/releases/tag/v1.00",
@@ -101,7 +101,7 @@
     },
     "verification/integration_checks.json": {
       "bytes": 3958,
-      "sha256": "7076a8daeb549aee3e794984fc6b19fea5b4263cabbed65fb4df9956842801b5",
+      "sha256": "3bebde1b3d3975e1ca02d02187526b48886982acfb52fd0f814e4b7b43b7f11c",
       "origin": "Mesh Repeater board integration",
       "exact_copy": false
     },
