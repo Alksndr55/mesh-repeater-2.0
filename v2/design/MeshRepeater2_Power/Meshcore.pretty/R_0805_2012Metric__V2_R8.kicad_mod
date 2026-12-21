@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "Danomsk S4.6 approved substitution. Предлагается только для R8 (MPPT) и R14 (обратная связь TPS). Те же 10 кОм/0.1%/0805, TCR ±50 вместо ±25 ppm/°C. При ΔT=65°C расчёт PWM-выхода 3.248…3.358 В вместо 3.252…3.354 В. Вклад допусков и TCR резисторов в MPPT при фиксированном Vref: 11.885…12.035 В; сам Vref/панель сюда не включены. R4 в зарядном делителе сохраняется ±25 ppm/°C: запас до 4.0 В мал."
+	(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -63,7 +63,7 @@
 			)
 		)
 	)
-	(property "MPN" "RT0805BRE0710KL"
+	(property "MPN" "RC0805FR-0710KL"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -99,7 +99,7 @@
 			)
 		)
 	)
-	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/145796-chip-0805-10-0k-0-1-50ppm-c-rt0805bre0710kl-tonkoplenochnyy-yageo/"
+	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/140222-chip-0805-10k-1-rc0805fr-0710kl-yageo/"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -135,7 +135,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "10k 0.1%"
+	(property "Value_NaIon" "10k 1%"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -147,7 +147,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "10k 0.1%"
+	(property "Value_LTO_2S" "10k 1%"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -183,7 +183,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "RT0805BRE0710KL"
+	(property "MPN_NaIon" "RC0805FR-0710KL"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -195,7 +195,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "RT0805BRE0710KL"
+	(property "MPN_LTO_2S" "RC0805FR-0710KL"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -219,7 +219,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "10k 0.1%"
+	(property "Value_NaIon_NoCold" "10k 1%"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -231,7 +231,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "RT0805BRE0710KL"
+	(property "MPN_NaIon_NoCold" "RC0805FR-0710KL"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)

@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Mesh Repeater 2.0 — POWER")
-		(date "2026-12-01")
-		(rev "v2.21")
+		(date "2026-12-21")
+		(rev "v2.22")
 		(company "Designed by @Alksndritm")
 	)
 	(layers
@@ -43348,7 +43348,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Mesh Repeater v2.21\nDesigned by @Alksndritm"
+	(gr_text "Mesh Repeater v2.22\nDesigned by @Alksndritm"
 		(at 26 57.1 0)
 		(layer "B.SilkS")
 		(uuid "2e7bc9a9-b056-46fb-8621-f64d66aeafe1")

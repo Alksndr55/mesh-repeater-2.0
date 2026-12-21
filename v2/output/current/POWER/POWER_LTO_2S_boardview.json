@@ -2,12 +2,12 @@
   "status": "PASS",
   "format": "GenCAD 1.4",
   "units": "THOU",
-  "pcb_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
-  "cad_sha256": "ac29ef866b46dedcf03c89818975cb2047d1dd78280fb067895d132a8821e5a7",
-  "native_export_sha256": "36692bc6bc97c586a50c451e1d1d2ad81572a854317190cf191c189cbce85bcf",
+  "pcb_sha256": "0d45975ed5cf84b4fb443f9108bc017de4b65a712e3194756bc00bebeacc477f",
+  "cad_sha256": "52d3c9eb933911db8942a7ec8e4138c0a3adc38760b0f6e849c86821663c6549",
+  "native_export_sha256": "0c00e4458b0dc7797cb5f38992db7a91576da83342905e36ee7d7eebe5ffb3c9",
   "pcb_file": "MeshRepeater2_Power.kicad_pcb",
-  "cad_file": "Mesh_Repeater_v2.21_POWER_LTO_2S.cad",
-  "revision": "v2.21",
+  "cad_file": "Mesh_Repeater_v2.22_POWER_LTO_2S.cad",
+  "revision": "v2.22",
   "kicad_version": "10.0.7",
   "removed_non_copper_pads": 28,
   "repaired_padstacks": 171,
@@ -145,7 +145,7 @@
     "C70"
   ],
   "assembly_variant": "LTO_2S",
-  "model_sha256": "10d7d8ef5845ed8d485eb6671cd6d82afcc26c94d744ebee04bdbb8607bf5a60",
+  "model_sha256": "aa360c8c79a17e75e4cf0127a09943e2a864acc45ec7ff4b20a5549515fbac9e",
   "model_file": "model.json",
   "component_fitted": {
     "C1": true,
@@ -385,6 +385,6 @@
   "model_unchanged": true,
   "validation_scope": "Native PCB/file comparison only; this build does not claim a GUI check.",
   "product": "v2",
-  "version": "v2.21",
+  "version": "v2.22",
   "board": "POWER"
 }

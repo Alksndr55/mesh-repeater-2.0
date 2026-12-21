@@ -267,8 +267,8 @@
 		(uuid "b08ee21f-951c-40e8-aa77-708e486b1af1")
 	)
 	(fp_line
-		(start -3.77 -0.47)
-		(end -2.77 -1.47)
+		(start 1.23 -0.47)
+		(end 0.23 -1.47)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -288,7 +288,7 @@
 		(uuid "d4a1bec3-a595-4086-a7f8-6ab4703cfb5d")
 	)
 	(fp_text user "1"
-		(at -4.67 0 0)
+		(at 2.4 0 0)
 		(layer "F.SilkS")
 		(uuid "012517f7-f37e-4f72-9832-5ee33331f298")
 		(effects

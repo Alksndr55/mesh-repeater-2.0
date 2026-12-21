@@ -41,7 +41,7 @@
 			)
 		)
 	)
-	(property "Description" "50ms nominalADC RC; firmware must allowsettling and use correct divider2 Danomsk S4.6 approved substitution. Точный текущий MPN. C3 остаётся между SOLAR и VG; C25 остаётся в фильтре BAT_ADC."
+	(property "Description" "Фильтр BAT_ADC: R27 || R28 = 1.1M, C25=100nF, номинальная постоянная времени 110ms. Прошивка должна учитывать установление, вход ADC и утечки; деление 1:2."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)

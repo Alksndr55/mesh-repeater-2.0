@@ -41,7 +41,7 @@
 			)
 		)
 	)
-	(property "Description" "Second populated10uF16V0805 local input bypass, exactsamepartasC12. C53 remains DNP reserve. DC-bias engineering budget; qualify actual capacitance."
+	(property "Description" "TPS63802 local input capacitor, BAT_SYS to GND. 22 uF nominal, 0805."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -64,7 +64,7 @@
 			)
 		)
 	)
-	(property "MPN" "CL21B106KOQNNNE"
+	(property "MPN" "CL21A226MAQNNNE"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -100,7 +100,7 @@
 			)
 		)
 	)
-	(property "Vendor URL" "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/"
+	(property "Vendor URL" "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -136,7 +136,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "10uF 16V X7R"
+	(property "Value_NaIon" "22uF 25V X5R"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -148,7 +148,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "10uF 16V X7R"
+	(property "Value_LTO_2S" "22uF 25V X5R"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -172,7 +172,7 @@
 			)
 		)
 	)
-	(property "Nominal" "10uF"
+	(property "Nominal" "22uF"
 		(at 2 5.418573 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -184,7 +184,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "CL21B106KOQNNNE"
+	(property "MPN_NaIon" "CL21A226MAQNNNE"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -196,7 +196,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "CL21B106KOQNNNE"
+	(property "MPN_LTO_2S" "CL21A226MAQNNNE"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -220,7 +220,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "10uF 16V X7R"
+	(property "Value_NaIon_NoCold" "22uF 25V X5R"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -232,7 +232,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "CL21B106KOQNNNE"
+	(property "MPN_NaIon_NoCold" "CL21A226MAQNNNE"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)

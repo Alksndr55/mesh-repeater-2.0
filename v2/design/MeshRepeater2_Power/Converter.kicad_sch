@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "TPS63802 / питание и фильтр")
-		(date "2026-12-01")
-		(rev "v2.21")
+		(date "2026-12-21")
+		(rev "v2.22")
 		(comment 1 "Электрическая принципиальная; прототип")
 	)
 	(lib_symbols
@@ -9340,18 +9340,18 @@
 		(at 15.24 173.99 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "03d2590e-9b54-475a-bc36-dd7d28032170")
 	)
-	(text "Проверить минимумы/максимумы 3V3 при подключении USB, PFM/PWM и скачке нагрузки."
+	(text "D5 — дополнительная защита от коротких выбросов. Обычно не паять. Полоса на корпусе со стороны FILTER_OUT (вывод 1)."
 		(exclude_from_sim no)
 		(at 15.24 215.9 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9367,12 +9367,12 @@
 		)
 		(uuid "208be579-7064-47d7-9100-aa8904169084")
 	)
-	(text "L3: CDRH127/LDNP-100MC 10 мкГн; L4: 2R4NC 2,4 мкГн. R40/R41: 56/33 мОм в ветвях C."
+	(text "L3 — 10 мкГн (100), L4 — 2,4 мкГн (2R4). R40 — 56 мОм, R41 — 33 мОм в ветвях конденсаторов."
 		(exclude_from_sim no)
 		(at 15.24 193.04 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9411,12 +9411,12 @@
 		)
 		(uuid "2bbc976b-c672-4524-8447-460e9063d05d")
 	)
-	(text "C12 + C52: 22 мкФ / 25 В / 0805. C14 установлен. C54, C55, C67, C68: резерв 0805 / DNP."
+	(text "C12, C52 и C14 — по 22 мкФ, 25 В, 0805. C54, C55, C67 и C68 — резерв, не паять."
 		(exclude_from_sim no)
 		(at 15.24 222.25 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9435,7 +9435,7 @@
 	)
 	(text "THT D8 x L20"
 		(exclude_from_sim no)
-		(at 190.5 121.92 0)
+		(at 190.5 127 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9457,7 +9457,7 @@
 	)
 	(text "THT D8 x L20"
 		(exclude_from_sim no)
-		(at 304.8 121.92 0)
+		(at 304.8 127 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9476,7 +9476,7 @@
 		)
 		(uuid "49ebf757-be6e-4d3f-bb9c-493888acf034")
 	)
-	(text "CL10B104KB8NNNC"
+	(text "CL21B104KBCNNNC"
 		(exclude_from_sim no)
 		(at 53.34 81.28 0)
 		(effects
@@ -9498,12 +9498,12 @@
 		)
 		(uuid "4fed69d5-8343-4add-9c28-fa033eb5980f")
 	)
-	(text "SYS_PRE напрямую к L3; FB и C14 на SYS_PRE. R55 удалён из схемы и платы."
+	(text "R75 и R76 — по 0 Ом во всех сборках. Верхнее плечо FB — R75 и R13, EN — R76 и R15."
 		(exclude_from_sim no)
 		(at 185.42 185.42 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9519,18 +9519,18 @@
 		)
 		(uuid "528268d6-65fc-4b17-bf38-86245f0cf461")
 	)
-	(text "J11 → NT2: SYS_3V3 и отдельная RADIO_3V3. Снять ДО USB; вернуть после отключения USB."
+	(text "Снимите перемычку J11 перед подключением USB. Верните её только после отключения USB."
 		(exclude_from_sim no)
 		(at 15.24 182.88 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "59a2e046-6e09-4a3d-b307-54f08ee5f11c")
 	)
-	(text "CL21B106KOQNNNE"
+	(text "CL21A226MAQNNNE"
 		(exclude_from_sim no)
 		(at 31.75 81.28 0)
 		(effects
@@ -9586,7 +9586,7 @@
 	)
 	(text "RC0805FR-0740K2L"
 		(exclude_from_sim no)
-		(at 24.13 101.6 0)
+		(at 24.13 100.33 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9595,23 +9595,23 @@
 		)
 		(uuid "88028905-0180-42ae-be53-aab1831d3c88")
 	)
-	(text "−55…+105°C; на морозе проверить импеданс и запуск. C14 и локальная ВЧ-керамика сохранены."
+	(text "Электролиты EEUFC1C681L (−55…+105 °C) уложите на плату и закрепите. Выводы изолируйте. Полоса на корпусе у минуса."
 		(exclude_from_sim no)
 		(at 15.24 208.28 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "8e4ae3ed-06a1-4b0a-a9cb-b8aba4c69ac7")
 	)
-	(text "SYS_PRE: 3,300 В; FB до L3. C14 — локальная ёмкость TPS63802."
+	(text "SYS_PRE = 3,300 В. Обратная связь FB и C14 перед L3. От SYS_PRE до L3 идёт прямая дорожка."
 		(exclude_from_sim no)
 		(at 15.24 160.02 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9629,7 +9629,7 @@
 	)
 	(text "EEUFC1C681L"
 		(exclude_from_sim no)
-		(at 304.8 119.38 0)
+		(at 304.8 124.46 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9651,7 +9651,7 @@
 	)
 	(text "EEUFC1C681L"
 		(exclude_from_sim no)
-		(at 190.5 119.38 0)
+		(at 190.5 124.46 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9684,7 +9684,7 @@
 	)
 	(text "0805"
 		(exclude_from_sim no)
-		(at 24.13 104.14 0)
+		(at 24.13 102.87 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9693,18 +9693,18 @@
 		)
 		(uuid "caf06651-f635-4478-9b62-6a3cfbf173c7")
 	)
-	(text "TXEN=0: PFM; TXEN=1: forced PWM."
+	(text "В покое TPS63802 экономит энергию. При передаче TXEN = 1 включает режим PWM."
 		(exclude_from_sim no)
 		(at 15.24 167.64 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "cc019da8-0b28-43a7-ac75-7f4e2bc971b8")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9753,13 +9753,13 @@
 		(at 15.24 177.8 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "d45d1cfb-85e5-4a53-bc9d-b400ed26db9d")
 	)
-	(text "0603"
+	(text "0805"
 		(exclude_from_sim no)
 		(at 53.34 83.82 0)
 		(effects
@@ -9770,12 +9770,12 @@
 		)
 		(uuid "d790b1c3-4c25-4287-af82-97ac0e34be76")
 	)
-	(text "C15/C16: 470 мкФ ±20%, полярность обязательна. Минимум начальный при 20°C: 376 мкФ."
+	(text "C15 и C69, C16 и C70 — две параллельные пары по 680 мкФ на конденсатор (±20%). Вывод 1 — плюс, 2 — минус."
 		(exclude_from_sim no)
 		(at 15.24 200.66 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9792,7 +9792,7 @@
 		)
 		(uuid "d8ec7566-3ea2-4cc5-9c0f-5cd6e55bf61b")
 	)
-	(text "CL21B106KOQNNNE"
+	(text "CL21A226MAQNNNE"
 		(exclude_from_sim no)
 		(at 31.75 48.26 0)
 		(effects
@@ -10671,12 +10671,12 @@
 		(uuid "0f24b1e7-1093-43b8-9996-f825b7e6dff7")
 	)
 	(label "SYS_PRE"
-		(at 171.45 53.34 0)
+		(at 171.45 53.34 180)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "18e8ce2e-6371-4e60-9947-70bd44ee5040")
 	)
@@ -11222,14 +11222,13 @@
 			)
 		)
 		(property "Value" "22uF 25V X5R / DNP"
-			(at 207.01 44.45 0)
+			(at 203.2 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Meshcore:C_0805_2012Metric"
@@ -12650,14 +12649,13 @@
 			)
 		)
 		(property "Value" "22uF 25V X5R / DNP"
-			(at 146.05 44.45 0)
+			(at 140.97 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Meshcore:C_0805_2012Metric"
@@ -13706,14 +13704,13 @@
 			)
 		)
 		(property "Value" "22uF 25V X5R / DNP"
-			(at 123.19 44.45 0)
+			(at 118.11 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Meshcore:C_0805_2012Metric"
@@ -14904,14 +14901,13 @@
 			)
 		)
 		(property "Value" "22uF 25V X5R / DNP"
-			(at 181.61 44.45 0)
+			(at 177.8 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Meshcore:C_0805_2012Metric"
@@ -17050,6 +17046,7 @@
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2410121913_JKSEMI-SMBJ3-3A_C362089.pdf"
 			(at 347.98 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

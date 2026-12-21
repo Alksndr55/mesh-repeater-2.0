@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "6f94559e-7e06-54db-8d6a-74e7222a02c0")
 	(paper "A3")
-	(title_block (title "ATtiny13A / watchdog") (date "2026-12-01") (rev "v2.21") (comment 1 "Электрическая принципиальная; прототип"))
+	(title_block (title "ATtiny13A / watchdog") (date "2026-12-21") (rev "v2.22") (comment 1 "Электрическая принципиальная; прототип"))
 	(lib_symbols
 		(symbol "Meshcore:ATtiny13A"
 			(pin_names
@@ -9438,12 +9438,12 @@
 		)
 		(uuid "18db220d-73df-4cb4-8b9d-15e4f735830d")
 	)
-	(text "J10: стандартный AVR ISP, уровни 3,3 В; SCK ≤ 10 кГц после установки fuse."
+	(text "J10 — AVR ISP, уровни 3,3 В. Для программирования используйте частоту SCK не выше 10 кГц."
 		(exclude_from_sim no)
 		(at 15.24 160.02 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -9486,13 +9486,13 @@
 		(at 15.24 137.16 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "31d15b99-7e02-499b-8243-cb01b13cb112")
 	)
-	(text "2 x 3 / 2.54 mm"
+	(text "2 × 3 / 2,54 мм"
 		(exclude_from_sim no)
 		(at 220.98 113.03 0)
 		(effects
@@ -9513,12 +9513,12 @@
 		)
 		(uuid "3eb9a9c0-67f4-48b7-9a7f-abd54e46e74c")
 	)
-	(text "Плата питается сама: питание цели от программатора отключить. Для ISP снять R37."
+	(text "При записи через J10 питание от программатора отключите. R37 ставьте после записи на обесточенную плату."
 		(exclude_from_sim no)
 		(at 15.24 167.64 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -9556,12 +9556,12 @@
 		)
 		(uuid "5bb3226d-865e-49db-9650-b5a49455b623")
 	)
-	(text "Сначала FLASH, затем LFUSE=0x7B / HFUSE=0xFB: 128 кГц, SUT ≈64 мс, BOD 2,7 В."
+	(text "Сначала запишите watchdog.hex, затем LFUSE = 0x73 и HFUSE = 0xFB. Частота 128 кГц, SUT = 00, BOD 2,7 В."
 		(exclude_from_sim no)
 		(at 15.24 175.26 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -9583,7 +9583,7 @@
 		(at 15.24 152.4 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -9600,7 +9600,7 @@
 		)
 		(uuid "7293a377-d849-4ca2-8fbd-c8eaee9e1533")
 	)
-	(text "DS1021-2X5SF11-B"
+	(text "Три пары из DS1021-2X5SF11-B"
 		(exclude_from_sim no)
 		(at 220.98 110.49 0)
 		(effects
@@ -9610,7 +9610,7 @@
 		)
 		(uuid "879f563b-e974-41a2-9fa6-57631bf24f32")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9632,29 +9632,29 @@
 		)
 		(uuid "96c0f65c-a51a-458e-b3b8-ebc98577516b")
 	)
-	(text "BOD следит за SYS_3V3; порог EN батареи не меняется. Проверить восстановление и ток сна."
+	(text "BOD следит за питанием SYS_3V3. Порог отключения по напряжению батареи задаёт делитель EN."
 		(exclude_from_sim no)
 		(at 15.24 190.5 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "97f48dd8-ec1a-48aa-8ea0-5850bc314f18")
 	)
-	(text "Прошивка: watchdog/main.c. Штатное молчание радио более ≈3 ч также вызовет сброс."
+	(text "J10 — 1 MISO, 2 питание 3,3 В, 3 SCK, 4 MOSI, 5 RESET, 6 GND. Квадратная площадка — контакт 1."
 		(exclude_from_sim no)
 		(at 15.24 182.88 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "98dd4453-575f-4eb5-afb4-404a9a505003")
 	)
-	(text "ATtiny13A — внешний watchdog из пользовательского проекта"
+	(text "ATtiny13A — аппаратный контроль зависаний, watchdog v1.00"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -9697,12 +9697,12 @@
 		)
 		(uuid "f5cdb964-8d1a-4904-8346-28aa8a380378")
 	)
-	(text "Нет импульсов TXEN: 1350 тактов WDT по 8 с ≈ 3 ч; затем RESET ≈ 1 с."
+	(text "Если передач нет около трёх часов (1350 периодов WDT по 8 с), контроллер получает импульс RESET около 1 с."
 		(exclude_from_sim no)
 		(at 15.24 144.78 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)

@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "640db006-9c1c-5cda-955b-7a74bbd8c2cf")
 	(paper "A3")
-	(title_block (title "Межплатное соединение / POWER ↔ LOGIC") (date "2026-12-01") (rev "v2.21") (comment 1 "Электрическая принципиальная; прототип"))
+	(title_block (title "Межплатное соединение / POWER ↔ LOGIC") (date "2026-12-21") (rev "v2.22") (comment 1 "Электрическая принципиальная; прототип"))
 	(lib_symbols
 		(symbol "Meshcore:ATtiny13A"
 			(pin_names
@@ -8987,7 +8987,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "E-SIMPO L35mm A3C6 2x6P"
+	(text "E-SIMPO A3C6 / 35 мм"
 		(exclude_from_sim no)
 		(at 220.98 119.38 0)
 		(effects
@@ -9002,18 +9002,18 @@
 		(at 25.4 78.74 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "2ce2f8b4-0371-43ec-b449-d2ea6cc30369")
 	)
-	(text "BAT: отвод измерения прямо от разъёма батареи, до R71."
+	(text "Отвод BAT для измерения напряжения идёт от выхода F1 перед R71 к контакту 9 разъёма J101."
 		(exclude_from_sim no)
 		(at 25.4 111.76 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9024,7 +9024,7 @@
 		(at 25.4 142.24 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9035,7 +9035,7 @@
 		(at 25.4 132.08 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9061,7 +9061,7 @@
 		)
 		(uuid "57564a51-2502-4442-87aa-f7eb183098ef")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9082,18 +9082,18 @@
 		)
 		(uuid "6f2f8a69-b7d9-4076-980d-5a9dd5728aee")
 	)
-	(text "Экран/стойки: только GND/EMI; не обязательный силовой возврат."
+	(text "Контакты 2, 4 и 6 соединяют землю двух плат. Стойки заземляют экран."
 		(exclude_from_sim no)
 		(at 25.4 205.74 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "990b25b5-a0c9-4cf4-ae9c-68a33980a15b")
 	)
-	(text "Mesh Repeater 2.0 — POWER / межплатные соединения"
+	(text "Mesh Repeater v2.22 — POWER / межплатные соединения"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -9104,18 +9104,18 @@
 		)
 		(uuid "9e861ca6-6146-4350-bd9d-51481fb81414")
 	)
-	(text "MODE: R21 на LOGIC у источника; R17 pull-down на POWER."
+	(text "Сигнал MODE идёт через R21 на LOGIC. R17 на POWER подтягивает MODE к земле."
 		(exclude_from_sim no)
 		(at 25.4 121.92 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "d632863c-6a7c-467a-8ec9-0687e0d490fa")
 	)
-	(text "Один шунт J11: снять ДО USB; вернуть после отключения USB."
+	(text "Снимите J11 перед подключением USB. Верните её только после отключения USB."
 		(exclude_from_sim no)
 		(at 25.4 88.9 0)
 		(effects
@@ -9126,12 +9126,12 @@
 		)
 		(uuid "d8b1c823-1111-41f1-9bd0-e70e46c1ef8d")
 	)
-	(text "Распиновка прямого соединения — interboard_connections.csv."
+	(text "Короткие концы J101 (3 мм) вставьте в POWER. Длинные концы (32 мм) проходят сквозь экран к J201."
 		(exclude_from_sim no)
 		(at 25.4 213.36 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9142,7 +9142,7 @@
 		(at 25.4 101.6 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)

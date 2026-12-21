@@ -1,0 +1,59 @@
+{
+  "classic-Logic": {
+    "before": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
+    "after": "eca3cac5e60f20f0408f9a6e1815eb270579cef40020b3d0fa434d7b487fe20e",
+    "unchanged": {
+      "MeshRepeater2_Logic-B_Cu.gbr": "c36d9868bbecb7688456060559256ed55658661912fe743aa82babfd26c1c1de",
+      "MeshRepeater2_Logic-B_Mask.gbr": "c2d2b1e31697c183b174feef85eab1d15b3db487b0f1c63a39289bf5830318f3",
+      "MeshRepeater2_Logic-B_Paste.gbr": "38a73d64e1e077b1e93eba9163cdc71ea98520bcc3aea88acc6215e31500b52d",
+      "MeshRepeater2_Logic-Edge_Cuts.gbr": "d6c0fca72f54cccabac20cf53c86308beaef1b7a34c0a0709116daeefcf630b4",
+      "MeshRepeater2_Logic-F_Cu.gbr": "9b9939ff3254ce3eacd1df78426a8ac57237a3389bca8f55d2580d54e2948d80",
+      "MeshRepeater2_Logic-F_Mask.gbr": "004e5f83452409835833e0878d40b80171852a3377bfb3f1b224eea576eff820",
+      "MeshRepeater2_Logic-F_Paste.gbr": "d517e52cc99de5b7c14394c348cbdc63a172da2c759c1dbb00a638408bf4e17d",
+      "MeshRepeater2_Logic-NPTH.drl": "01da9aa3d9ab7bba0a1a184ea6703fdc250813639e8595095b7f4ce8fdc6b69d",
+      "MeshRepeater2_Logic-PTH.drl": "cbc645e7beff9606195105b568acd5bf6cb6bc14a535fdd3455ac0bdc1482842"
+    },
+    "changed": [
+      "MeshRepeater2_Logic-B_Silkscreen.gbr",
+      "MeshRepeater2_Logic-F_Silkscreen.gbr"
+    ]
+  },
+  "classic-Power": {
+    "before": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+    "after": "0d45975ed5cf84b4fb443f9108bc017de4b65a712e3194756bc00bebeacc477f",
+    "unchanged": {
+      "MeshRepeater2_Power-B_Cu.gbr": "9b20270c237d314ad438b0c9943d35b9df88e9bd30162721bb415039880d1687",
+      "MeshRepeater2_Power-B_Mask.gbr": "03e6ff586d034b160d315d1b3db4efa4c137a8bfa47f730da216d3faab0b5b74",
+      "MeshRepeater2_Power-B_Paste.gbr": "38a73d64e1e077b1e93eba9163cdc71ea98520bcc3aea88acc6215e31500b52d",
+      "MeshRepeater2_Power-Edge_Cuts.gbr": "d6c0fca72f54cccabac20cf53c86308beaef1b7a34c0a0709116daeefcf630b4",
+      "MeshRepeater2_Power-F_Cu.gbr": "40eacfaa6691204410bbca9441cf082598df810e8c0cd600b1b4421923eb2242",
+      "MeshRepeater2_Power-F_Mask.gbr": "8ee8cce790dcfae2c3d83d1952359b10798d3899c5b35886174bc8ab5a79fdff",
+      "MeshRepeater2_Power-F_Paste.gbr": "242a5c9772658ffd982efada0c43387abf5a3e3875c23105a4f758199edff93b",
+      "MeshRepeater2_Power-F_Silkscreen.gbr": "212adea731a0af52855945e6719384b07321d6613ae8f1466a07ae40d151a646",
+      "MeshRepeater2_Power-NPTH.drl": "b344434c8e8adec4e7672562348df06e987bb22c55b8d29dfc02480ef18c1d48",
+      "MeshRepeater2_Power-PTH.drl": "17ce7579898a8b7552ca3bfef954ac9343ae7041258265b1f393c8e78d726c32"
+    },
+    "changed": [
+      "MeshRepeater2_Power-B_Silkscreen.gbr"
+    ]
+  },
+  "classic-Shield": {
+    "before": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
+    "after": "43e3a4cc83b4bdf2ae3788a4e1f8b3789e0e67a8f67ffc3fa8d04771c389d1b1",
+    "unchanged": {
+      "MeshRepeater2_Shield-B_Cu.gbr": "db52b2a5f846079fcd5fe2a166965593225f0b8c9fd6ec1241efc84cf9d3b073",
+      "MeshRepeater2_Shield-B_Mask.gbr": "fbc062bffcba7b663a814cda82338d35329789e113f0a8804550773d18f93eea",
+      "MeshRepeater2_Shield-B_Paste.gbr": "38a73d64e1e077b1e93eba9163cdc71ea98520bcc3aea88acc6215e31500b52d",
+      "MeshRepeater2_Shield-Edge_Cuts.gbr": "f6517dedb25cf620ecd085b151c6b727149caac36164f8f633a01c152a4ad914",
+      "MeshRepeater2_Shield-F_Cu.gbr": "549b5ae936a775b2cdab4c18597f34fd99fece654b9b83a11a2eebd363c7f65d",
+      "MeshRepeater2_Shield-F_Mask.gbr": "7c3139d9a44e35716e506415c1b9b944faa6d986d0b09d0716a90674be47af26",
+      "MeshRepeater2_Shield-F_Paste.gbr": "95151121270fbb1372f60c50e2a5a11b444d5bf33db84150e30a89124d5146ba",
+      "MeshRepeater2_Shield-NPTH.drl": "0daa61306ff3770f234ead3292c298ac95ce1a58a5f0f1b146f655855eb856d0",
+      "MeshRepeater2_Shield-PTH.drl": "5aa293ff3e474870c099e499ed0e8b13ebd5daedebc9dfe3a6927054c1f297c5"
+    },
+    "changed": [
+      "MeshRepeater2_Shield-B_Silkscreen.gbr",
+      "MeshRepeater2_Shield-F_Silkscreen.gbr"
+    ]
+  }
+}

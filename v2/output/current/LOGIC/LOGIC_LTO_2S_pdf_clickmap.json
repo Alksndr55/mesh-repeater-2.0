@@ -1,13 +1,13 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "9d65368dc853fa6a907e9c50299dab82d808f0bafd1e14222bda5773a6cc8f22",
-  "pdf_sha256": "16d76c3add135f13cc6f5978bd5d57b8d13329606180f720dc71068397865a69",
+  "native_pdf_sha256": "889409f657e8e98d73ce9d2bb03ac478927591824b2ab6d4475a843e3022b61a",
+  "pdf_sha256": "c1ed7c92ebfa9363a13e7546cdd74fbba59aad005a0839e0b5b31666f9cd0f92",
   "schematic_sha256": {
-    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "bf4c479c364a312a0ed3a928ee1727f361352566cac1e87ae099ca44a95bc3a7",
-    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "2aeb18e1638632af716344a60599f05276417cb9599132cb2facb4b519326a76",
-    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "72eaec680291db98173b4d52230f52414daee6b694a8607ed24d708c039c36af",
-    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "252e15a4939b47623fef3ccda167ac24e0c5144647ae7b07dcea2b209b85e1ab"
+    "v2/design/MeshRepeater2_Logic/Interconnect.kicad_sch": "3d35a07b14608227aabefe4020dbd230aedd5673a5ec86be5268bde3e57f1447",
+    "v2/design/MeshRepeater2_Logic/MeshRepeater2_Logic.kicad_sch": "a06d70b3ad563a4ea9f56689bb35be2d3199a42b6f614228f6141e45e1477e41",
+    "v2/design/MeshRepeater2_Logic/RTC_IO.kicad_sch": "25b5bd6dbe67c2eddff115e12339e7f6863ceb2ff3b714c2b1fb6cbda09126d3",
+    "v2/design/MeshRepeater2_Logic/Watchdog.kicad_sch": "10abc1f85e53d459b4f79c3fba4beca984e1a0500b923389e2b96d2453c7b9d0"
   },
   "components": 57,
   "pages": 4,
@@ -375,7 +375,7 @@
           692.856
         ],
         "label_pdf": [
-          762.84,
+          737.64,
           720.3645354312
         ]
       },
@@ -479,7 +479,7 @@
           676.656
         ],
         "label_pdf": [
-          118.7552126016,
+          86.0677795296,
           669.9645354312
         ]
       },
@@ -518,7 +518,7 @@
           572.2559999999999
         ],
         "label_pdf": [
-          791.64,
+          766.4399999999999,
           558.3645354312
         ]
       },
@@ -766,7 +766,7 @@
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "64faeb63873c8a9aa431ae66d3f1dc3827a7ef5477f0d87e22980738f55479ef",
+      "render_sha256": "964e42ce2952d4039c77b5725887401a3efad49b4f531c89604630326c9a2498",
       "body_targets": [
         {
           "reference": "C21",
@@ -842,25 +842,25 @@
         },
         {
           "reference": "R23",
-          "body_hit_samples": 11,
+          "body_hit_samples": 15,
           "samples": 15,
           "reference_search_hits": 2
         },
         {
           "reference": "R24",
-          "body_hit_samples": 10,
+          "body_hit_samples": 14,
           "samples": 15,
           "reference_search_hits": 2
         },
         {
           "reference": "R25",
-          "body_hit_samples": 10,
+          "body_hit_samples": 14,
           "samples": 15,
           "reference_search_hits": 2
         },
         {
           "reference": "R26",
-          "body_hit_samples": 10,
+          "body_hit_samples": 14,
           "samples": 15,
           "reference_search_hits": 2
         },
@@ -905,7 +905,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "892db6f7d0808d76974dbeca33866110f5d843bd936452fcd25fbf56253196a5",
+      "render_sha256": "1fc32f9f6c6f071a0f43a832c61eda81e635f5741df7e4f2670090f2006a3bee",
       "body_targets": [
         {
           "reference": "BT1",
@@ -1020,7 +1020,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "95562535929cdad51f04da4aced383bf139bed84248a76b05a2b4324c47fdc17",
+      "render_sha256": "7a9cc4fdc33603c93eb8af8bb6ab9c5668cc2cfd98d0f7df8f902298615b75db",
       "body_targets": [
         {
           "reference": "C33",
@@ -1081,7 +1081,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "a09e876bf1d148559fed02f03329635ba4269528a468322ed2f8ce5ca273a63f",
+      "render_sha256": "e9849218a99b9881fc096422fe25de1ae8f21588cf9c112ebabcf54d6c780bd9",
       "body_targets": [
         {
           "reference": "H201",
@@ -1139,37 +1139,52 @@
       "FL1",
       "FB1",
       "FB1",
-      "J13",
+      "R26",
+      "R23",
+      "R24",
       "FL1",
       "NT1",
       "FL1",
       "FL1",
       "NT1",
       "J13",
+      "J13",
+      "R25",
       "FL1",
       "NT1",
       "FL1"
     ],
     "2": [
+      "U7",
+      "J4",
+      "J4",
+      "J4",
+      "J4",
+      "J3",
+      "J5",
+      "J4",
       "J4",
       "J4",
       "J4",
       "Q2",
-      "U7",
       "J4",
       "BT1",
+      "J4",
       "J5",
       "J3"
     ],
     "3": [
-      "R38",
-      "R37",
       "J10",
+      "J10",
+      "J10",
+      "R37",
+      "R38",
       "J10"
     ],
     "4": [
       "R21",
       "R21",
+      "J201",
       "J201"
     ]
   },
@@ -1177,14 +1192,14 @@
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
   "projected_schematic_sha256": {
-    "Interconnect.kicad_sch": "781160a23b464fd841631fa1bb30d470f280981951ccf3a01e226ea700525a92",
-    "MeshRepeater2_Logic.kicad_sch": "29ff7465364034fb401615673d621dac1c045b9340a502121078afd4e55dc457",
-    "RTC_IO.kicad_sch": "f7930dd21f4411878f475d328a729054b11706796187c55c6e5d59202c2afb39",
-    "Watchdog.kicad_sch": "8f17081b8447d6538226c2e5b33de6abb90811de8b0f195d1abaf71f8e133adf"
+    "Interconnect.kicad_sch": "74d028e1625ae36411874c3b1a47690f9bcad7f7a11b31e815ca6e9d94194221",
+    "MeshRepeater2_Logic.kicad_sch": "74f33e9f39986e0f3762758096f1aff8241f7397b7d923501655a3a7884cd4d6",
+    "RTC_IO.kicad_sch": "248d79595e153cdbc8e8cbf42daba836508f3e50f73805ecc358b08f84768f4d",
+    "Watchdog.kicad_sch": "ce5e27760ecf66b6c17ee24c487fbedc62942f99cee5c42316043ce6d5bb5b11"
   },
   "bom_sha256": "9bd10d7bbf7a607374d66b384052a0d330c184806760d3aba039c2657aec259e",
   "product": "v2",
-  "version": "v2.21",
+  "version": "v2.22",
   "board": "LOGIC",
   "assembly_variant": "LTO_2S"
 }

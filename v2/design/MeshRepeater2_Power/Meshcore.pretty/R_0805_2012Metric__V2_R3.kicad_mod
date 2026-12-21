@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "High-impedance CN3722 CV divider. Na-ion: 61.9k; LTO 2S: 121k. Use 0.1%, <=25ppm/C."
+	(property "Description" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -59,54 +59,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "MPN" "RT0805BRD0761K9L"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "cbaf4cfb-d526-4199-a85d-7c8f97d5f55d")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "LCSC" "C2084414"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "7736b1ab-b0d2-4b64-94f8-d21fe1d0d0b6")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Vendor" "Yageo / distributor"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "54519978-cf15-4de4-a3ea-cade6c59e3cb")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RT0805BRD0761K9L/1075991"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "36ca7da9-e78a-4821-ae1a-49059e990c27")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -135,30 +87,6 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "61.9k 0.1% <=25ppm/C"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "7415e68d-b6f4-4439-8e94-25316385b992")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Value_LTO_2S" "121k 0.1% <=25ppm/C"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "060606dd-de4a-4267-9c60-c4ee301f0efc")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
 		(at 0 0 180)
 		(layer "F.SilkS")
@@ -171,83 +99,11 @@
 			)
 		)
 	)
-	(property "Nominal" "Na:61.9k\nLTO:121k"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "8bc73376-7cf3-4beb-a837-0a4a1d971145")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "MPN_NaIon" "RT0805BRD0761K9L"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "8ecdd69e-6a31-4988-86a0-fc68965b826a")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "MPN_LTO_2S" "RT0805BRD07121KL"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "94ff35b2-2437-4b07-a0c0-2857003bfee0")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Value display 1" "61.9k 0.1%"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "d1dba21e-bfcf-4e43-a979-a4c5279938d4")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Fit_NaIon_NoCold" "yes"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
 		(uuid "e0ebd06d-b043-4d89-a6ab-263691e3b35e")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Value_NaIon_NoCold" "61.9k 0.1% <=25ppm/C"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "6caac20b-e005-47e5-814f-7ad33f1977b5")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "MPN_NaIon_NoCold" "RT0805BRD0761K9L"
-		(at 0 0 180)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "1044d66d-a8dd-4f7a-a05c-54ab7e7d1c9e")
 		(effects
 			(font
 				(size 1.27 1.27)

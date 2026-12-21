@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "Danomsk S4.6 approved substitution. 10kΩ, 0805, 1%; только непрецизионные позиции, не заменять этим R4/R8/R14. Покупка кратно 10 шт."
+	(property "Description" "Подтяжка USER_BTN (M1 P1.00) к SYS_3V3: 100k, 0805, 1%. С C26=100nF номинальная постоянная времени 10ms; отпускание до 0.7VDD примерно 12ms без внутренней подтяжки. Ток нажатой кнопки при 3.3V около 33uA. Проверить debounce и утечки собранной платы; гарантированный максимум обычной GPIO-утечки в использованной спецификации Nordic не приведён."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -63,7 +63,7 @@
 			)
 		)
 	)
-	(property "MPN" "RC0805FR-0710KL"
+	(property "MPN" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -99,7 +99,7 @@
 			)
 		)
 	)
-	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/140222-chip-0805-10k-1-rc0805fr-0710kl-yageo/"
+	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/134751-chip-0805-100k-1-rc0805fr-07100k-yageo/"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -135,7 +135,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "10k"
+	(property "Value_NaIon" "100k"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -147,7 +147,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "10k"
+	(property "Value_LTO_2S" "100k"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -171,7 +171,7 @@
 			)
 		)
 	)
-	(property "Nominal" "10k"
+	(property "Nominal" "100k"
 		(at -3.107143 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -183,7 +183,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "RC0805FR-0710KL"
+	(property "MPN_NaIon" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -195,7 +195,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "RC0805FR-0710KL"
+	(property "MPN_LTO_2S" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -219,7 +219,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "10k"
+	(property "Value_NaIon_NoCold" "100k"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -231,7 +231,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "RC0805FR-0710KL"
+	(property "MPN_NaIon_NoCold" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)

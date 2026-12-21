@@ -159,7 +159,7 @@
 			)
 		)
 	)
-	(property "Nominal" "2.4uH"
+	(property "Nominal" "10uH"
 		(at 1.921001 0 270)
 		(layer "F.SilkS")
 		(hide yes)

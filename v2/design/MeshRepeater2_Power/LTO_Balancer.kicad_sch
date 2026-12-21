@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "LMV431A / LTO 2S опция")
-		(date "2026-12-01")
-		(rev "v2.21")
+		(date "2026-12-21")
+		(rev "v2.22")
 		(comment 1 "Электрическая принципиальная; прототип")
 	)
 	(lib_symbols
@@ -8974,29 +8974,29 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "POWER: балансир под средним экраном. J12: 1 PACK+ / 2 MID / 3 PACK-."
+	(text "У J12 три контакта. 1 — плюс, 2 — средняя точка, 3 — минус. На средний провод поставьте F2 и D7."
 		(exclude_from_sim no)
 		(at 86.36 224.79 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "06b01e7f-02d2-4463-9267-62bea17e3a7e")
 	)
-	(text "V2.0-A6: отдельной защиты ячеек и защиты от перенапряжения нет."
+	(text "Балансир выравнивает напряжения ячеек. Отключения при перезаряде нет. Диоды подавляют кратковременные выбросы."
 		(exclude_from_sim no)
 		(at 86.36 207.01 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "0a62290a-ee8e-438e-9bf1-e40a083945a5")
 	)
-	(text "MPN TBD / 47nF X7R 16V / LTO only"
+	(text "47 нФ, 16 В, X7R"
 		(exclude_from_sim no)
 		(at 298.45 101.6 0)
 		(effects
@@ -9012,7 +9012,7 @@
 		(at 86.36 198.12 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9029,12 +9029,12 @@
 		)
 		(uuid "23c8c4cf-a377-4443-9653-f3e23b997b75")
 	)
-	(text "Балласт R47/R51 = 2R по выбору пользователя; ток LMV431 на углах допусков не ограничен до 15 мА."
+	(text "При R47 и R51 по 2 Ом разброс параметров может привести к току LMV431A выше 15 мА."
 		(exclude_from_sim no)
 		(at 86.36 215.9 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9051,12 +9051,12 @@
 		)
 		(uuid "3c55e9f3-e179-4b2a-92c5-f64ef82a3ac7")
 	)
-	(text "Na-ion: этот лист не запаивать. LTO 2S: запаять все компоненты этого листа."
+	(text "Для LTO 2S запаяйте все детали на этом листе. Для Na-ion этот узел не паять."
 		(exclude_from_sim no)
 		(at 86.36 171.45 0)
 		(effects
 			(font
-				(size 1.3 1.3)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9073,7 +9073,7 @@
 		)
 		(uuid "3da8ab87-c2c8-49f7-8ecb-53982aeb4544")
 	)
-	(text "RC0805FR-072RL / LTO only"
+	(text "RC0805FR-072RL"
 		(exclude_from_sim no)
 		(at 262.89 66.04 0)
 		(effects
@@ -9117,7 +9117,7 @@
 		)
 		(uuid "4a2544a1-482f-4b28-ac88-fb1c9eea7b18")
 	)
-	(text "RC0805FR-07100KL / LTO only"
+	(text "RC0805FR-07100KL"
 		(exclude_from_sim no)
 		(at 219.71 125.73 0)
 		(effects
@@ -9139,7 +9139,7 @@
 		)
 		(uuid "6305771d-7bb4-4a8d-a6e0-3a6c9d85c68e")
 	)
-	(text "RC0805FR-07120KL / LTO only"
+	(text "RC0805FR-07120KL"
 		(exclude_from_sim no)
 		(at 57.15 83.82 0)
 		(effects
@@ -9150,29 +9150,29 @@
 		)
 		(uuid "63dd8aa4-506a-40e0-9acd-663ddc1469d2")
 	)
-	(text "RC0805FR-072K49L / LTO only"
+	(text "RC0805FR-072K49L"
 		(exclude_from_sim no)
-		(at 57.15 101.6 0)
+		(at 56.515 101.6 0)
 		(effects
 			(font
-				(size 0.95 0.95)
+				(size 0.87 0.87)
 			)
 			(justify left)
 		)
 		(uuid "6528ac2d-0b5b-4bca-a07a-80fa530f3dd2")
 	)
-	(text "RC0805FR-072K49L / LTO only"
+	(text "RC0805FR-072K49L"
 		(exclude_from_sim no)
-		(at 219.71 101.6 0)
+		(at 219.075 101.6 0)
 		(effects
 			(font
-				(size 0.95 0.95)
+				(size 0.87 0.87)
 			)
 			(justify left)
 		)
 		(uuid "6b6a0029-ea14-408b-8bb5-9b119a3f2f7b")
 	)
-	(text "RC0805FR-07100KL / LTO only"
+	(text "RC0805FR-07100KL"
 		(exclude_from_sim no)
 		(at 57.15 125.73 0)
 		(effects
@@ -9216,18 +9216,18 @@
 		)
 		(uuid "9c7fe364-f4e4-4ea0-be91-3463b8159f67")
 	)
-	(text "Na-ion: R3=60,4k / R4=100k / C30=12pF. LTO: 118k / 100k / 6,8pF. Допуск R: 1%."
+	(text "Na-ion — R3 60,4 кОм, C30 12 пФ. LTO — R3 118 кОм, C30 6,8 пФ. В обоих случаях R4 100 кОм, R77 0 Ом."
 		(exclude_from_sim no)
 		(at 86.36 180.34 0)
 		(effects
 			(font
-				(size 1.3 1.3)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "9ee07751-8bbb-4969-855a-56698db7947e")
 	)
-	(text "XH 1x4 / 2.50 / 90deg"
+	(text "1 × 3 / 3,5 мм / 90°"
 		(exclude_from_sim no)
 		(at 30.48 196.85 0)
 		(effects
@@ -9237,7 +9237,7 @@
 		)
 		(uuid "a003e38a-fd35-4976-9398-ed06673f1a62")
 	)
-	(text "L-KLS1-2.50-04-R / LTO only"
+	(text "15EDGRC-3.5-03P"
 		(exclude_from_sim no)
 		(at 30.48 194.31 0)
 		(effects
@@ -9258,7 +9258,7 @@
 		)
 		(uuid "b0f59c17-ec4e-472b-89e9-432b09078735")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9280,7 +9280,7 @@
 		)
 		(uuid "bfd6ca61-f65b-4e2f-9aad-99f19f4b7ce9")
 	)
-	(text "RC0805FR-072RL / LTO only"
+	(text "RC0805FR-072RL"
 		(exclude_from_sim no)
 		(at 100.33 66.04 0)
 		(effects
@@ -9318,13 +9318,13 @@
 		(at 86.36 189.23 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "d4be06f7-afb3-4cf5-af83-e7de1813834e")
 	)
-	(text "MPN TBD / 47nF X7R 16V / LTO only"
+	(text "47 нФ, 16 В, X7R"
 		(exclude_from_sim no)
 		(at 135.89 101.6 0)
 		(effects
@@ -9357,7 +9357,7 @@
 		)
 		(uuid "eb519cdb-c3e4-4fc2-8bee-02b44e811a6c")
 	)
-	(text "RC0805FR-07120KL / LTO only"
+	(text "RC0805FR-07120KL"
 		(exclude_from_sim no)
 		(at 219.71 83.82 0)
 		(effects
@@ -10800,6 +10800,7 @@
 		)
 		(property "Datasheet" "https://www.degson.com/content/details_552_4151737.html?lang=en"
 			(at 30.48 175.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

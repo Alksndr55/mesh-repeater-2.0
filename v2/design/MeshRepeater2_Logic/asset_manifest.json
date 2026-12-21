@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "revision": "v2.21",
-  "date": "2026-12-01",
-  "board_sha256": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
+  "revision": "v2.22",
+  "date": "2026-12-21",
+  "board_sha256": "eca3cac5e60f20f0408f9a6e1815eb270579cef40020b3d0fa434d7b487fe20e",
   "scope": "Current local assets, preserving previously recorded origin and licensing. References are derived from current model/footprint assignments.",
   "license_scope": "Original project_generated contributions remain CC-BY-NC-SA-4.0. Previously attributed KiCad assets retain their KiCad library licence and exception. Unrecorded provenance remains unknown; no ownership or new licence is inferred.",
   "assets": [
@@ -1388,7 +1388,7 @@
       "license": "unknown",
       "provenance_note": "No matching recorded attribution was found. File presence and a familiar footprint name are not a license grant.",
       "file": "Meshcore.pretty/Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror.kicad_mod",
-      "sha256": "ba91c538f1b2d67c11b57eb1b6257558facc8697025636b56134468accdda416",
+      "sha256": "057a6e3357908d23f3ab6b0da34ec4a2ccf66362775c90e8f0bccf526af58c25",
       "references": [],
       "used_by_current_board": false,
       "description": "Ali MTJ/JinSheng 2X6P 10PCS. H8.5mm, length15.64+/-0.30, width5mm; solder tail3.15+/-0.25mm, section0.6x0.4. Female top-view pad rows mirror male: even row localX=-2.54, both footprints rotate90deg. Actual contact mating depth and accepted male cross-section require sample qualification."
@@ -1398,7 +1398,7 @@
       "license": "unknown",
       "provenance_note": "No matching recorded attribution was found. File presence and a familiar footprint name are not a license grant.",
       "file": "Meshcore.pretty/Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror__V2_J201.kicad_mod",
-      "sha256": "3ec8edc2e11cad50baa69746e523417f255058e59c72becee9c5c6ce0354457c",
+      "sha256": "da4ebaa0500bd647664b756407689c8cf0e6d22fe1696c40381523d6b41b7b36",
       "references": [
         "J201"
       ],
@@ -1885,7 +1885,7 @@
     },
     {
       "file": "Meshcore.pretty/C_0805_2012Metric__V2_C25.kicad_mod",
-      "sha256": "3f8257a6212894f5ae6bed37a9d2381faab1044f88d1259bac1809dd386097de",
+      "sha256": "3dfee29420e58f66e2fcdd53fb9f5337033ead22e8efd251a906ba09473fe1ce",
       "references": [
         "C25"
       ],
@@ -4123,7 +4123,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R27.kicad_mod",
-      "sha256": "7048d0d1f6df34159f4c867aa9764a388e40bc8068f06a67e1468329012b102c",
+      "sha256": "2506d00dd7c49793787181863861ede9887f42b5b7673cfb29edbc7dd474ca9b",
       "references": [
         "R27"
       ],
@@ -4225,7 +4225,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R28.kicad_mod",
-      "sha256": "cad64d12371a6d4dc75612f71f9721d9ac6fda70705d1cec3a9e119a302669f3",
+      "sha256": "2053a3c5e5a449857a1160ec8abc64c254b6e7884cc6f311c1c0016a3119d3e2",
       "references": [
         "R28"
       ],
@@ -4531,7 +4531,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R31.kicad_mod",
-      "sha256": "764a1d8789e661871ff279e4b77860d1125dcd0c2eed707ab135d33c89d0e9b2",
+      "sha256": "bd92d90da1ef3664995d647891f4d0d83e1646ff948505e49c4d2c303344d8d2",
       "references": [
         "R31"
       ],
@@ -6680,7 +6680,7 @@
     },
     {
       "file": "Meshcore.pretty/TI_DCT0008A__V2_U7.kicad_mod",
-      "sha256": "74dfc7adb2ceac3dd76aa928b0c0afca2494c9ac51e5e6c7a5dfa71610fb1893",
+      "sha256": "a737e7fa206cab7c3692462053769db867ee10a0036be5ff8acf045de17b431b",
       "references": [
         "U7"
       ],

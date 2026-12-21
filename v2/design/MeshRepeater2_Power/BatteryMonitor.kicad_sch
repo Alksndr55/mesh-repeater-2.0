@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "INA219 / батарея и ток")
-		(date "2026-12-01")
-		(rev "v2.21")
+		(date "2026-12-21")
+		(rev "v2.22")
 		(comment 1 "Электрическая принципиальная; прототип")
 	)
 	(lib_symbols
@@ -9019,7 +9019,7 @@
 		(at 20.32 185.42 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9035,7 +9035,7 @@
 		)
 		(uuid "1fe22a5a-e914-422e-836b-6520cacb3ba2")
 	)
-	(text "XH 1x2 / 2.50 / 90deg"
+	(text "1 × 2 / 3,5 мм / 90°"
 		(exclude_from_sim no)
 		(at 236.22 69.85 0)
 		(effects
@@ -9056,12 +9056,12 @@
 		)
 		(uuid "4551bbc0-ae6c-4f5f-b517-18bf6fae7435")
 	)
-	(text "CN3722 FB/BAT sense остаются до R71 на BAT_SYS; EN и BAT_ADC — от BAT."
+	(text "CN3722 измеряет напряжение на BAT_SYS. Делитель EN и вход BAT_ADC подключены к BAT."
 		(exclude_from_sim no)
 		(at 20.32 193.04 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9087,23 +9087,23 @@
 		)
 		(uuid "5ca4689c-f2ee-400f-8e6d-36b134478b2a")
 	)
-	(text "Балансиры подключены к ячейкам напрямую: их токи не входят в основной ток INA219."
+	(text "Токи балансира и делителей EN и BAT_ADC обходят шунт R71."
 		(exclude_from_sim no)
 		(at 20.32 200.66 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "61021d72-538a-4fd4-96ec-d1d7805a97c9")
 	)
-	(text "A1=A0=GND: адрес 0x40. SDA/SCL — существующий I2C NiceNano."
+	(text "A1 и A0 подключены к GND. Адрес INA219 на шине I²C — 0x40."
 		(exclude_from_sim no)
 		(at 20.32 170.18 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9119,7 +9119,7 @@
 		)
 		(uuid "7d9cbb78-9225-4338-a9a8-3ccecf8c22af")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9146,7 +9146,7 @@
 		(at 20.32 177.8 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9194,7 +9194,7 @@
 		)
 		(uuid "cb10db97-0223-4be9-950a-197038907b95")
 	)
-	(text "S2B-XH-A(LF)(SN)"
+	(text "15EDGRC-3.5-02P"
 		(exclude_from_sim no)
 		(at 236.22 67.31 0)
 		(effects
@@ -9204,7 +9204,7 @@
 		)
 		(uuid "da050bf6-2545-4446-8dad-56e08ea2167c")
 	)
-	(text "Батарея Na-ion 1S; LTO — J12"
+	(text "Для LTO оставьте J8 свободным."
 		(exclude_from_sim no)
 		(at 218.44 73.66 0)
 		(effects
@@ -11225,6 +11225,7 @@
 		)
 		(property "Datasheet" "https://www.degson.com/content/details_552_4151738.html?lang=en"
 			(at 236.22 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

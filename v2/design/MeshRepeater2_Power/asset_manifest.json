@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "revision": "v2.21",
-  "date": "2026-12-01",
-  "board_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+  "revision": "v2.22",
+  "date": "2026-12-21",
+  "board_sha256": "0d45975ed5cf84b4fb443f9108bc017de4b65a712e3194756bc00bebeacc477f",
   "scope": "Current local assets, preserving previously recorded origin and licensing. References are derived from current model/footprint assignments.",
   "license_scope": "Original project_generated contributions remain CC-BY-NC-SA-4.0. Previously attributed KiCad assets retain their KiCad library licence and exception. Unrecorded provenance remains unknown; no ownership or new licence is inferred.",
   "assets": [
@@ -1649,7 +1649,7 @@
       "license": "unknown",
       "provenance_note": "No matching recorded attribution was found. File presence and a familiar footprint name are not a license grant.",
       "file": "Meshcore.pretty/Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101.kicad_mod",
-      "sha256": "e28fc64ab6aecd4f4aed892a02befae5d36b93b30e8d51706949f9218c567ba1",
+      "sha256": "8c7d9453dcfce7c52edb2658bb44b1b091708dffce045e8485e153dc1818ba7f",
       "references": [
         "J101"
       ],
@@ -1661,7 +1661,7 @@
       "license": "unknown",
       "provenance_note": "No matching recorded attribution was found. File presence and a familiar footprint name are not a license grant.",
       "file": "Meshcore.pretty/Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror.kicad_mod",
-      "sha256": "ba91c538f1b2d67c11b57eb1b6257558facc8697025636b56134468accdda416",
+      "sha256": "057a6e3357908d23f3ab6b0da34ec4a2ccf66362775c90e8f0bccf526af58c25",
       "references": [],
       "used_by_current_board": false,
       "description": "Ali MTJ/JinSheng 2X6P 10PCS. H8.5mm, length15.64+/-0.30, width5mm; solder tail3.15+/-0.25mm, section0.6x0.4. Female top-view pad rows mirror male: even row localX=-2.54, both footprints rotate90deg. Actual contact mating depth and accepted male cross-section require sample qualification."
@@ -1864,7 +1864,7 @@
     },
     {
       "file": "Meshcore.pretty/C_0805_2012Metric__V2_C12.kicad_mod",
-      "sha256": "8085cef41a66b31f80e812a0702a481c3443636255baf28d6228af9be2d3a9fa",
+      "sha256": "10cd4cf142a166ff25a32884b20a98a139c07e07583bf0cc462222bc4bfb8ac5",
       "references": [
         "C12"
       ],
@@ -2354,7 +2354,7 @@
     },
     {
       "file": "Meshcore.pretty/C_0805_2012Metric__V2_C52.kicad_mod",
-      "sha256": "573535ec5324f3d4087ac535a54f2573159839ca66d2fb0fccf93eb7dd6715ab",
+      "sha256": "36c013425394ec97a1c0f3f2c956cd09c2ff7d13c6d768ebca30febbc610b6cf",
       "references": [
         "C52"
       ],
@@ -2634,7 +2634,7 @@
     },
     {
       "file": "Meshcore.pretty/C_0805_2012Metric__V2_C60.kicad_mod",
-      "sha256": "8975b715947195e75aa316d5d8f3d5d020183b332339e38fed3e4b2363b600c6",
+      "sha256": "527e316e1729cbda0251ae31e0ffa067281486fdd8de780bc90c83d9af5decd6",
       "references": [
         "C60"
       ],
@@ -2774,7 +2774,7 @@
     },
     {
       "file": "Meshcore.pretty/C_0805_2012Metric__V2_C62.kicad_mod",
-      "sha256": "bc5c1d115a63747d79e88a1864e78e3f25d281ab1961549e75552a9e29febf2c",
+      "sha256": "d3b365d81b42356483ac01aebe53361fa144a96014657173ee03864f85817c2e",
       "references": [
         "C62"
       ],
@@ -3777,7 +3777,7 @@
     },
     {
       "file": "Meshcore.pretty/D_SMB.kicad_mod",
-      "sha256": "9c05e7c89fdbe091e34239523a372eea056ffe3ad12d5526f5b49eaa25428579",
+      "sha256": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
       "references": [
         "D6",
         "D7"
@@ -4335,7 +4335,7 @@
     },
     {
       "file": "Meshcore.pretty/L_Sumida_CDRH127_LD__V2_L3.kicad_mod",
-      "sha256": "5b6fb8e02b720109a3abe19cf91aca1215d4964eb69ce121b2fc5ec001803d64",
+      "sha256": "f0f8c38d43a450374b6e9c20019033540dcc39c3adfb0058cfc935020c3de802",
       "references": [
         "L3"
       ],
@@ -5362,7 +5362,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R13.kicad_mod",
-      "sha256": "70b10e2ef23af8be023d13b96dfbc78b07ffeb64c9c540127fc84add2ffb9c0a",
+      "sha256": "4c1c4ae881d880e2a2deeb4fe4a3dc24c32f5cc5a6a78e0bbdd1d229af746bfa",
       "references": [
         "R13"
       ],
@@ -5464,7 +5464,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R14.kicad_mod",
-      "sha256": "f94a1b1f8fefdc8ef169b9b22391fff8afa9c2a9e08faf07f4f3dab1eddaf3bb",
+      "sha256": "68208baded482202cb9cf17054f285357fbc46eb42bee8cf3ab84fe547c4a4cc",
       "references": [
         "R14"
       ],
@@ -5566,7 +5566,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R15.kicad_mod",
-      "sha256": "208ae1ca9a724523def83bcc7b85e1ea8bb75b34cc5c55570c9e9c22d2e3e0ae",
+      "sha256": "dbbe8a7edc6547d371aae67321a4d1c4325fd2fa814968d1d6681fc9a5aef942",
       "references": [
         "R15"
       ],
@@ -5668,7 +5668,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R16.kicad_mod",
-      "sha256": "8410fb9c355b0b8262352771b5e672426c47581f94c5a06234d750b1fe321f87",
+      "sha256": "31088944c5ecad934f1695a48e415a4086be01b1e5d3af5ea2fb8e36aa9ac341",
       "references": [
         "R16"
       ],
@@ -5872,7 +5872,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R3.kicad_mod",
-      "sha256": "37b116adca8921804a7e2519702b54f33ee38072ce10a7d9b59e7ef9fef786bb",
+      "sha256": "6d43b3f3599db19e640d6982191edfd766893e7e15960ce8a9a1466d81d61e15",
       "references": [
         "R3",
         "R77"
@@ -5975,7 +5975,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R4.kicad_mod",
-      "sha256": "10d1cbfdade15a4d3ab236a0207a421ee8594724f681512732f4d530228b3e93",
+      "sha256": "bf19565cb7ac795497890c268993ad480df87d341b425800f4b94dd8c37c709e",
       "references": [
         "R4"
       ],
@@ -6179,7 +6179,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R48.kicad_mod",
-      "sha256": "f19526cb4986ecd5d898d4888b0f2176bf38abf2aeb03ab2e8d6d102f7182d75",
+      "sha256": "80f732c08e9f0a32cd6feb2f5301792d5d82092b433f2d287e3b350df635f413",
       "references": [
         "R48"
       ],
@@ -6281,7 +6281,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R49.kicad_mod",
-      "sha256": "f55a1aaf1cd59abadf8661eb73c44fc0c0be9d7a14a5917ab678a6362853730f",
+      "sha256": "40a02b567535700560bc17217fbaaaf9d313920fce2a48d9de705b7b7cbb3874",
       "references": [
         "R49"
       ],
@@ -6383,7 +6383,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R5.kicad_mod",
-      "sha256": "ad04ed9a951ca4d93a26342b712457fff58522febadb874bd0f62416fae11062",
+      "sha256": "06e7d4e07fda2adc37d0ee493744cb9d2412ea5cafd8fa3425261da34caa9676",
       "references": [
         "R5"
       ],
@@ -6485,7 +6485,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R50.kicad_mod",
-      "sha256": "3facd60e8d62fdfc394251acd49eeb8aa409ce4a8a4d7b77153ca36d2aa99dbe",
+      "sha256": "1a5f1baebccaf304a607b13dca46a0e984113da0bf827cdd179a647bc168632d",
       "references": [
         "R50"
       ],
@@ -6689,7 +6689,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R52.kicad_mod",
-      "sha256": "85eaa08529b790447df3e42c201fc75cce5ed77ebe7b48e854310ca178d71b52",
+      "sha256": "bf74108a4d966490da258d0e379f9b1897727a069120e95e2c4f65cadeae89b6",
       "references": [
         "R52"
       ],
@@ -6791,7 +6791,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R53.kicad_mod",
-      "sha256": "64e5b070b938fe0474f80954ea46add085a0564a6e36869fc607222d22260054",
+      "sha256": "2f97f6113252343525761a4029ac0324ce85f0ce2b55284c94aee042d114634a",
       "references": [
         "R53"
       ],
@@ -6893,7 +6893,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R54.kicad_mod",
-      "sha256": "fdb4e5195f72c4ba7a426f1aa7e84b1c63b20f3b7051fd13326fd334ee15b4c7",
+      "sha256": "39b870530292d30e7c06c807f52591f63640a29081701645ab0e5cb325e9eb96",
       "references": [
         "R54"
       ],
@@ -8447,7 +8447,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R7.kicad_mod",
-      "sha256": "7f86af86d06623bbbff2518a610f8ffad2a779f6802469406a178f09caadf8c6",
+      "sha256": "78a6d65baf83862ed8cff3ae684131831673550fa2a64265cba74f11cbe47efa",
       "references": [
         "R7"
       ],
@@ -8855,7 +8855,7 @@
     },
     {
       "file": "Meshcore.pretty/R_0805_2012Metric__V2_R8.kicad_mod",
-      "sha256": "2780dc8d8b0723d64a98b7ece5ff5ac49a98f16fec2b364927ec8481cbe0afcd",
+      "sha256": "e8f0fef4205c9256a79cfabe436d1c9b45469ac083a0b348a007055ffa268e9f",
       "references": [
         "R8"
       ],
@@ -9175,7 +9175,7 @@
       "file": "Meshcore.pretty/R_2512_6332Metric__A3_R56.kicad_mod",
       "origin": "not recorded in previous publication manifest",
       "provenance_note": "Current local project asset; no additional author, manufacturer origin or license is inferred.",
-      "sha256": "19219ef0d9fa4c82abe1793575fd6d58ffac7328e72aaabb430a77ad63f40388",
+      "sha256": "8ea2eb59f0d8f692c27cef84e60fc4d9c0da894341cf90a505515518f8996283",
       "references": [
         "R56"
       ],
@@ -9203,7 +9203,7 @@
       "file": "Meshcore.pretty/R_2512_6332Metric__A3_R71.kicad_mod",
       "origin": "not recorded in previous publication manifest",
       "provenance_note": "Current local project asset; no additional author, manufacturer origin or license is inferred.",
-      "sha256": "a244d4f08f395977056f3d3cc4d45a641f23d159d8ac8aafd06e78b94336fbd8",
+      "sha256": "76e630b60b02f62a16d336cc3521621c26d795ef6a6b61f0d3d4e3dd5d3044cf",
       "references": [
         "R71"
       ],
@@ -9361,7 +9361,7 @@
       "file": "Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R40.kicad_mod",
       "origin": "not recorded in previous publication manifest",
       "provenance_note": "Current local project asset; no additional author, manufacturer origin or license is inferred.",
-      "sha256": "9ae6f1bfb0e065070675e54da24667edacdf4301032bbccdf26df6660ea72ad5",
+      "sha256": "a3cea2ed588873408454090bd9a2cd20073e9ff1e8dab5350872bb605220604a",
       "references": [
         "R40"
       ],
@@ -9389,7 +9389,7 @@
       "file": "Meshcore.pretty/R_Vishay_WSL2512_A3__A3_R41.kicad_mod",
       "origin": "not recorded in previous publication manifest",
       "provenance_note": "Current local project asset; no additional author, manufacturer origin or license is inferred.",
-      "sha256": "a2edca61e99f9d526fa3b20536bd9ac9954ef45d78458dc5fecb5ae142b5c0fd",
+      "sha256": "b04e126751293dc8fe37d8979d08d5ddae01264fab5ab017edb558f19001c64d",
       "references": [
         "R41"
       ],
@@ -9763,7 +9763,7 @@
     },
     {
       "file": "Meshcore.pretty/SOT-23-5__V2_U8.kicad_mod",
-      "sha256": "cc3ad487c7fdbee6a49f2847b26c6831c9f3fa1561f328df2f124c6869604e84",
+      "sha256": "fff99ae8c0a1a2e41ab1fc8da023a9a145a770b859631b1da526eb9230d5f53e",
       "references": [
         "U8"
       ],
@@ -9808,7 +9808,7 @@
     },
     {
       "file": "Meshcore.pretty/SOT-23-5__V2_U9.kicad_mod",
-      "sha256": "e77ccc8adbd6f7a8e31a4742d179171727610a8ab8ec67d7011e62848c937724",
+      "sha256": "d7111527d5774bbd77dc794dbeb598956faf6bd067b6e1cfe1f03199b3928b26",
       "references": [
         "U9"
       ],

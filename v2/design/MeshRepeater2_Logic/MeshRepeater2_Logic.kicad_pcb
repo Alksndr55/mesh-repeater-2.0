@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Mesh Repeater 2.0 — LOGIC")
-		(date "2026-12-01")
-		(rev "v2.21")
+		(date "2026-12-21")
+		(rev "v2.22")
 		(company "Designed by @Alksndritm")
 	)
 	(layers
@@ -11770,8 +11770,8 @@
 			(uuid "82f4db03-7f41-4157-9160-49ceb0c74846")
 		)
 		(fp_line
-			(start -3.77 -0.47)
-			(end -2.77 -1.47)
+			(start 1.23 -0.47)
+			(end 0.23 -1.47)
 			(stroke
 				(width 0.15)
 				(type default)
@@ -11791,7 +11791,7 @@
 			(uuid "f736e446-88f4-4a4d-abd1-fcd838d1358f")
 		)
 		(fp_text user "1"
-			(at -4.67 0 90)
+			(at 2.4 0 90)
 			(layer "F.SilkS")
 			(uuid "3811a694-6434-490b-926d-f062b7cda98f")
 			(effects
@@ -21827,7 +21827,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Mesh Repeater v2.21"
+	(gr_text "Mesh Repeater v2.22"
 		(at 44 49 0)
 		(layer "B.SilkS")
 		(uuid "9374c6e5-3f7b-4ab7-9bd4-140f043a7013")

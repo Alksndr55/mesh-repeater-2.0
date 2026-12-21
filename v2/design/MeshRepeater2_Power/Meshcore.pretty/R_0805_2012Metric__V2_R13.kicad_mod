@@ -63,54 +63,6 @@
 			)
 		)
 	)
-	(property "MPN" "RNCF0805BKE56K0"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "4b0d4689-afa1-43c9-b59c-3ee7ad9a7f05")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "LCSC" "C2523584"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "742a7324-aee5-4252-a47c-48a7bc2b4d3a")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Vendor" ""
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "454603c7-3d3c-41de-84c9-f0f87a2b7afb")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Vendor URL" ""
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "1db1aab5-56e0-4978-a9ee-5185de0c0274")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Fit_NaIon" "yes"
 		(at 0 0 0)
 		(layer "F.SilkS")
@@ -135,30 +87,6 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "56k 0.1%"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "0480e5fb-6e3a-4c8d-9e5c-7a82a73a050c")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Value_LTO_2S" "56k 0.1%"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "22100a64-942a-4570-bc25-7da84d588930")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Assembly" "Na-ion: FIT; LTO 2S: FIT"
 		(at 0 0 0)
 		(layer "F.SilkS")
@@ -171,71 +99,11 @@
 			)
 		)
 	)
-	(property "Nominal" "56k"
-		(at 0 -4.171716 90)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "1d57667b-8276-4b29-9ed9-c2de76007647")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-		)
-	)
-	(property "MPN_NaIon" "RNCF0805BKE56K0"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "506a5265-8450-480d-9265-eea29d96c62d")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "MPN_LTO_2S" "RNCF0805BKE56K0"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "2ec9c025-8be8-4082-a227-4445addf399d")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Fit_NaIon_NoCold" "yes"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
 		(uuid "7704c09a-30b3-4868-a510-c35606a7969b")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Value_NaIon_NoCold" "56k 0.1%"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "3a0d7d19-5dbb-4eb8-b0f6-5cefa84adb4e")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "MPN_NaIon_NoCold" "RNCF0805BKE56K0"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "7a555f7c-f5ed-4c93-85b5-387dafa8a90a")
 		(effects
 			(font
 				(size 1.27 1.27)

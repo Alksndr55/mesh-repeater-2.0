@@ -1,9 +1,9 @@
 {
   "status": "PASS",
-  "product_version": "v2.21",
+  "product_version": "v2.22",
   "boards": [
     {
-      "pcb_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+      "pcb_sha256": "0d45975ed5cf84b4fb443f9108bc017de4b65a712e3194756bc00bebeacc477f",
       "segments": 540,
       "via_count": 175,
       "short_segments_below_0_05mm": [
@@ -87,14 +87,14 @@
       "ground_vias": 103,
       "ground_on_grid": 91,
       "ground_off_grid": 12,
-      "review_sha256": "a3309f68474664eaa6e581be658875fd38990152df1c8ed54ba297bd2b9d12e2",
+      "review_sha256": "783155bcb1290363a3c864de36d3eb77227575976e2bbe5d8fc4b6abb5fa4bfa",
       "retained_ground_tracks": 3,
       "solid_ground_connections": 5,
       "failures": [],
       "status": "PASS"
     },
     {
-      "pcb_sha256": "ce5d39a108702dcd3cfea6b94537e80f71e5863f46d1cdb55b1fc82499326712",
+      "pcb_sha256": "eca3cac5e60f20f0408f9a6e1815eb270579cef40020b3d0fa434d7b487fe20e",
       "segments": 416,
       "via_count": 196,
       "short_segments_below_0_05mm": [],
@@ -102,14 +102,14 @@
       "ground_vias": 106,
       "ground_on_grid": 79,
       "ground_off_grid": 27,
-      "review_sha256": "4af98cc43a9e51b0b14e079ebcb99750dcb05c5f58679c5974975822bbfe264a",
+      "review_sha256": "b8c96cfea90ca31909cf74687fdd722d894fd7a543ff54010a1030502cb145f8",
       "retained_ground_tracks": 0,
       "solid_ground_connections": 13,
       "failures": [],
       "status": "PASS"
     },
     {
-      "pcb_sha256": "c3182d03db5c3100af24e659f2231eda45f81eaf12360834d01dcc61933781e3",
+      "pcb_sha256": "43e3a4cc83b4bdf2ae3788a4e1f8b3789e0e67a8f67ffc3fa8d04771c389d1b1",
       "segments": 0,
       "via_count": 0,
       "short_segments_below_0_05mm": [],
@@ -117,7 +117,7 @@
       "ground_vias": 0,
       "ground_on_grid": 0,
       "ground_off_grid": 0,
-      "review_sha256": "724584613b2a27598248c4f44f40307ac08b87d0c58709aed472e377250a517d",
+      "review_sha256": "1583698fd3f9b394c138b22ea702a58f70e699e5b8239da76d9d4c342f88c2fd",
       "retained_ground_tracks": 0,
       "solid_ground_connections": 2,
       "failures": [],

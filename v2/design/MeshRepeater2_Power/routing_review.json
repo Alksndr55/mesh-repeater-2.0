@@ -1,10 +1,6 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v2.21",
-  "date": "2026-12-01",
-  "pcb_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
-  "reviewer": "Codex: independent v2.21 two-face native copper, pad thermals, whole-path style, GND grid, KiCad DRC and schematic parity review.",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -214,16 +210,7 @@
       "electrical_reason": "Ground test-point copper land, no soldered component; direct ground reference retained."
     }
   ],
-  "audited_candidate_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
-  "scope": "POWER v2.21: full F.Cu/B.Cu GND-pour exclusion beneath L3/L4; B.Cu RADIO_3V3 bypass; BAT rerouted outside J8 and farther from J12; C15/C16 B.Cu bends shortened; FILTER_OUT widened; no changes to component placement, RF star or Kelvin nets. Native/static CAD evidence; bench EMI and formed-lead fit remain open.",
-  "evidence": [
-    "docs/AUDIT_v2.21_RU.md",
-    "output/v2-routing-recheck/candidate/combined_drc.json",
-    "output/v2-combined-review/bat_branch_wide/drc.json",
-    "output/keepout-study/full_f_l3l4_refill_drc.json",
-    "output/v2-routing-recheck/visual/POWER_after_F.png",
-    "output/v2-routing-recheck/visual/POWER_after_B.png"
-  ],
+  "audited_candidate_sha256": "0d45975ed5cf84b4fb443f9108bc017de4b65a712e3194756bc00bebeacc477f",
   "skipped_grid_points": [
     {
       "xy_mm": [
@@ -254,27 +241,6 @@
       "electrical_reason": "Площадка F2 и её зазор занимают точку сетки."
     }
   ],
-  "current_revision_review": "103 GND vias removed before routing and restored with the same UUID/coordinates. L3/L4 full body projection has 0 mm2 filled GND on both faces after refill; necessary F.Cu pads/feed tracks remain. BAT B.Cu bypasses J8 left at 1.0 mm except the short 0.64 mm via entry; no new acute junction. J12 BAT pad clearance rises about 0.225 to 0.525 mm. C15/C69 and C16/C70 have four F.Cu and four B.Cu thermal spokes each. FILTER_OUT L4.2-J11.1 is 1.2 mm. D5 and all Kelvin paths preserved.",
-  "change_review": {
-    "previous_pcb_sha256": "33f54bb0caa949c79a0d0eb1b074b253ff76c0733d21b64b3c7c0ef7a2ce7f03",
-    "scope_ru": "С обеих сторон под L3/L4 исключена заливка GND; нижняя RADIO_3V3 проложена в обход. BAT выведена из промежутка J8, увеличен зазор у J12 и сглажен силовой угол. Пары C15/C69 и C16/C70 подключены короче, без прежних прямых углов; FILTER_OUT к J11 расширен до 1,2 мм.",
-    "modified_nets": [
-      "BAT",
-      "BAT_SYS",
-      "FILTER_OUT",
-      "Net-(C15-Pad1)",
-      "Net-(C16-Pad1)",
-      "RADIO_3V3"
-    ],
-    "ground_grid_change_mm": [],
-    "ground_grid_change_reason_ru": "Все 103 исходных GND-перехода возвращены с прежними UUID и координатами; новые окна не требуют вне-сеточных точек."
-  },
-  "ground_via_process": {
-    "removed_before_routing": 103,
-    "intermediate_zero_via_pcb_sha256": "8bafa277b72e954c0fecbf523a91a51eb28e58df53e12dd569c97cc439ae55d8",
-    "restored_after_routing": 103,
-    "all_original_ground_via_uuids_and_positions_preserved": true
-  },
   "mechanical_review": {
     "body_and_courtyard_clearance_mm": {
       "C15_to_TP3_courtyard_y": 0.509,
@@ -290,5 +256,58 @@
     "tented_ground_vias_under_four_bodies": 19,
     "mask_gerber_no_via_center_opening": true,
     "assembly_caution": "Use an insulating support/adhesive under each horizontal can and secure its body; verify formed leads, sleeve tolerance and fit on an actual assembly. Tented vias in the PCB/CAM are not a mechanical spacer."
+  },
+  "previous_review": {
+    "reviewer": "Codex: independent v2.21 two-face native copper, pad thermals, whole-path style, GND grid, KiCad DRC and schematic parity review.",
+    "scope": "POWER v2.21: full F.Cu/B.Cu GND-pour exclusion beneath L3/L4; B.Cu RADIO_3V3 bypass; BAT rerouted outside J8 and farther from J12; C15/C16 B.Cu bends shortened; FILTER_OUT widened; no changes to component placement, RF star or Kelvin nets. Native/static CAD evidence; bench EMI and formed-lead fit remain open.",
+    "current_revision_review": "103 GND vias removed before routing and restored with the same UUID/coordinates. L3/L4 full body projection has 0 mm2 filled GND on both faces after refill; necessary F.Cu pads/feed tracks remain. BAT B.Cu bypasses J8 left at 1.0 mm except the short 0.64 mm via entry; no new acute junction. J12 BAT pad clearance rises about 0.225 to 0.525 mm. C15/C69 and C16/C70 have four F.Cu and four B.Cu thermal spokes each. FILTER_OUT L4.2-J11.1 is 1.2 mm. D5 and all Kelvin paths preserved.",
+    "change_review": {
+      "previous_pcb_sha256": "33f54bb0caa949c79a0d0eb1b074b253ff76c0733d21b64b3c7c0ef7a2ce7f03",
+      "scope_ru": "С обеих сторон под L3/L4 исключена заливка GND; нижняя RADIO_3V3 проложена в обход. BAT выведена из промежутка J8, увеличен зазор у J12 и сглажен силовой угол. Пары C15/C69 и C16/C70 подключены короче, без прежних прямых углов; FILTER_OUT к J11 расширен до 1,2 мм.",
+      "modified_nets": [
+        "BAT",
+        "BAT_SYS",
+        "FILTER_OUT",
+        "Net-(C15-Pad1)",
+        "Net-(C16-Pad1)",
+        "RADIO_3V3"
+      ],
+      "ground_grid_change_mm": [],
+      "ground_grid_change_reason_ru": "Все 103 исходных GND-перехода возвращены с прежними UUID и координатами; новые окна не требуют вне-сеточных точек."
+    },
+    "ground_via_process": {
+      "removed_before_routing": 103,
+      "intermediate_zero_via_pcb_sha256": "8bafa277b72e954c0fecbf523a91a51eb28e58df53e12dd569c97cc439ae55d8",
+      "restored_after_routing": 103,
+      "all_original_ground_via_uuids_and_positions_preserved": true
+    },
+    "evidence": [
+      "docs/AUDIT_v2.21_RU.md",
+      "output/v2-routing-recheck/candidate/combined_drc.json",
+      "output/v2-combined-review/bat_branch_wide/drc.json",
+      "output/keepout-study/full_f_l3l4_refill_drc.json",
+      "output/v2-routing-recheck/visual/POWER_after_F.png",
+      "output/v2-routing-recheck/visual/POWER_after_B.png"
+    ],
+    "date": "2026-12-01",
+    "product_version": "v2.21",
+    "pcb_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376"
+  },
+  "product_version": "v2.22",
+  "date": "2026-12-21",
+  "pcb_sha256": "0d45975ed5cf84b4fb443f9108bc017de4b65a712e3194756bc00bebeacc477f",
+  "reviewer": "Codex, проверка маркировки и сравнение производственных слоёв v2.21 и v2.22 с обеих сторон",
+  "scope": "Обновлён номер ревизии комплекта. Контакты J101 и J12 сохранены.",
+  "evidence": [
+    "docs/AUDIT_v2.22_RU.md",
+    "docs/v2.22_layers.json"
+  ],
+  "current_revision_review": "Проверены все отличия PCB от принятой v2.21. Площадки, трассы, залитые полигоны, зазоры, термобарьеры, GND и переходы целиком сохранены. Сравнение Gerber, Excellon и DRC пройдено.",
+  "change_review": {
+    "previous_pcb_sha256": "32a526048a23fb65382a1a3d8957d44b45760806261e0b3f76d1c28c1186a376",
+    "scope_ru": "Обновлён номер ревизии комплекта. Контакты J101 и J12 сохранены.",
+    "modified_nets": [],
+    "ground_grid_change_mm": [],
+    "ground_grid_change_reason_ru": "Разводка не менялась. Сохранены все переходы и их координаты."
   }
 }

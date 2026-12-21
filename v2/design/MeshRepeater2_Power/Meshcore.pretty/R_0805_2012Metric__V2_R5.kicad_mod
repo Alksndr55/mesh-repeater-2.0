@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "Danomsk S4.6 approved substitution. Точный RT0805BRD071ML для R27/R28: 1 МОм/0.1%/±25 ppm/°C. Такой же ставим в R5 вместо 1%: корпус/номинал сохраняются, отдельный лот обычных 1 МОм покупать не требуется. Из обязательного лота 10 шт. используется 3."
+	(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -63,7 +63,7 @@
 			)
 		)
 	)
-	(property "MPN" "RT0805BRD071ML"
+	(property "MPN" "RC0805FR-071ML"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -99,7 +99,7 @@
 			)
 		)
 	)
-	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/211665-chip-0805-1-0m-0-1-rt0805brd071ml-yageo/"
+	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/136361-chip-0805-1-0m-1-rc0805fr-071ml-yageo/"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -135,7 +135,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "1M 0.1%"
+	(property "Value_NaIon" "1M 1%"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -147,7 +147,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "1M 0.1%"
+	(property "Value_LTO_2S" "1M 1%"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -183,7 +183,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "RT0805BRD071ML"
+	(property "MPN_NaIon" "RC0805FR-071ML"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -195,7 +195,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "RT0805BRD071ML"
+	(property "MPN_LTO_2S" "RC0805FR-071ML"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -219,7 +219,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "1M 0.1%"
+	(property "Value_NaIon_NoCold" "1M 1%"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -231,7 +231,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "RT0805BRD071ML"
+	(property "MPN_NaIon_NoCold" "RC0805FR-071ML"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)

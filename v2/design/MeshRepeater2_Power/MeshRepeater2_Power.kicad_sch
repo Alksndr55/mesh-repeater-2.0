@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Mesh Repeater v2 POWER")
-		(date "2026-12-01")
-		(rev "v2.21")
+		(date "2026-12-21")
+		(rev "v2.22")
 		(comment 1 "Электрическая принципиальная; прототип")
 	)
 	(lib_symbols
@@ -9016,7 +9016,7 @@
 	)
 	(text "2512 / 6.3 x 3.2 mm"
 		(exclude_from_sim no)
-		(at 257.81 53.34 0)
+		(at 254 53.34 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9024,7 +9024,7 @@
 		)
 		(uuid "08d7af03-f033-458f-bd2a-85cf46784125")
 	)
-	(text "XH 1x2 / 2.50 / 90deg"
+	(text "1 × 2 / 3,5 мм / 90°"
 		(exclude_from_sim no)
 		(at 25.4 59.69 0)
 		(effects
@@ -9034,9 +9034,9 @@
 		)
 		(uuid "0d46cecb-eff3-4a03-abd5-044975034613")
 	)
-	(text "Kelvin:\nCSP до R56;\nBAT после R1"
+	(text "Kelvin\nCSP до R56\nBAT после R1"
 		(exclude_from_sim no)
-		(at 173.99 59.69 0)
+		(at 179.07 59.69 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9099,7 +9099,7 @@
 		)
 		(uuid "2a80b1ec-38e3-4eeb-a794-0220c23b9b77")
 	)
-	(text "Панель 12 В.\nХолодный Voc ≤ 24 В."
+	(text "Панель 12 В. На холоде Voc ≤ 24 В.\nНа J7 контакт 1 — плюс, 2 — минус."
 		(exclude_from_sim no)
 		(at 20.32 163.83 0)
 		(effects
@@ -9263,7 +9263,7 @@
 		)
 		(uuid "648ecddd-afe2-494b-ab38-7cf4ed6811dd")
 	)
-	(text "01. Солнечная зарядка CN3722 / аккумулятор Na-ion 1S"
+	(text "01. Солнечный зарядник CN3722 для Na-ion 1S и LTO 2S"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -9285,7 +9285,7 @@
 		)
 		(uuid "69b701eb-7b41-4188-a441-9b4d0355b6fd")
 	)
-	(text "S2B-XH-A(LF)(SN)"
+	(text "15EDGRC-3.5-02P"
 		(exclude_from_sim no)
 		(at 25.4 57.15 0)
 		(effects
@@ -9317,9 +9317,9 @@
 		)
 		(uuid "76158f26-f20f-4ad4-a677-6aa6cb23a32a")
 	)
-	(text "RC2512FK-071R8L"
+	(text "1,8 Ом / 0 Ом"
 		(exclude_from_sim no)
-		(at 207.01 50.8 0)
+		(at 209.55 50.8 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9329,7 +9329,7 @@
 	)
 	(text "2512 / 6.3 x 3.2 mm"
 		(exclude_from_sim no)
-		(at 207.01 53.34 0)
+		(at 212.09 53.34 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9404,7 +9404,7 @@
 	)
 	(text "WSL2512R2800FEA"
 		(exclude_from_sim no)
-		(at 257.81 50.8 0)
+		(at 254 50.8 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9423,7 +9423,7 @@
 		)
 		(uuid "a01b8c67-022c-4b87-a46e-7564fedd5ba4")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9434,9 +9434,9 @@
 		)
 		(uuid "a941bfb8-7d63-4e4b-8ba4-82306b52cb49")
 	)
-	(text "Na-ion: R3 60,4k / R4 100k; C30 12pF; CV тип. 3,878 В; расч. max 3,982 В\nLTO 2S: R3 118k / R4 100k; C30 6,8pF; CV тип. 5,273 В; расч. max 5,452 В\n1%; ТКС ±100 ppm/°C; ΔT=65°C. Установившийся режим; выбросы не учтены."
+	(text "Na-ion — R3 60,4 кОм, C30 12 пФ. Заряд 3,878 В, до 3,982 В.\nLTO — R3 118 кОм, C30 6,8 пФ. Заряд 5,273 В, до 5,452 В.\nВ обоих случаях R4 100 кОм, R77 0 Ом. Допуск 1%, ТКС ±100 ppm/°C.\nДля расчёта принят перепад 65 °C. Выбросы не учтены."
 		(exclude_from_sim no)
-		(at 304.8 119.38 0)
+		(at 304.8 121.92 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9445,12 +9445,12 @@
 		)
 		(uuid "b07eba52-9c27-4a5c-9770-5428b2de2e9b")
 	)
-	(text "Na-ion / опция: R56 = 1,8 Ом; холод ≈ 96 мА; тепло ≈ 665 мА. Управление: лист 4.\nLTO / без опции: R56 = 0 Ом; узел Thermal не ставить. R1 = 0,28 Ом: ток ≈ 714 мА, максимум ≈ 784 мА."
+	(text "R56 нужен всегда. Для Na-ion с COLD поставьте 1,8 Ом. На холоде ток около 96 мА, в тепле около 665 мА.\nДля Na-ion без COLD и LTO ставьте 0 Ом. При R1 = 0,28 Ом предел около 714 мА (до 784 мА), при слабом солнце ток ниже."
 		(exclude_from_sim no)
-		(at 101.6 181.61 0)
+		(at 101.6 184.15 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.18 1.18)
 			)
 			(justify left)
 		)
@@ -9533,7 +9533,7 @@
 		)
 		(uuid "c659a730-62d9-4b5b-b72c-4afb62c045fd")
 	)
-	(text "TEMP: защита\nотключена по заданию."
+	(text "R9 = 10 кОм.\nTEMP без датчика."
 		(exclude_from_sim no)
 		(at 181.61 144.78 0)
 		(effects
@@ -12317,6 +12317,7 @@
 		)
 		(property "Datasheet" "https://www.degson.com/content/details_552_4151738.html?lang=en"
 			(at 25.4 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

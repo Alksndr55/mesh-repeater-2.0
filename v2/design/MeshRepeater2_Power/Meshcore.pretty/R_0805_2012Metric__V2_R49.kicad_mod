@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "LTO ONLY; not fitted for Na-ion. User-selected divider 120k+2.49k / 100k, 0.1%."
+	(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -63,7 +63,7 @@
 			)
 		)
 	)
-	(property "MPN" "MPN TBD / 2.49k 0.1%"
+	(property "MPN" "RC0805FR-072K49L"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -75,7 +75,7 @@
 			)
 		)
 	)
-	(property "Vendor" "Danomsk priority; stock not checked"
+	(property "Vendor" ""
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -135,7 +135,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "2.49k 0.1%"
+	(property "Value_NaIon" "2.49k 1%"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -147,7 +147,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "2.49k 0.1%"
+	(property "Value_LTO_2S" "2.49k 1%"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -183,7 +183,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "MPN TBD / 2.49k 0.1%"
+	(property "MPN_NaIon" "RC0805FR-072K49L"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -195,7 +195,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "MPN TBD / 2.49k 0.1%"
+	(property "MPN_LTO_2S" "RC0805FR-072K49L"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -219,7 +219,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "2.49k 0.1%"
+	(property "Value_NaIon_NoCold" "2.49k 1%"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -231,7 +231,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "MPN TBD / 2.49k 0.1%"
+	(property "MPN_NaIon_NoCold" "RC0805FR-072K49L"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)

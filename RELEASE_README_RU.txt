@@ -1,6 +1,8 @@
-Mesh Repeater v2.21
+Mesh Repeater v2.22
 
 Полностью распакуйте ZIP в обычную папку перед открытием файлов.
+Инструкция по сборке: v2/docs/Mesh_Repeater_v2.22_Assembly_R01.pdf
+Выберите аккумулятор на странице 2. Перед подключением USB снимите J11.
 Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка не требуется.
 Запустите START_NaIon_COLD.cmd или START_LTO_2S.cmd в корне пакета.
 Для v2 выберите плату в меню. CAD и PDF выбранной платы откроются вместе.
@@ -21,12 +23,12 @@ KiCad скрывает DNP в обычном 3D-виде. Для просмот�
 Общая схема: shared/schematic/MeshRepeater.kicad_sch
 У общей схемы нет собственной PCB; физические платы перечислены выше.
 Boardview с номиналами: откройте CAD через File → Open в NexusBV:
-  v2/output/current/POWER/Mesh_Repeater_v2.21_POWER_NaIon_COLD.cad
-  v2/output/current/POWER/Mesh_Repeater_v2.21_POWER_LTO_2S.cad
-  v2/output/current/LOGIC/Mesh_Repeater_v2.21_LOGIC_NaIon_COLD.cad
-  v2/output/current/LOGIC/Mesh_Repeater_v2.21_LOGIC_LTO_2S.cad
-  v2/output/current/SHIELD/Mesh_Repeater_v2.21_SHIELD_NaIon_COLD.cad
-  v2/output/current/SHIELD/Mesh_Repeater_v2.21_SHIELD_LTO_2S.cad
+  v2/output/current/POWER/Mesh_Repeater_v2.22_POWER_NaIon_COLD.cad
+  v2/output/current/POWER/Mesh_Repeater_v2.22_POWER_LTO_2S.cad
+  v2/output/current/LOGIC/Mesh_Repeater_v2.22_LOGIC_NaIon_COLD.cad
+  v2/output/current/LOGIC/Mesh_Repeater_v2.22_LOGIC_LTO_2S.cad
+  v2/output/current/SHIELD/Mesh_Repeater_v2.22_SHIELD_NaIon_COLD.cad
+  v2/output/current/SHIELD/Mesh_Repeater_v2.22_SHIELD_LTO_2S.cad
 NexusBV показывает двумерные контуры корпусов; STEP-модели смотрите в KiCad.
 NaIon_COLD — натрий с COLD-защитой; LTO_2S — LTO 2S.
 Номиналы соответствуют сборке; DNP означает «не устанавливать».

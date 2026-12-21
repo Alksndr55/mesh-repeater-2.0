@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "373699aa-6f57-5927-9b4b-e09ae57206bf")
 	(paper "A3")
-	(title_block (title "Межплатное соединение / POWER ↔ LOGIC") (date "2026-12-01") (rev "v2.21") (comment 1 "Электрическая принципиальная; прототип"))
+	(title_block (title "Межплатное соединение / POWER ↔ LOGIC") (date "2026-12-21") (rev "v2.22") (comment 1 "Электрическая принципиальная; прототип"))
 	(lib_symbols
 		(symbol "Meshcore:ATtiny13A"
 			(pin_names
@@ -9448,7 +9448,7 @@
 		)
 		(uuid "1988a38a-0d1d-41ee-9647-03860f15242b")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9464,24 +9464,24 @@
 		(at 25.4 160.02 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "81bce36d-f173-48a7-a7d7-b2b4db32badc")
 	)
-	(text "Экран/стойки: только GND/EMI; не обязательный силовой возврат."
+	(text "Контакты 2, 4 и 6 соединяют землю двух плат. Стойки заземляют экран."
 		(exclude_from_sim no)
 		(at 25.4 205.74 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "86b9ba08-383a-4d2e-8249-b3ba41c952aa")
 	)
-	(text "J11 перенесена на POWER: один съёмный шунт для АКБ/солнца."
+	(text "Перемычка J11 на POWER подаёт питание от аккумулятора и панели."
 		(exclude_from_sim no)
 		(at 25.4 140.97 0)
 		(effects
@@ -9492,7 +9492,7 @@
 		)
 		(uuid "910dc5c0-52e1-47ca-81ba-984292d06bd6")
 	)
-	(text "Mesh Repeater 2.0 — LOGIC / межплатные соединения"
+	(text "Mesh Repeater v2.22 — LOGIC / межплатные соединения"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -9503,7 +9503,7 @@
 		)
 		(uuid "9cbc54cd-68b6-4e6d-8473-37046c68b9e8")
 	)
-	(text "До USB снять J11; вернуть только после отключения USB."
+	(text "Снимите J11 перед подключением USB. Верните её после отключения USB."
 		(exclude_from_sim no)
 		(at 25.4 148.59 0)
 		(effects
@@ -9524,18 +9524,18 @@
 		)
 		(uuid "c3bf9913-f7b6-4dc3-a469-47c1c344e709")
 	)
-	(text "Распиновка прямого соединения — interboard_connections.csv."
+	(text "Совместите квадратные площадки контакта 1 на J101 и J201. Нумерация на обеих платах прямая."
 		(exclude_from_sim no)
 		(at 25.4 213.36 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "d885177c-3573-4ed4-ad4a-27cecefb98ee")
 	)
-	(text "MTJ H8.5 2X6P 10PCS"
+	(text "MTJ H8.5 2X6P"
 		(exclude_from_sim no)
 		(at 220.98 119.38 0)
 		(effects

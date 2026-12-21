@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "105ad8a7-7e6b-542d-bfd4-ec797b1696df")
 	(paper "A3")
-	(title_block (title "Nice!Nano / HT-RA62") (date "2026-12-01") (rev "v2.21") (comment 1 "Электрическая принципиальная; прототип"))
+	(title_block (title "Nice!Nano / HT-RA62") (date "2026-12-21") (rev "v2.22") (comment 1 "Электрическая принципиальная; прототип"))
 	(lib_symbols
 		(symbol "Meshcore:ATtiny13A"
 			(pin_names
@@ -9428,9 +9428,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RC0805FR-0733RL / 0805"
+	(text "R25   RC0805FR-0733RL / 0805"
 		(exclude_from_sim no)
-		(at 153.67 86.36 0)
+		(at 162.56 137.16 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -9566,7 +9566,7 @@
 		)
 		(uuid "4b78ebac-bab5-434f-af88-5bca0ac64b03")
 	)
-	(text "V2.0-A6 / 2026-10-24 / инженерный прототип"
+	(text "v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9588,9 +9588,9 @@
 		)
 		(uuid "4e8622d7-750c-45cd-b4b9-b82851c99561")
 	)
-	(text "RC0805FR-0733RL / 0805"
+	(text "R24   RC0805FR-0733RL / 0805"
 		(exclude_from_sim no)
-		(at 153.67 76.2 0)
+		(at 162.56 134.62 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -9598,9 +9598,9 @@
 		)
 		(uuid "5010f1ce-1139-4202-ab1b-a4d8f50d61a9")
 	)
-	(text "RC0805FR-0733RL / 0805"
+	(text "R26   RC0805FR-0733RL / 0805"
 		(exclude_from_sim no)
-		(at 175.26 81.28 0)
+		(at 162.56 139.7 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -9608,12 +9608,12 @@
 		)
 		(uuid "5517d160-551a-4471-90be-33752a8c5c35")
 	)
-	(text "FB1: DCR ≤20 мОм; около 3 мВ при 150 мА. Проверить броски питания при TX осциллографом."
+	(text "FB1 — ферритовая бусина, 60 Ом при 100 МГц, 3 А. Сопротивление по постоянному току до 20 мОм."
 		(exclude_from_sim no)
 		(at 142.24 218.44 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9690,7 +9690,7 @@
 		(at 142.24 210.82 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9720,7 +9720,7 @@
 	)
 	(text "ProMicro / доработка"
 		(exclude_from_sim no)
-		(at 78.74 149.86 0)
+		(at 86.36 152.4 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -9738,9 +9738,9 @@
 		)
 		(uuid "967e57d9-63c9-4245-907c-b94b4bc88813")
 	)
-	(text "RC0805FR-0733RL / 0805"
+	(text "R23   RC0805FR-0733RL / 0805"
 		(exclude_from_sim no)
-		(at 153.67 71.12 0)
+		(at 162.56 132.08 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -9748,7 +9748,7 @@
 		)
 		(uuid "997525df-def2-4480-b774-1dbc0d1289f3")
 	)
-	(text "3V3 через J11 на POWER; RAW/BAT: NC. USB-зарядник отключить.\nСнять шунт J11 ДО подключения USB.\nВернуть J11 только после отключения USB."
+	(text "Питание 3,3 В через J11 на POWER. На Nice!Nano отключите зарядку от USB. RAW и BAT оставьте свободными.\nПеред подключением USB снимите перемычку J11.\nВерните её только после отключения USB."
 		(exclude_from_sim no)
 		(at 142.24 187.96 0)
 		(effects
@@ -9833,7 +9833,7 @@
 	)
 	(text "Nice!Nano / клон"
 		(exclude_from_sim no)
-		(at 78.74 147.32 0)
+		(at 86.36 149.86 0)
 		(effects
 			(font
 				(size 1.05 1.05)

@@ -41,7 +41,7 @@
 			)
 		)
 	)
-	(property "Description" "Both UART directions buffered from switched GPS supply. TI Ioff partial-power-down protection prevents UART back-power; DCT pinout: 1 OE1, 2 A1, 3 Y2, 4 GND, 5 A2, 6 Y1, 7 OE2, 8 VCC."
+	(property "Description" "Both UART directions buffered from switched GPS supply. TI Ioff partial-power-down protection prevents UART back-power. Package SSOP (DCT), 8 pins; pin 1 = OE1. DCT pinout: 1 OE1, 2 A1, 3 Y2, 4 GND, 5 A2, 6 Y1, 7 OE2, 8 VCC."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -100,7 +100,7 @@
 			)
 		)
 	)
-	(property "Vendor URL" "https://www.ti.com/product/SN74LVC2G125"
+	(property "Vendor URL" "https://www.ti.com/product/SN74LVC2G125/part-details/SN74LVC2G125DCTR"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)

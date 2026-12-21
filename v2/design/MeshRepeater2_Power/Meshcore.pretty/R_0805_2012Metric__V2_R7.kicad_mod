@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "Provisional Vmp11.96V at25C; populated value must match measured panel Vmp"
+	(property "Description" "S4.22: 1% tolerance specified by user; nominal unchanged except R7=100k and R3=60.4k Na-ion/118k LTO. Previous 0.1% calculations are superseded. MPPT divider upper100k; R8 lower10k."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -63,7 +63,7 @@
 			)
 		)
 	)
-	(property "MPN" "AT0805BRD07105KL"
+	(property "MPN" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -87,7 +87,7 @@
 			)
 		)
 	)
-	(property "Vendor" ""
+	(property "Vendor" "Danomsk"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -99,7 +99,7 @@
 			)
 		)
 	)
-	(property "Vendor URL" ""
+	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/134751-chip-0805-100k-1-rc0805fr-07100k-yageo/"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -135,7 +135,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "105k 0.1%"
+	(property "Value_NaIon" "100k 1%"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -147,7 +147,7 @@
 			)
 		)
 	)
-	(property "Value_LTO_2S" "105k 0.1%"
+	(property "Value_LTO_2S" "100k 1%"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -171,7 +171,7 @@
 			)
 		)
 	)
-	(property "Nominal" "105k"
+	(property "Nominal" "100k"
 		(at 2.72619 -3.043834 90)
 		(layer "F.SilkS")
 		(hide yes)
@@ -183,7 +183,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "AT0805BRD07105KL"
+	(property "MPN_NaIon" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -195,7 +195,7 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "AT0805BRD07105KL"
+	(property "MPN_LTO_2S" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -219,7 +219,7 @@
 			)
 		)
 	)
-	(property "Value_NaIon_NoCold" "105k 0.1%"
+	(property "Value_NaIon_NoCold" "100k 1%"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -231,7 +231,7 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "AT0805BRD07105KL"
+	(property "MPN_NaIon_NoCold" "RC0805FR-07100KL"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)

@@ -1,0 +1,466 @@
+﻿Аккумулятор;Плата;Позиция;Карта;Узел;Монтаж;Номинал или тип;Артикул;Посадочное место;Условие установки;Страница
+Na-ion 1S с COLD;POWER;C12;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C12;;5
+Na-ion 1S с COLD;POWER;C13;P01;Преобразователь на 3,3 В;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric;;5
+Na-ion 1S с COLD;POWER;C14;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C14;;5
+Na-ion 1S с COLD;POWER;C52;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C52;;5
+Na-ion 1S с COLD;POWER;U2;P01;Преобразователь на 3,3 В;Установить;TPS63802DLAR · DLA, 10 выводов;TPS63802DLAR;Meshcore:TPS63802_DLA0010A__V2_U2;;5
+Na-ion 1S с COLD;POWER;C54;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S с COLD;POWER;C55;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S с COLD;POWER;C67;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S с COLD;POWER;C68;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S с COLD;POWER;R13;P03;Порог отключения;Установить;56 кОм ±1% · 0805;RC0805FR-0756KL;Meshcore:R_0805_2012Metric__V2_R13;;7
+Na-ion 1S с COLD;POWER;R14;P03;Порог отключения;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R14;;7
+Na-ion 1S с COLD;POWER;R15;P03;Порог отключения;Установить;40,2 кОм ±1% · 0805;RC0805FR-0740K2L;Meshcore:R_0805_2012Metric__V2_R15;;7
+Na-ion 1S с COLD;POWER;R16;P03;Порог отключения;Установить;49,9 кОм ±1% · 0805;RC0805FR-0749K9L;Meshcore:R_0805_2012Metric__V2_R16;;7
+Na-ion 1S с COLD;POWER;R17;P03;Порог отключения;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R17;;7
+Na-ion 1S с COLD;POWER;R75;P03;Порог отключения;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R13;;7
+Na-ion 1S с COLD;POWER;R76;P03;Порог отключения;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R15;;7
+Na-ion 1S с COLD;POWER;L2;P04;Дроссель преобразователя;Установить;0,47 мкГн · XGL4020-471MEC;XGL4020-471MEC;Meshcore:L_Coilcraft_XGL4020_471MEC_HandSolderUniversal;;8
+Na-ion 1S с COLD;POWER;C1;P05;Заряд от солнечной панели;Установить;10 мкФ, 50 В X7R · 1206;CL31B106KBHNNNE;Meshcore:C_1206_3216Metric__V2_C1;;9
+Na-ion 1S с COLD;POWER;C2;P05;Заряд от солнечной панели;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C2;;9
+Na-ion 1S с COLD;POWER;C3;P05;Заряд от солнечной панели;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C3;;9
+Na-ion 1S с COLD;POWER;Q1;P05;Заряд от солнечной панели;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q1;;9
+Na-ion 1S с COLD;POWER;U1;P05;Заряд от солнечной панели;Установить;CN3722 · TSSOP-16;CN3722;Meshcore:TSSOP-16_4.4x5mm_P0.65mm__V2_U1;;9
+Na-ion 1S с COLD;POWER;C5;P06;Настройка зарядника;Установить;470 пФ, 50 В C0G · 0805;CC0805JRNPO9BN471;Meshcore:C_0805_2012Metric__V2_C5;;10
+Na-ion 1S с COLD;POWER;C7;P06;Настройка зарядника;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C7;;10
+Na-ion 1S с COLD;POWER;R5;P06;Настройка зарядника;Установить;1 МОм ±1% · 0805;RC0805FR-071ML;Meshcore:R_0805_2012Metric__V2_R5;;10
+Na-ion 1S с COLD;POWER;R7;P06;Настройка зарядника;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R7;;10
+Na-ion 1S с COLD;POWER;R8;P06;Настройка зарядника;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R8;;10
+Na-ion 1S с COLD;POWER;R9;P06;Настройка зарядника;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R9;;10
+Na-ion 1S с COLD;POWER;C4;P07;Напряжение заряда;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C4;;11
+Na-ion 1S с COLD;POWER;C6;P07;Напряжение заряда;Установить;220 нФ, 50 В X7R · 0805;CC0805KKX7R9BB224;Meshcore:C_0805_2012Metric__V2_C6;;11
+Na-ion 1S с COLD;POWER;C30;P07;Напряжение заряда;Установить;12 пФ, 50 В C0G · 0805;CC0805JRNPO9BN120;Meshcore:C_0805_2012Metric__V2_C30;;11
+Na-ion 1S с COLD;POWER;R3;P07;Напряжение заряда;Установить;60,4 кОм ±1% · 0805;RC0805FR-0760K4L;Meshcore:R_0805_2012Metric__V2_R3;;11
+Na-ion 1S с COLD;POWER;R4;P07;Напряжение заряда;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R4;;11
+Na-ion 1S с COLD;POWER;R6;P07;Напряжение заряда;Установить;120 Ом · 0805;RC0805FR-07120RL;Meshcore:R_0805_2012Metric__V2_R6;;11
+Na-ion 1S с COLD;POWER;R77;P07;Напряжение заряда;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R3;;11
+Na-ion 1S с COLD;POWER;D1;P08;Диоды и ток заряда;Установить;SS24 · SMB;SS24;Meshcore:D_SMB__V2_D1;;12
+Na-ion 1S с COLD;POWER;D2;P08;Диоды и ток заряда;Установить;SS24 · SMB;SS24;Meshcore:D_SMB__V2_D2;;12
+Na-ion 1S с COLD;POWER;R1;P08;Диоды и ток заряда;Установить;0,28 Ом ±1%, 1 Вт · 2512;WSL2512R2800FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R1;;12
+Na-ion 1S с COLD;POWER;R56;P08;Диоды и ток заряда;Установить;1,8 Ом ±1%, 1 Вт · 2512;RC2512FK-071R8L;Meshcore:R_2512_6332Metric__A3_R56;Установить и в варианте 0 Ом;12
+Na-ion 1S с COLD;POWER;C63;P09;Измерение тока батареи;Установить;100 нФ, 50 В X7R · 0805;CC0805KRX7R9BB104;Meshcore:C_0805_2012Metric__V2_C63;;13
+Na-ion 1S с COLD;POWER;C64;P09;Измерение тока батареи;Установить;100 нФ, 50 В X7R · 0805;CC0805KRX7R9BB104;Meshcore:C_0805_2012Metric__V2_C64;;13
+Na-ion 1S с COLD;POWER;R71;P09;Измерение тока батареи;Установить;0,1 Ом ±1%, 1 Вт · 2512;RL2512FK-070R1L;Meshcore:R_2512_6332Metric__A3_R71;;13
+Na-ion 1S с COLD;POWER;R72;P09;Измерение тока батареи;Установить;10 Ом ±1% · 0805;RC0805FR-0710RL;Meshcore:R_0805_2012Metric__V2_R72;;13
+Na-ion 1S с COLD;POWER;R73;P09;Измерение тока батареи;Установить;10 Ом ±1% · 0805;RC0805FR-0710RL;Meshcore:R_0805_2012Metric__V2_R73;;13
+Na-ion 1S с COLD;POWER;U12;P09;Измерение тока батареи;Установить;INA219AIDR · SO-8;INA219AIDR;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U12;;13
+Na-ion 1S с COLD;POWER;D6;P10;Защита входа батареи;Установить;SM6T7V5A · SMB;SM6T7V5A;Meshcore:D_SMB;;14
+Na-ion 1S с COLD;POWER;F1;P10;Защита входа батареи;Установить;2 А · 1206 · 3410.0035.01;3410.0035.01;Meshcore:Fuse_1206_3216Metric;;14
+Na-ion 1S с COLD;POWER;R40;P11;Резисторы фильтра питания;Установить;56 мОм ±1%, 1 Вт · 2512;WSL2512R0560FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R40;;15
+Na-ion 1S с COLD;POWER;R41;P11;Резисторы фильтра питания;Установить;33 мОм ±1%, 1 Вт · 2512;WSL2512R0330FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R41;;15
+Na-ion 1S с COLD;POWER;D5;P12;Защита выхода питания;По выбору;SMBJ3.3A · SMB;SMBJ3.3A;Meshcore:D_SMB;В обычной сборке не паять;16
+Na-ion 1S с COLD;POWER;D3;P13;Индикаторы зарядки;Установить;Светодиод, красный · 0805;FYLS-0805BURC;Meshcore:LED_0805_2012Metric__V2_D3;;17
+Na-ion 1S с COLD;POWER;D4;P13;Индикаторы зарядки;Установить;Светодиод, зелёный · 0805;FYLS-0805BUGC;Meshcore:LED_0805_2012Metric__V2_D4;;17
+Na-ion 1S с COLD;POWER;R10;P13;Индикаторы зарядки;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R10;;17
+Na-ion 1S с COLD;POWER;R11;P13;Индикаторы зарядки;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R11;;17
+Na-ion 1S с COLD;POWER;C60;P14;Снижение тока на холоде;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C60;;18
+Na-ion 1S с COLD;POWER;C61;P14;Снижение тока на холоде;Установить;1 нФ, 100 В C0G · 0805;CC0805JRNPO0BN102;Meshcore:C_0805_2012Metric__V2_C61;;18
+Na-ion 1S с COLD;POWER;R59;P14;Снижение тока на холоде;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R59;;18
+Na-ion 1S с COLD;POWER;R61;P14;Снижение тока на холоде;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R61;;18
+Na-ion 1S с COLD;POWER;R70;P14;Снижение тока на холоде;Установить;150 кОм ±1% · 0805;RC0805FR-07150KL;Meshcore:R_0805_2012Metric__V2_R70;;18
+Na-ion 1S с COLD;POWER;U10;P14;Снижение тока на холоде;Установить;LM393XK · SO-8;LM393XK;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U10;;18
+Na-ion 1S с COLD;POWER;C62;P15;Резисторы датчика температуры;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C62;;19
+Na-ion 1S с COLD;POWER;R60;P15;Резисторы датчика температуры;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R60;;19
+Na-ion 1S с COLD;POWER;R62;P15;Резисторы датчика температуры;Установить;1 МОм ±1% · 0805;RC0805FR-071ML;Meshcore:R_0805_2012Metric__V2_R62;;19
+Na-ion 1S с COLD;POWER;R63;P15;Резисторы датчика температуры;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R63;;19
+Na-ion 1S с COLD;POWER;R64;P15;Резисторы датчика температуры;Установить;1,2 МОм ±1% · 0805;RC0805FR-071M2L;Meshcore:R_0805_2012Metric__V2_R64;;19
+Na-ion 1S с COLD;POWER;R65;P15;Резисторы датчика температуры;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R65;;19
+Na-ion 1S с COLD;POWER;R69;P15;Резисторы датчика температуры;Установить;30 кОм ±1% · 0805;RC0805FR-0730KL;Meshcore:R_0805_2012Metric__V2_R69;;19
+Na-ion 1S с COLD;POWER;Q5;P16;Управление током;Установить;BSS138 · SOT-23;BSS138;Meshcore:SOT-23__V2_Q5;;20
+Na-ion 1S с COLD;POWER;R57;P16;Управление током;Установить;47 кОм ±1% · 0805;RC0805FR-0747KL;Meshcore:R_0805_2012Metric__V2_R57;;20
+Na-ion 1S с COLD;POWER;R66;P16;Управление током;Установить;1 кОм ±1% · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R66;;20
+Na-ion 1S с COLD;POWER;R67;P16;Управление током;Установить;1 МОм ±1% · 0805;RC0805FR-071ML;Meshcore:R_0805_2012Metric__V2_R67;;20
+Na-ion 1S с COLD;POWER;R68;P16;Управление током;Установить;1 кОм ±1% · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R68;;20
+Na-ion 1S с COLD;POWER;Q4;P17;Ключи зарядника;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q4;;21
+Na-ion 1S с COLD;POWER;Q6;P17;Ключи зарядника;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q6;;21
+Na-ion 1S с COLD;POWER;Q7;P17;Ключи зарядника;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q7;;21
+Na-ion 1S с COLD;POWER;R58;P17;Ключи зарядника;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R58;;21
+Na-ion 1S с COLD;POWER;TH1;P18;Датчик температуры;Установить;10 кОм, B3988 · B57861S0103F040;B57861S0103F040;Meshcore:NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm__V2_TH1;;22
+Na-ion 1S с COLD;POWER;U11;P18;Датчик температуры;Установить;LM285Z-2.5G · TO-92;LM285Z-2.5G;Meshcore:TO-92_Inline__V2_U11;;22
+Na-ion 1S с COLD;POWER;D7;P19;Средний провод батареи;Не паять;;;Meshcore:D_SMB;;23
+Na-ion 1S с COLD;POWER;F2;P19;Средний провод батареи;Не паять;;;Meshcore:Fuse_1206_3216Metric;;23
+Na-ion 1S с COLD;POWER;C59;P20;Балансир нижней ячейки;Не паять;;;Meshcore:C_0805_2012Metric__V2_C59;;24
+Na-ion 1S с COLD;POWER;R51;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R51;;24
+Na-ion 1S с COLD;POWER;R52;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R52;;24
+Na-ion 1S с COLD;POWER;R53;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R53;;24
+Na-ion 1S с COLD;POWER;R54;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R54;;24
+Na-ion 1S с COLD;POWER;U9;P20;Балансир нижней ячейки;Не паять;;;Meshcore:SOT-23-5__V2_U9;;24
+Na-ion 1S с COLD;POWER;C58;P21;Балансир верхней ячейки;Не паять;;;Meshcore:C_0805_2012Metric__V2_C58;;25
+Na-ion 1S с COLD;POWER;R47;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R47;;25
+Na-ion 1S с COLD;POWER;R48;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R48;;25
+Na-ion 1S с COLD;POWER;R49;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R49;;25
+Na-ion 1S с COLD;POWER;R50;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R50;;25
+Na-ion 1S с COLD;POWER;U8;P21;Балансир верхней ячейки;Не паять;;;Meshcore:SOT-23-5__V2_U8;;25
+Na-ion 1S с COLD;POWER;C8;P22;Вход зарядника и дроссель;Установить;47 мкФ, 35 В · Ø6,3 × 5,8 мм;EEEFK1V470P;Meshcore:CP_Elec_Panasonic_FK_D_6.3x5.8__V2_C8;;26
+Na-ion 1S с COLD;POWER;L1;P22;Вход зарядника и дроссель;Установить;100 мкГн · CDRH127/LDNP-101MC;CDRH127/LDNP-101MC;Meshcore:L_Sumida_CDRH127_LDNP_101MC__V2_L1;;26
+Na-ion 1S с COLD;POWER;L3;P23;Дроссели фильтра питания;Установить;10 мкГн · CDRH127/LDNP-100MC;CDRH127/LDNP-100MC;Meshcore:L_Sumida_CDRH127_LD__V2_L3;;27
+Na-ion 1S с COLD;POWER;L4;P23;Дроссели фильтра питания;Установить;2,4 мкГн · CDRH127/LDNP-2R4NC;CDRH127/LDNP-2R4NC;Meshcore:L_Sumida_CDRH127_LD__V2_L4;;27
+Na-ion 1S с COLD;POWER;C15;P24;Первая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;28
+Na-ion 1S с COLD;POWER;C69;P24;Первая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;28
+Na-ion 1S с COLD;POWER;C16;P25;Вторая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;29
+Na-ion 1S с COLD;POWER;C70;P25;Вторая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;29
+Na-ion 1S с COLD;POWER;J11;P26;Перемычка питания;Установить;Угловая гребёнка 1×2 с перемычкой, шаг 2,54 мм;Connfly DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x02RUF11_B_Horizontal;Снять перемычку перед подключением USB;30
+Na-ion 1S с COLD;POWER;J7;P27;Разъём солнечной панели;Установить;15EDGRC-3.5-02P · 3,5 мм;15EDGRC-3.5-02P;Meshcore:Degson_15EDGRC_1x02_P3.50mm;;31
+Na-ion 1S с COLD;POWER;J8;P28;Разъёмы аккумулятора;Установить;15EDGRC-3.5-02P · 3,5 мм;15EDGRC-3.5-02P;Meshcore:Degson_15EDGRC_1x02_P3.50mm;Подключить батарею к J8;32
+Na-ion 1S с COLD;POWER;J12;P28;Разъёмы аккумулятора;Не паять;;;Meshcore:Degson_15EDGRC_1x03_P3.50mm;;32
+Na-ion 1S с COLD;POWER;J101;P29;Штыри между платами;Установить;Штыри E-SIMPO A3C6, 2×6, длина 35 мм, шаг 2,54 мм;E-SIMPO L35mm A3C6 2x6P;Meshcore:Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101;;33
+Na-ion 1S с COLD;LOGIC;C21;L01;Питание и сброс Nice!Nano;Установить;10 мкФ, 16 В X7R · 0805;CL21B106KOQNNNE;Meshcore:C_0805_2012Metric__V2_C21;;34
+Na-ion 1S с COLD;LOGIC;C22;L01;Питание и сброс Nice!Nano;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C22;;34
+Na-ion 1S с COLD;LOGIC;C65;L01;Питание и сброс Nice!Nano;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric;;34
+Na-ion 1S с COLD;LOGIC;R33;L01;Питание и сброс Nice!Nano;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R33;;34
+Na-ion 1S с COLD;LOGIC;C25;L02;Напряжение аккумулятора;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C25;;35
+Na-ion 1S с COLD;LOGIC;R27;L02;Напряжение аккумулятора;Установить;2,2 МОм ±1% · 0805;RC0805FR-072M2L;Meshcore:R_0805_2012Metric__V2_R27;;35
+Na-ion 1S с COLD;LOGIC;R28;L02;Напряжение аккумулятора;Установить;2,2 МОм ±1% · 0805;RC0805FR-072M2L;Meshcore:R_0805_2012Metric__V2_R28;;35
+Na-ion 1S с COLD;LOGIC;C23;L03;Питание модема;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C23;;36
+Na-ion 1S с COLD;LOGIC;C24;L03;Питание модема;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C24;;36
+Na-ion 1S с COLD;LOGIC;FB1;L03;Питание модема;Установить;BLM21PG600SN1D · 60 Ом при 100 МГц, 3 А · 0805;BLM21PG600SN1D;Meshcore:Ferrite_Murata_BLM21PG__V2_FB1;;36
+Na-ion 1S с COLD;LOGIC;R23;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R23;;37
+Na-ion 1S с COLD;LOGIC;R24;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R24;;37
+Na-ion 1S с COLD;LOGIC;R25;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R25;;37
+Na-ion 1S с COLD;LOGIC;R26;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R26;;37
+Na-ion 1S с COLD;LOGIC;R35;L04;Связь контроллера с модемом;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R35;;37
+Na-ion 1S с COLD;LOGIC;C26;L05;Кнопки управления;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C26;;38
+Na-ion 1S с COLD;LOGIC;R31;L05;Кнопки управления;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R31;;38
+Na-ion 1S с COLD;LOGIC;SW1;L05;Кнопки управления;Установить;USER · TE 1825027-2;TE1825027-2 / FSMRA1JH04;Meshcore:SW_TE_1825027_2_Side__V2_SW1;;38
+Na-ion 1S с COLD;LOGIC;SW2;L05;Кнопки управления;Установить;RESET · TE 1825027-2;TE1825027-2 / FSMRA1JH04;Meshcore:SW_TE_1825027_2_Side__V2_SW2;;38
+Na-ion 1S с COLD;LOGIC;R21;L06;Режим передачи;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R21;;39
+Na-ion 1S с COLD;LOGIC;FL1;L07;Фильтр антенны;По выбору;S869M000S003 · 868–870 МГц;S869M000S003;Meshcore:SAW_AEL_DCC6C_S869M000S003__V2_FL1;В обычной сборке не паять и сохранить NT1. Для фильтра см. карту L07;40
+Na-ion 1S с COLD;LOGIC;M2;L08;Радиомодем HT-RA62;Установить;HT-RA62 для частоты вашей сети;;Meshcore:HT_RA62__V2_M2;;41
+Na-ion 1S с COLD;LOGIC;J13;L09;Разъём антенны;Установить;Угловой SMA · L-KLS1-SMA002-B;L-KLS1-SMA002-B;Meshcore:SMA_KLS1_SMA002_B_Horizontal__V2_J13;;42
+Na-ion 1S с COLD;LOGIC;C33;L10;Контроль зависаний;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C33;;43
+Na-ion 1S с COLD;LOGIC;R36;L10;Контроль зависаний;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R36;;43
+Na-ion 1S с COLD;LOGIC;R38;L10;Контроль зависаний;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R38;;43
+Na-ion 1S с COLD;LOGIC;R39;L10;Контроль зависаний;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R39;;43
+Na-ion 1S с COLD;LOGIC;U6;L10;Контроль зависаний;Установить;ATtiny13A-SSU · SO-8;ATTINY13A-SSU;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U6;;43
+Na-ion 1S с COLD;LOGIC;J10;L11;Программатор и сброс;Установить;Прямая гребёнка 2×3, шаг 2,54 мм;DS1021-2X5SF11-B;Meshcore:PinHeader_2x03_P2.54mm_Vertical__V2_J10;Взять три пары от гребёнки 2×5;44
+Na-ion 1S с COLD;LOGIC;R37;L11;Программатор и сброс;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R37;Установить после прошивки U6;44
+Na-ion 1S с COLD;LOGIC;C27;L12;Часы и подтяжки шины;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C27;;45
+Na-ion 1S с COLD;LOGIC;R29;L12;Часы и подтяжки шины;Установить;4,7 кОм · 0805;RC0805FR-074K7L;Meshcore:R_0805_2012Metric__V2_R29;;45
+Na-ion 1S с COLD;LOGIC;R30;L12;Часы и подтяжки шины;Установить;4,7 кОм · 0805;RC0805FR-074K7L;Meshcore:R_0805_2012Metric__V2_R30;;45
+Na-ion 1S с COLD;LOGIC;U4;L12;Часы и подтяжки шины;Установить;DS3231MZ+ · SO-8;DS3231MZ+TRL;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U4;;45
+Na-ion 1S с COLD;LOGIC;Q2;L13;Питание GPS;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q2;;46
+Na-ion 1S с COLD;LOGIC;Q3;L13;Питание GPS;Установить;2N7002K · SOT-23;2N7002K;Meshcore:SOT-23__V2_Q3;;46
+Na-ion 1S с COLD;LOGIC;R42;L13;Питание GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R42;;46
+Na-ion 1S с COLD;LOGIC;R43;L13;Питание GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R43;;46
+Na-ion 1S с COLD;LOGIC;R44;L13;Питание GPS;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R44;;46
+Na-ion 1S с COLD;LOGIC;C56;L14;Связь с GPS;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C56;;47
+Na-ion 1S с COLD;LOGIC;C57;L14;Связь с GPS;Установить;10 мкФ, 16 В X7R · 0805;CL21B106KOQNNNE;Meshcore:C_0805_2012Metric__V2_C57;;47
+Na-ion 1S с COLD;LOGIC;R45;L14;Связь с GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R45;;47
+Na-ion 1S с COLD;LOGIC;R46;L14;Связь с GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R46;;47
+Na-ion 1S с COLD;LOGIC;U7;L14;Связь с GPS;Установить;SN74LVC2G125DCTR · 8 выводов;SN74LVC2G125DCTR;Meshcore:TI_DCT0008A__V2_U7;;47
+Na-ion 1S с COLD;LOGIC;J4;L15;Разъём GPS;Установить;Molex 53261-0871 · 8 контактов, шаг 1,25 мм;53261-0871;Meshcore:Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal__V2_J4;;48
+Na-ion 1S с COLD;LOGIC;J3;L16;Внешние разъёмы;Установить;Угловая гребёнка 1×4, шаг 2,54 мм;DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J3;;49
+Na-ion 1S с COLD;LOGIC;J5;L16;Внешние разъёмы;Установить;Угловая гребёнка 1×4, шаг 2,54 мм;DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J5;;49
+Na-ion 1S с COLD;LOGIC;BT1;L17;Батарейка часов;Установить;Держатель Keystone 1060 для CR2032;1060;Meshcore:BatteryHolder_Keystone_1060_1x2032__V2_BT1;;50
+Na-ion 1S с COLD;LOGIC;M1;L18;Контроллер Nice!Nano;Установить;Клон Nice!Nano, 2 ряда по 13 контактов;;Meshcore:NiceNano_13x2_Socket__V2_M1;;51
+Na-ion 1S с COLD;LOGIC;J201;L19;Ответная колодка;Установить;Розетка MTJ, 2×6, высота 8,5 мм, шаг 2,54 мм;MTJ H8.5 2X6P 10PCS;Meshcore:Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror__V2_J201;;52
+Na-ion 1S без COLD;POWER;C12;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C12;;5
+Na-ion 1S без COLD;POWER;C13;P01;Преобразователь на 3,3 В;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric;;5
+Na-ion 1S без COLD;POWER;C14;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C14;;5
+Na-ion 1S без COLD;POWER;C52;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C52;;5
+Na-ion 1S без COLD;POWER;U2;P01;Преобразователь на 3,3 В;Установить;TPS63802DLAR · DLA, 10 выводов;TPS63802DLAR;Meshcore:TPS63802_DLA0010A__V2_U2;;5
+Na-ion 1S без COLD;POWER;C54;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S без COLD;POWER;C55;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S без COLD;POWER;C67;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S без COLD;POWER;C68;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+Na-ion 1S без COLD;POWER;R13;P03;Порог отключения;Установить;56 кОм ±1% · 0805;RC0805FR-0756KL;Meshcore:R_0805_2012Metric__V2_R13;;7
+Na-ion 1S без COLD;POWER;R14;P03;Порог отключения;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R14;;7
+Na-ion 1S без COLD;POWER;R15;P03;Порог отключения;Установить;40,2 кОм ±1% · 0805;RC0805FR-0740K2L;Meshcore:R_0805_2012Metric__V2_R15;;7
+Na-ion 1S без COLD;POWER;R16;P03;Порог отключения;Установить;49,9 кОм ±1% · 0805;RC0805FR-0749K9L;Meshcore:R_0805_2012Metric__V2_R16;;7
+Na-ion 1S без COLD;POWER;R17;P03;Порог отключения;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R17;;7
+Na-ion 1S без COLD;POWER;R75;P03;Порог отключения;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R13;;7
+Na-ion 1S без COLD;POWER;R76;P03;Порог отключения;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R15;;7
+Na-ion 1S без COLD;POWER;L2;P04;Дроссель преобразователя;Установить;0,47 мкГн · XGL4020-471MEC;XGL4020-471MEC;Meshcore:L_Coilcraft_XGL4020_471MEC_HandSolderUniversal;;8
+Na-ion 1S без COLD;POWER;C1;P05;Заряд от солнечной панели;Установить;10 мкФ, 50 В X7R · 1206;CL31B106KBHNNNE;Meshcore:C_1206_3216Metric__V2_C1;;9
+Na-ion 1S без COLD;POWER;C2;P05;Заряд от солнечной панели;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C2;;9
+Na-ion 1S без COLD;POWER;C3;P05;Заряд от солнечной панели;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C3;;9
+Na-ion 1S без COLD;POWER;Q1;P05;Заряд от солнечной панели;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q1;;9
+Na-ion 1S без COLD;POWER;U1;P05;Заряд от солнечной панели;Установить;CN3722 · TSSOP-16;CN3722;Meshcore:TSSOP-16_4.4x5mm_P0.65mm__V2_U1;;9
+Na-ion 1S без COLD;POWER;C5;P06;Настройка зарядника;Установить;470 пФ, 50 В C0G · 0805;CC0805JRNPO9BN471;Meshcore:C_0805_2012Metric__V2_C5;;10
+Na-ion 1S без COLD;POWER;C7;P06;Настройка зарядника;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C7;;10
+Na-ion 1S без COLD;POWER;R5;P06;Настройка зарядника;Установить;1 МОм ±1% · 0805;RC0805FR-071ML;Meshcore:R_0805_2012Metric__V2_R5;;10
+Na-ion 1S без COLD;POWER;R7;P06;Настройка зарядника;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R7;;10
+Na-ion 1S без COLD;POWER;R8;P06;Настройка зарядника;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R8;;10
+Na-ion 1S без COLD;POWER;R9;P06;Настройка зарядника;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R9;;10
+Na-ion 1S без COLD;POWER;C4;P07;Напряжение заряда;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C4;;11
+Na-ion 1S без COLD;POWER;C6;P07;Напряжение заряда;Установить;220 нФ, 50 В X7R · 0805;CC0805KKX7R9BB224;Meshcore:C_0805_2012Metric__V2_C6;;11
+Na-ion 1S без COLD;POWER;C30;P07;Напряжение заряда;Установить;12 пФ, 50 В C0G · 0805;CC0805JRNPO9BN120;Meshcore:C_0805_2012Metric__V2_C30;;11
+Na-ion 1S без COLD;POWER;R3;P07;Напряжение заряда;Установить;60,4 кОм ±1% · 0805;RC0805FR-0760K4L;Meshcore:R_0805_2012Metric__V2_R3;;11
+Na-ion 1S без COLD;POWER;R4;P07;Напряжение заряда;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R4;;11
+Na-ion 1S без COLD;POWER;R6;P07;Напряжение заряда;Установить;120 Ом · 0805;RC0805FR-07120RL;Meshcore:R_0805_2012Metric__V2_R6;;11
+Na-ion 1S без COLD;POWER;R77;P07;Напряжение заряда;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R3;;11
+Na-ion 1S без COLD;POWER;D1;P08;Диоды и ток заряда;Установить;SS24 · SMB;SS24;Meshcore:D_SMB__V2_D1;;12
+Na-ion 1S без COLD;POWER;D2;P08;Диоды и ток заряда;Установить;SS24 · SMB;SS24;Meshcore:D_SMB__V2_D2;;12
+Na-ion 1S без COLD;POWER;R1;P08;Диоды и ток заряда;Установить;0,28 Ом ±1%, 1 Вт · 2512;WSL2512R2800FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R1;;12
+Na-ion 1S без COLD;POWER;R56;P08;Диоды и ток заряда;Установить;0 Ом · 2512;RC2512JK-070RL;Meshcore:R_2512_6332Metric__A3_R56;Установить и в варианте 0 Ом;12
+Na-ion 1S без COLD;POWER;C63;P09;Измерение тока батареи;Установить;100 нФ, 50 В X7R · 0805;CC0805KRX7R9BB104;Meshcore:C_0805_2012Metric__V2_C63;;13
+Na-ion 1S без COLD;POWER;C64;P09;Измерение тока батареи;Установить;100 нФ, 50 В X7R · 0805;CC0805KRX7R9BB104;Meshcore:C_0805_2012Metric__V2_C64;;13
+Na-ion 1S без COLD;POWER;R71;P09;Измерение тока батареи;Установить;0,1 Ом ±1%, 1 Вт · 2512;RL2512FK-070R1L;Meshcore:R_2512_6332Metric__A3_R71;;13
+Na-ion 1S без COLD;POWER;R72;P09;Измерение тока батареи;Установить;10 Ом ±1% · 0805;RC0805FR-0710RL;Meshcore:R_0805_2012Metric__V2_R72;;13
+Na-ion 1S без COLD;POWER;R73;P09;Измерение тока батареи;Установить;10 Ом ±1% · 0805;RC0805FR-0710RL;Meshcore:R_0805_2012Metric__V2_R73;;13
+Na-ion 1S без COLD;POWER;U12;P09;Измерение тока батареи;Установить;INA219AIDR · SO-8;INA219AIDR;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U12;;13
+Na-ion 1S без COLD;POWER;D6;P10;Защита входа батареи;Установить;SM6T7V5A · SMB;SM6T7V5A;Meshcore:D_SMB;;14
+Na-ion 1S без COLD;POWER;F1;P10;Защита входа батареи;Установить;2 А · 1206 · 3410.0035.01;3410.0035.01;Meshcore:Fuse_1206_3216Metric;;14
+Na-ion 1S без COLD;POWER;R40;P11;Резисторы фильтра питания;Установить;56 мОм ±1%, 1 Вт · 2512;WSL2512R0560FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R40;;15
+Na-ion 1S без COLD;POWER;R41;P11;Резисторы фильтра питания;Установить;33 мОм ±1%, 1 Вт · 2512;WSL2512R0330FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R41;;15
+Na-ion 1S без COLD;POWER;D5;P12;Защита выхода питания;По выбору;SMBJ3.3A · SMB;SMBJ3.3A;Meshcore:D_SMB;В обычной сборке не паять;16
+Na-ion 1S без COLD;POWER;D3;P13;Индикаторы зарядки;Установить;Светодиод, красный · 0805;FYLS-0805BURC;Meshcore:LED_0805_2012Metric__V2_D3;;17
+Na-ion 1S без COLD;POWER;D4;P13;Индикаторы зарядки;Установить;Светодиод, зелёный · 0805;FYLS-0805BUGC;Meshcore:LED_0805_2012Metric__V2_D4;;17
+Na-ion 1S без COLD;POWER;R10;P13;Индикаторы зарядки;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R10;;17
+Na-ion 1S без COLD;POWER;R11;P13;Индикаторы зарядки;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R11;;17
+Na-ion 1S без COLD;POWER;C60;P14;Снижение тока на холоде;Не паять;;;Meshcore:C_0805_2012Metric__V2_C60;;18
+Na-ion 1S без COLD;POWER;C61;P14;Снижение тока на холоде;Не паять;;;Meshcore:C_0805_2012Metric__V2_C61;;18
+Na-ion 1S без COLD;POWER;R59;P14;Снижение тока на холоде;Не паять;;;Meshcore:R_0805_2012Metric__V2_R59;;18
+Na-ion 1S без COLD;POWER;R61;P14;Снижение тока на холоде;Не паять;;;Meshcore:R_0805_2012Metric__V2_R61;;18
+Na-ion 1S без COLD;POWER;R70;P14;Снижение тока на холоде;Не паять;;;Meshcore:R_0805_2012Metric__V2_R70;;18
+Na-ion 1S без COLD;POWER;U10;P14;Снижение тока на холоде;Не паять;;;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U10;;18
+Na-ion 1S без COLD;POWER;C62;P15;Резисторы датчика температуры;Не паять;;;Meshcore:C_0805_2012Metric__V2_C62;;19
+Na-ion 1S без COLD;POWER;R60;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R60;;19
+Na-ion 1S без COLD;POWER;R62;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R62;;19
+Na-ion 1S без COLD;POWER;R63;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R63;;19
+Na-ion 1S без COLD;POWER;R64;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R64;;19
+Na-ion 1S без COLD;POWER;R65;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R65;;19
+Na-ion 1S без COLD;POWER;R69;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R69;;19
+Na-ion 1S без COLD;POWER;Q5;P16;Управление током;Не паять;;;Meshcore:SOT-23__V2_Q5;;20
+Na-ion 1S без COLD;POWER;R57;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R57;;20
+Na-ion 1S без COLD;POWER;R66;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R66;;20
+Na-ion 1S без COLD;POWER;R67;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R67;;20
+Na-ion 1S без COLD;POWER;R68;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R68;;20
+Na-ion 1S без COLD;POWER;Q4;P17;Ключи зарядника;Не паять;;;Meshcore:SOT-23__V2_Q4;;21
+Na-ion 1S без COLD;POWER;Q6;P17;Ключи зарядника;Не паять;;;Meshcore:SOT-23__V2_Q6;;21
+Na-ion 1S без COLD;POWER;Q7;P17;Ключи зарядника;Не паять;;;Meshcore:SOT-23__V2_Q7;;21
+Na-ion 1S без COLD;POWER;R58;P17;Ключи зарядника;Не паять;;;Meshcore:R_0805_2012Metric__V2_R58;;21
+Na-ion 1S без COLD;POWER;TH1;P18;Датчик температуры;Не паять;;;Meshcore:NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm__V2_TH1;;22
+Na-ion 1S без COLD;POWER;U11;P18;Датчик температуры;Не паять;;;Meshcore:TO-92_Inline__V2_U11;;22
+Na-ion 1S без COLD;POWER;D7;P19;Средний провод батареи;Не паять;;;Meshcore:D_SMB;;23
+Na-ion 1S без COLD;POWER;F2;P19;Средний провод батареи;Не паять;;;Meshcore:Fuse_1206_3216Metric;;23
+Na-ion 1S без COLD;POWER;C59;P20;Балансир нижней ячейки;Не паять;;;Meshcore:C_0805_2012Metric__V2_C59;;24
+Na-ion 1S без COLD;POWER;R51;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R51;;24
+Na-ion 1S без COLD;POWER;R52;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R52;;24
+Na-ion 1S без COLD;POWER;R53;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R53;;24
+Na-ion 1S без COLD;POWER;R54;P20;Балансир нижней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R54;;24
+Na-ion 1S без COLD;POWER;U9;P20;Балансир нижней ячейки;Не паять;;;Meshcore:SOT-23-5__V2_U9;;24
+Na-ion 1S без COLD;POWER;C58;P21;Балансир верхней ячейки;Не паять;;;Meshcore:C_0805_2012Metric__V2_C58;;25
+Na-ion 1S без COLD;POWER;R47;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R47;;25
+Na-ion 1S без COLD;POWER;R48;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R48;;25
+Na-ion 1S без COLD;POWER;R49;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R49;;25
+Na-ion 1S без COLD;POWER;R50;P21;Балансир верхней ячейки;Не паять;;;Meshcore:R_0805_2012Metric__V2_R50;;25
+Na-ion 1S без COLD;POWER;U8;P21;Балансир верхней ячейки;Не паять;;;Meshcore:SOT-23-5__V2_U8;;25
+Na-ion 1S без COLD;POWER;C8;P22;Вход зарядника и дроссель;Установить;47 мкФ, 35 В · Ø6,3 × 5,8 мм;EEEFK1V470P;Meshcore:CP_Elec_Panasonic_FK_D_6.3x5.8__V2_C8;;26
+Na-ion 1S без COLD;POWER;L1;P22;Вход зарядника и дроссель;Установить;100 мкГн · CDRH127/LDNP-101MC;CDRH127/LDNP-101MC;Meshcore:L_Sumida_CDRH127_LDNP_101MC__V2_L1;;26
+Na-ion 1S без COLD;POWER;L3;P23;Дроссели фильтра питания;Установить;10 мкГн · CDRH127/LDNP-100MC;CDRH127/LDNP-100MC;Meshcore:L_Sumida_CDRH127_LD__V2_L3;;27
+Na-ion 1S без COLD;POWER;L4;P23;Дроссели фильтра питания;Установить;2,4 мкГн · CDRH127/LDNP-2R4NC;CDRH127/LDNP-2R4NC;Meshcore:L_Sumida_CDRH127_LD__V2_L4;;27
+Na-ion 1S без COLD;POWER;C15;P24;Первая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;28
+Na-ion 1S без COLD;POWER;C69;P24;Первая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;28
+Na-ion 1S без COLD;POWER;C16;P25;Вторая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;29
+Na-ion 1S без COLD;POWER;C70;P25;Вторая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;29
+Na-ion 1S без COLD;POWER;J11;P26;Перемычка питания;Установить;Угловая гребёнка 1×2 с перемычкой, шаг 2,54 мм;Connfly DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x02RUF11_B_Horizontal;Снять перемычку перед подключением USB;30
+Na-ion 1S без COLD;POWER;J7;P27;Разъём солнечной панели;Установить;15EDGRC-3.5-02P · 3,5 мм;15EDGRC-3.5-02P;Meshcore:Degson_15EDGRC_1x02_P3.50mm;;31
+Na-ion 1S без COLD;POWER;J8;P28;Разъёмы аккумулятора;Установить;15EDGRC-3.5-02P · 3,5 мм;15EDGRC-3.5-02P;Meshcore:Degson_15EDGRC_1x02_P3.50mm;Подключить батарею к J8;32
+Na-ion 1S без COLD;POWER;J12;P28;Разъёмы аккумулятора;Не паять;;;Meshcore:Degson_15EDGRC_1x03_P3.50mm;;32
+Na-ion 1S без COLD;POWER;J101;P29;Штыри между платами;Установить;Штыри E-SIMPO A3C6, 2×6, длина 35 мм, шаг 2,54 мм;E-SIMPO L35mm A3C6 2x6P;Meshcore:Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101;;33
+Na-ion 1S без COLD;LOGIC;C21;L01;Питание и сброс Nice!Nano;Установить;10 мкФ, 16 В X7R · 0805;CL21B106KOQNNNE;Meshcore:C_0805_2012Metric__V2_C21;;34
+Na-ion 1S без COLD;LOGIC;C22;L01;Питание и сброс Nice!Nano;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C22;;34
+Na-ion 1S без COLD;LOGIC;C65;L01;Питание и сброс Nice!Nano;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric;;34
+Na-ion 1S без COLD;LOGIC;R33;L01;Питание и сброс Nice!Nano;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R33;;34
+Na-ion 1S без COLD;LOGIC;C25;L02;Напряжение аккумулятора;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C25;;35
+Na-ion 1S без COLD;LOGIC;R27;L02;Напряжение аккумулятора;Установить;2,2 МОм ±1% · 0805;RC0805FR-072M2L;Meshcore:R_0805_2012Metric__V2_R27;;35
+Na-ion 1S без COLD;LOGIC;R28;L02;Напряжение аккумулятора;Установить;2,2 МОм ±1% · 0805;RC0805FR-072M2L;Meshcore:R_0805_2012Metric__V2_R28;;35
+Na-ion 1S без COLD;LOGIC;C23;L03;Питание модема;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C23;;36
+Na-ion 1S без COLD;LOGIC;C24;L03;Питание модема;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C24;;36
+Na-ion 1S без COLD;LOGIC;FB1;L03;Питание модема;Установить;BLM21PG600SN1D · 60 Ом при 100 МГц, 3 А · 0805;BLM21PG600SN1D;Meshcore:Ferrite_Murata_BLM21PG__V2_FB1;;36
+Na-ion 1S без COLD;LOGIC;R23;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R23;;37
+Na-ion 1S без COLD;LOGIC;R24;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R24;;37
+Na-ion 1S без COLD;LOGIC;R25;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R25;;37
+Na-ion 1S без COLD;LOGIC;R26;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R26;;37
+Na-ion 1S без COLD;LOGIC;R35;L04;Связь контроллера с модемом;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R35;;37
+Na-ion 1S без COLD;LOGIC;C26;L05;Кнопки управления;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C26;;38
+Na-ion 1S без COLD;LOGIC;R31;L05;Кнопки управления;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R31;;38
+Na-ion 1S без COLD;LOGIC;SW1;L05;Кнопки управления;Установить;USER · TE 1825027-2;TE1825027-2 / FSMRA1JH04;Meshcore:SW_TE_1825027_2_Side__V2_SW1;;38
+Na-ion 1S без COLD;LOGIC;SW2;L05;Кнопки управления;Установить;RESET · TE 1825027-2;TE1825027-2 / FSMRA1JH04;Meshcore:SW_TE_1825027_2_Side__V2_SW2;;38
+Na-ion 1S без COLD;LOGIC;R21;L06;Режим передачи;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R21;;39
+Na-ion 1S без COLD;LOGIC;FL1;L07;Фильтр антенны;По выбору;S869M000S003 · 868–870 МГц;S869M000S003;Meshcore:SAW_AEL_DCC6C_S869M000S003__V2_FL1;В обычной сборке не паять и сохранить NT1. Для фильтра см. карту L07;40
+Na-ion 1S без COLD;LOGIC;M2;L08;Радиомодем HT-RA62;Установить;HT-RA62 для частоты вашей сети;;Meshcore:HT_RA62__V2_M2;;41
+Na-ion 1S без COLD;LOGIC;J13;L09;Разъём антенны;Установить;Угловой SMA · L-KLS1-SMA002-B;L-KLS1-SMA002-B;Meshcore:SMA_KLS1_SMA002_B_Horizontal__V2_J13;;42
+Na-ion 1S без COLD;LOGIC;C33;L10;Контроль зависаний;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C33;;43
+Na-ion 1S без COLD;LOGIC;R36;L10;Контроль зависаний;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R36;;43
+Na-ion 1S без COLD;LOGIC;R38;L10;Контроль зависаний;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R38;;43
+Na-ion 1S без COLD;LOGIC;R39;L10;Контроль зависаний;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R39;;43
+Na-ion 1S без COLD;LOGIC;U6;L10;Контроль зависаний;Установить;ATtiny13A-SSU · SO-8;ATTINY13A-SSU;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U6;;43
+Na-ion 1S без COLD;LOGIC;J10;L11;Программатор и сброс;Установить;Прямая гребёнка 2×3, шаг 2,54 мм;DS1021-2X5SF11-B;Meshcore:PinHeader_2x03_P2.54mm_Vertical__V2_J10;Взять три пары от гребёнки 2×5;44
+Na-ion 1S без COLD;LOGIC;R37;L11;Программатор и сброс;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R37;Установить после прошивки U6;44
+Na-ion 1S без COLD;LOGIC;C27;L12;Часы и подтяжки шины;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C27;;45
+Na-ion 1S без COLD;LOGIC;R29;L12;Часы и подтяжки шины;Установить;4,7 кОм · 0805;RC0805FR-074K7L;Meshcore:R_0805_2012Metric__V2_R29;;45
+Na-ion 1S без COLD;LOGIC;R30;L12;Часы и подтяжки шины;Установить;4,7 кОм · 0805;RC0805FR-074K7L;Meshcore:R_0805_2012Metric__V2_R30;;45
+Na-ion 1S без COLD;LOGIC;U4;L12;Часы и подтяжки шины;Установить;DS3231MZ+ · SO-8;DS3231MZ+TRL;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U4;;45
+Na-ion 1S без COLD;LOGIC;Q2;L13;Питание GPS;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q2;;46
+Na-ion 1S без COLD;LOGIC;Q3;L13;Питание GPS;Установить;2N7002K · SOT-23;2N7002K;Meshcore:SOT-23__V2_Q3;;46
+Na-ion 1S без COLD;LOGIC;R42;L13;Питание GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R42;;46
+Na-ion 1S без COLD;LOGIC;R43;L13;Питание GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R43;;46
+Na-ion 1S без COLD;LOGIC;R44;L13;Питание GPS;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R44;;46
+Na-ion 1S без COLD;LOGIC;C56;L14;Связь с GPS;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C56;;47
+Na-ion 1S без COLD;LOGIC;C57;L14;Связь с GPS;Установить;10 мкФ, 16 В X7R · 0805;CL21B106KOQNNNE;Meshcore:C_0805_2012Metric__V2_C57;;47
+Na-ion 1S без COLD;LOGIC;R45;L14;Связь с GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R45;;47
+Na-ion 1S без COLD;LOGIC;R46;L14;Связь с GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R46;;47
+Na-ion 1S без COLD;LOGIC;U7;L14;Связь с GPS;Установить;SN74LVC2G125DCTR · 8 выводов;SN74LVC2G125DCTR;Meshcore:TI_DCT0008A__V2_U7;;47
+Na-ion 1S без COLD;LOGIC;J4;L15;Разъём GPS;Установить;Molex 53261-0871 · 8 контактов, шаг 1,25 мм;53261-0871;Meshcore:Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal__V2_J4;;48
+Na-ion 1S без COLD;LOGIC;J3;L16;Внешние разъёмы;Установить;Угловая гребёнка 1×4, шаг 2,54 мм;DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J3;;49
+Na-ion 1S без COLD;LOGIC;J5;L16;Внешние разъёмы;Установить;Угловая гребёнка 1×4, шаг 2,54 мм;DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J5;;49
+Na-ion 1S без COLD;LOGIC;BT1;L17;Батарейка часов;Установить;Держатель Keystone 1060 для CR2032;1060;Meshcore:BatteryHolder_Keystone_1060_1x2032__V2_BT1;;50
+Na-ion 1S без COLD;LOGIC;M1;L18;Контроллер Nice!Nano;Установить;Клон Nice!Nano, 2 ряда по 13 контактов;;Meshcore:NiceNano_13x2_Socket__V2_M1;;51
+Na-ion 1S без COLD;LOGIC;J201;L19;Ответная колодка;Установить;Розетка MTJ, 2×6, высота 8,5 мм, шаг 2,54 мм;MTJ H8.5 2X6P 10PCS;Meshcore:Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror__V2_J201;;52
+LTO 2S;POWER;C12;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C12;;5
+LTO 2S;POWER;C13;P01;Преобразователь на 3,3 В;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric;;5
+LTO 2S;POWER;C14;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C14;;5
+LTO 2S;POWER;C52;P01;Преобразователь на 3,3 В;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C52;;5
+LTO 2S;POWER;U2;P01;Преобразователь на 3,3 В;Установить;TPS63802DLAR · DLA, 10 выводов;TPS63802DLAR;Meshcore:TPS63802_DLA0010A__V2_U2;;5
+LTO 2S;POWER;C54;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+LTO 2S;POWER;C55;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+LTO 2S;POWER;C67;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+LTO 2S;POWER;C68;P02;Свободные места под конденсаторы;Не паять;;;Meshcore:C_0805_2012Metric;;6
+LTO 2S;POWER;R13;P03;Порог отключения;Установить;56 кОм ±1% · 0805;RC0805FR-0756KL;Meshcore:R_0805_2012Metric__V2_R13;;7
+LTO 2S;POWER;R14;P03;Порог отключения;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R14;;7
+LTO 2S;POWER;R15;P03;Порог отключения;Установить;130 кОм ±1% · 0805;RC0805FR-07130KL;Meshcore:R_0805_2012Metric__V2_R15;;7
+LTO 2S;POWER;R16;P03;Порог отключения;Установить;49,9 кОм ±1% · 0805;RC0805FR-0749K9L;Meshcore:R_0805_2012Metric__V2_R16;;7
+LTO 2S;POWER;R17;P03;Порог отключения;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R17;;7
+LTO 2S;POWER;R75;P03;Порог отключения;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R13;;7
+LTO 2S;POWER;R76;P03;Порог отключения;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R15;;7
+LTO 2S;POWER;L2;P04;Дроссель преобразователя;Установить;0,47 мкГн · XGL4020-471MEC;XGL4020-471MEC;Meshcore:L_Coilcraft_XGL4020_471MEC_HandSolderUniversal;;8
+LTO 2S;POWER;C1;P05;Заряд от солнечной панели;Установить;10 мкФ, 50 В X7R · 1206;CL31B106KBHNNNE;Meshcore:C_1206_3216Metric__V2_C1;;9
+LTO 2S;POWER;C2;P05;Заряд от солнечной панели;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C2;;9
+LTO 2S;POWER;C3;P05;Заряд от солнечной панели;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C3;;9
+LTO 2S;POWER;Q1;P05;Заряд от солнечной панели;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q1;;9
+LTO 2S;POWER;U1;P05;Заряд от солнечной панели;Установить;CN3722 · TSSOP-16;CN3722;Meshcore:TSSOP-16_4.4x5mm_P0.65mm__V2_U1;;9
+LTO 2S;POWER;C5;P06;Настройка зарядника;Установить;470 пФ, 50 В C0G · 0805;CC0805JRNPO9BN471;Meshcore:C_0805_2012Metric__V2_C5;;10
+LTO 2S;POWER;C7;P06;Настройка зарядника;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C7;;10
+LTO 2S;POWER;R5;P06;Настройка зарядника;Установить;1 МОм ±1% · 0805;RC0805FR-071ML;Meshcore:R_0805_2012Metric__V2_R5;;10
+LTO 2S;POWER;R7;P06;Настройка зарядника;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R7;;10
+LTO 2S;POWER;R8;P06;Настройка зарядника;Установить;10 кОм ±1% · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R8;;10
+LTO 2S;POWER;R9;P06;Настройка зарядника;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R9;;10
+LTO 2S;POWER;C4;P07;Напряжение заряда;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C4;;11
+LTO 2S;POWER;C6;P07;Напряжение заряда;Установить;220 нФ, 50 В X7R · 0805;CC0805KKX7R9BB224;Meshcore:C_0805_2012Metric__V2_C6;;11
+LTO 2S;POWER;C30;P07;Напряжение заряда;Установить;6,8 пФ, 50 В C0G · 0805;;Meshcore:C_0805_2012Metric__V2_C30;;11
+LTO 2S;POWER;R3;P07;Напряжение заряда;Установить;118 кОм ±1% · 0805;RC0805FR-07118KL;Meshcore:R_0805_2012Metric__V2_R3;;11
+LTO 2S;POWER;R4;P07;Напряжение заряда;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R4;;11
+LTO 2S;POWER;R6;P07;Напряжение заряда;Установить;120 Ом · 0805;RC0805FR-07120RL;Meshcore:R_0805_2012Metric__V2_R6;;11
+LTO 2S;POWER;R77;P07;Напряжение заряда;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R3;;11
+LTO 2S;POWER;D1;P08;Диоды и ток заряда;Установить;SS24 · SMB;SS24;Meshcore:D_SMB__V2_D1;;12
+LTO 2S;POWER;D2;P08;Диоды и ток заряда;Установить;SS24 · SMB;SS24;Meshcore:D_SMB__V2_D2;;12
+LTO 2S;POWER;R1;P08;Диоды и ток заряда;Установить;0,28 Ом ±1%, 1 Вт · 2512;WSL2512R2800FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R1;;12
+LTO 2S;POWER;R56;P08;Диоды и ток заряда;Установить;0 Ом · 2512;RC2512JK-070RL;Meshcore:R_2512_6332Metric__A3_R56;Установить и в варианте 0 Ом;12
+LTO 2S;POWER;C63;P09;Измерение тока батареи;Установить;100 нФ, 50 В X7R · 0805;CC0805KRX7R9BB104;Meshcore:C_0805_2012Metric__V2_C63;;13
+LTO 2S;POWER;C64;P09;Измерение тока батареи;Установить;100 нФ, 50 В X7R · 0805;CC0805KRX7R9BB104;Meshcore:C_0805_2012Metric__V2_C64;;13
+LTO 2S;POWER;R71;P09;Измерение тока батареи;Установить;0,1 Ом ±1%, 1 Вт · 2512;RL2512FK-070R1L;Meshcore:R_2512_6332Metric__A3_R71;;13
+LTO 2S;POWER;R72;P09;Измерение тока батареи;Установить;10 Ом ±1% · 0805;RC0805FR-0710RL;Meshcore:R_0805_2012Metric__V2_R72;;13
+LTO 2S;POWER;R73;P09;Измерение тока батареи;Установить;10 Ом ±1% · 0805;RC0805FR-0710RL;Meshcore:R_0805_2012Metric__V2_R73;;13
+LTO 2S;POWER;U12;P09;Измерение тока батареи;Установить;INA219AIDR · SO-8;INA219AIDR;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U12;;13
+LTO 2S;POWER;D6;P10;Защита входа батареи;Установить;SM6T7V5A · SMB;SM6T7V5A;Meshcore:D_SMB;;14
+LTO 2S;POWER;F1;P10;Защита входа батареи;Установить;2 А · 1206 · 3410.0035.01;3410.0035.01;Meshcore:Fuse_1206_3216Metric;;14
+LTO 2S;POWER;R40;P11;Резисторы фильтра питания;Установить;56 мОм ±1%, 1 Вт · 2512;WSL2512R0560FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R40;;15
+LTO 2S;POWER;R41;P11;Резисторы фильтра питания;Установить;33 мОм ±1%, 1 Вт · 2512;WSL2512R0330FEA;Meshcore:R_Vishay_WSL2512_A3__A3_R41;;15
+LTO 2S;POWER;D5;P12;Защита выхода питания;По выбору;SMBJ3.3A · SMB;SMBJ3.3A;Meshcore:D_SMB;В обычной сборке не паять;16
+LTO 2S;POWER;D3;P13;Индикаторы зарядки;Установить;Светодиод, красный · 0805;FYLS-0805BURC;Meshcore:LED_0805_2012Metric__V2_D3;;17
+LTO 2S;POWER;D4;P13;Индикаторы зарядки;Установить;Светодиод, зелёный · 0805;FYLS-0805BUGC;Meshcore:LED_0805_2012Metric__V2_D4;;17
+LTO 2S;POWER;R10;P13;Индикаторы зарядки;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R10;;17
+LTO 2S;POWER;R11;P13;Индикаторы зарядки;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R11;;17
+LTO 2S;POWER;C60;P14;Снижение тока на холоде;Не паять;;;Meshcore:C_0805_2012Metric__V2_C60;;18
+LTO 2S;POWER;C61;P14;Снижение тока на холоде;Не паять;;;Meshcore:C_0805_2012Metric__V2_C61;;18
+LTO 2S;POWER;R59;P14;Снижение тока на холоде;Не паять;;;Meshcore:R_0805_2012Metric__V2_R59;;18
+LTO 2S;POWER;R61;P14;Снижение тока на холоде;Не паять;;;Meshcore:R_0805_2012Metric__V2_R61;;18
+LTO 2S;POWER;R70;P14;Снижение тока на холоде;Не паять;;;Meshcore:R_0805_2012Metric__V2_R70;;18
+LTO 2S;POWER;U10;P14;Снижение тока на холоде;Не паять;;;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U10;;18
+LTO 2S;POWER;C62;P15;Резисторы датчика температуры;Не паять;;;Meshcore:C_0805_2012Metric__V2_C62;;19
+LTO 2S;POWER;R60;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R60;;19
+LTO 2S;POWER;R62;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R62;;19
+LTO 2S;POWER;R63;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R63;;19
+LTO 2S;POWER;R64;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R64;;19
+LTO 2S;POWER;R65;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R65;;19
+LTO 2S;POWER;R69;P15;Резисторы датчика температуры;Не паять;;;Meshcore:R_0805_2012Metric__V2_R69;;19
+LTO 2S;POWER;Q5;P16;Управление током;Не паять;;;Meshcore:SOT-23__V2_Q5;;20
+LTO 2S;POWER;R57;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R57;;20
+LTO 2S;POWER;R66;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R66;;20
+LTO 2S;POWER;R67;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R67;;20
+LTO 2S;POWER;R68;P16;Управление током;Не паять;;;Meshcore:R_0805_2012Metric__V2_R68;;20
+LTO 2S;POWER;Q4;P17;Ключи зарядника;Не паять;;;Meshcore:SOT-23__V2_Q4;;21
+LTO 2S;POWER;Q6;P17;Ключи зарядника;Не паять;;;Meshcore:SOT-23__V2_Q6;;21
+LTO 2S;POWER;Q7;P17;Ключи зарядника;Не паять;;;Meshcore:SOT-23__V2_Q7;;21
+LTO 2S;POWER;R58;P17;Ключи зарядника;Не паять;;;Meshcore:R_0805_2012Metric__V2_R58;;21
+LTO 2S;POWER;TH1;P18;Датчик температуры;Не паять;;;Meshcore:NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm__V2_TH1;;22
+LTO 2S;POWER;U11;P18;Датчик температуры;Не паять;;;Meshcore:TO-92_Inline__V2_U11;;22
+LTO 2S;POWER;D7;P19;Средний провод батареи;Установить;SMBJ3V3-E3/52 · SMB;SMBJ3V3-E3/52;Meshcore:D_SMB;;23
+LTO 2S;POWER;F2;P19;Средний провод батареи;Установить;0,5 А · 1206 · 3410.0027.01;3410.0027.01;Meshcore:Fuse_1206_3216Metric;;23
+LTO 2S;POWER;C59;P20;Балансир нижней ячейки;Установить;47 нФ, 16 В X7R · 0805;;Meshcore:C_0805_2012Metric__V2_C59;;24
+LTO 2S;POWER;R51;P20;Балансир нижней ячейки;Установить;2 Ом ±1% · 0805;RC0805FR-072RL;Meshcore:R_0805_2012Metric__V2_R51;;24
+LTO 2S;POWER;R52;P20;Балансир нижней ячейки;Установить;120 кОм ±1% · 0805;RC0805FR-07120KL;Meshcore:R_0805_2012Metric__V2_R52;;24
+LTO 2S;POWER;R53;P20;Балансир нижней ячейки;Установить;2,49 кОм ±1% · 0805;RC0805FR-072K49L;Meshcore:R_0805_2012Metric__V2_R53;;24
+LTO 2S;POWER;R54;P20;Балансир нижней ячейки;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R54;;24
+LTO 2S;POWER;U9;P20;Балансир нижней ячейки;Установить;LMV431AIM5 · SOT-23-5;LMV431AIM5/NOPB;Meshcore:SOT-23-5__V2_U9;;24
+LTO 2S;POWER;C58;P21;Балансир верхней ячейки;Установить;47 нФ, 16 В X7R · 0805;;Meshcore:C_0805_2012Metric__V2_C58;;25
+LTO 2S;POWER;R47;P21;Балансир верхней ячейки;Установить;2 Ом ±1% · 0805;RC0805FR-072RL;Meshcore:R_0805_2012Metric__V2_R47;;25
+LTO 2S;POWER;R48;P21;Балансир верхней ячейки;Установить;120 кОм ±1% · 0805;RC0805FR-07120KL;Meshcore:R_0805_2012Metric__V2_R48;;25
+LTO 2S;POWER;R49;P21;Балансир верхней ячейки;Установить;2,49 кОм ±1% · 0805;RC0805FR-072K49L;Meshcore:R_0805_2012Metric__V2_R49;;25
+LTO 2S;POWER;R50;P21;Балансир верхней ячейки;Установить;100 кОм ±1% · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R50;;25
+LTO 2S;POWER;U8;P21;Балансир верхней ячейки;Установить;LMV431AIM5 · SOT-23-5;LMV431AIM5/NOPB;Meshcore:SOT-23-5__V2_U8;;25
+LTO 2S;POWER;C8;P22;Вход зарядника и дроссель;Установить;47 мкФ, 35 В · Ø6,3 × 5,8 мм;EEEFK1V470P;Meshcore:CP_Elec_Panasonic_FK_D_6.3x5.8__V2_C8;;26
+LTO 2S;POWER;L1;P22;Вход зарядника и дроссель;Установить;100 мкГн · CDRH127/LDNP-101MC;CDRH127/LDNP-101MC;Meshcore:L_Sumida_CDRH127_LDNP_101MC__V2_L1;;26
+LTO 2S;POWER;L3;P23;Дроссели фильтра питания;Установить;10 мкГн · CDRH127/LDNP-100MC;CDRH127/LDNP-100MC;Meshcore:L_Sumida_CDRH127_LD__V2_L3;;27
+LTO 2S;POWER;L4;P23;Дроссели фильтра питания;Установить;2,4 мкГн · CDRH127/LDNP-2R4NC;CDRH127/LDNP-2R4NC;Meshcore:L_Sumida_CDRH127_LD__V2_L4;;27
+LTO 2S;POWER;C15;P24;Первая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;28
+LTO 2S;POWER;C69;P24;Первая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;28
+LTO 2S;POWER;C16;P25;Вторая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;29
+LTO 2S;POWER;C70;P25;Вторая пара конденсаторов;Установить;680 мкФ, 16 В · Ø8 × 20 мм;EEUFC1C681L;Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal;;29
+LTO 2S;POWER;J11;P26;Перемычка питания;Установить;Угловая гребёнка 1×2 с перемычкой, шаг 2,54 мм;Connfly DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x02RUF11_B_Horizontal;Снять перемычку перед подключением USB;30
+LTO 2S;POWER;J7;P27;Разъём солнечной панели;Установить;15EDGRC-3.5-02P · 3,5 мм;15EDGRC-3.5-02P;Meshcore:Degson_15EDGRC_1x02_P3.50mm;;31
+LTO 2S;POWER;J8;P28;Разъёмы аккумулятора;Установить;15EDGRC-3.5-02P · 3,5 мм;15EDGRC-3.5-02P;Meshcore:Degson_15EDGRC_1x02_P3.50mm;Для LTO оставить разъём свободным;32
+LTO 2S;POWER;J12;P28;Разъёмы аккумулятора;Установить;15EDGRC-3.5-03P · 3,5 мм;15EDGRC-3.5-03P;Meshcore:Degson_15EDGRC_1x03_P3.50mm;Подключить средний провод к контакту 2;32
+LTO 2S;POWER;J101;P29;Штыри между платами;Установить;Штыри E-SIMPO A3C6, 2×6, длина 35 мм, шаг 2,54 мм;E-SIMPO L35mm A3C6 2x6P;Meshcore:Ali_PinHeader_2x06_P2.54_L35_A3C6__V2_J101;;33
+LTO 2S;LOGIC;C21;L01;Питание и сброс Nice!Nano;Установить;10 мкФ, 16 В X7R · 0805;CL21B106KOQNNNE;Meshcore:C_0805_2012Metric__V2_C21;;34
+LTO 2S;LOGIC;C22;L01;Питание и сброс Nice!Nano;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C22;;34
+LTO 2S;LOGIC;C65;L01;Питание и сброс Nice!Nano;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric;;34
+LTO 2S;LOGIC;R33;L01;Питание и сброс Nice!Nano;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R33;;34
+LTO 2S;LOGIC;C25;L02;Напряжение аккумулятора;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C25;;35
+LTO 2S;LOGIC;R27;L02;Напряжение аккумулятора;Установить;2,2 МОм ±1% · 0805;RC0805FR-072M2L;Meshcore:R_0805_2012Metric__V2_R27;;35
+LTO 2S;LOGIC;R28;L02;Напряжение аккумулятора;Установить;2,2 МОм ±1% · 0805;RC0805FR-072M2L;Meshcore:R_0805_2012Metric__V2_R28;;35
+LTO 2S;LOGIC;C23;L03;Питание модема;Установить;22 мкФ, 25 В X5R · 0805;CL21A226MAQNNNE;Meshcore:C_0805_2012Metric__V2_C23;;36
+LTO 2S;LOGIC;C24;L03;Питание модема;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C24;;36
+LTO 2S;LOGIC;FB1;L03;Питание модема;Установить;BLM21PG600SN1D · 60 Ом при 100 МГц, 3 А · 0805;BLM21PG600SN1D;Meshcore:Ferrite_Murata_BLM21PG__V2_FB1;;36
+LTO 2S;LOGIC;R23;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R23;;37
+LTO 2S;LOGIC;R24;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R24;;37
+LTO 2S;LOGIC;R25;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R25;;37
+LTO 2S;LOGIC;R26;L04;Связь контроллера с модемом;Установить;33 Ом · 0805;RC0805FR-0733RL;Meshcore:R_0805_2012Metric__V2_R26;;37
+LTO 2S;LOGIC;R35;L04;Связь контроллера с модемом;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R35;;37
+LTO 2S;LOGIC;C26;L05;Кнопки управления;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C26;;38
+LTO 2S;LOGIC;R31;L05;Кнопки управления;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R31;;38
+LTO 2S;LOGIC;SW1;L05;Кнопки управления;Установить;USER · TE 1825027-2;TE1825027-2 / FSMRA1JH04;Meshcore:SW_TE_1825027_2_Side__V2_SW1;;38
+LTO 2S;LOGIC;SW2;L05;Кнопки управления;Установить;RESET · TE 1825027-2;TE1825027-2 / FSMRA1JH04;Meshcore:SW_TE_1825027_2_Side__V2_SW2;;38
+LTO 2S;LOGIC;R21;L06;Режим передачи;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R21;;39
+LTO 2S;LOGIC;FL1;L07;Фильтр антенны;По выбору;S869M000S003 · 868–870 МГц;S869M000S003;Meshcore:SAW_AEL_DCC6C_S869M000S003__V2_FL1;В обычной сборке не паять и сохранить NT1. Для фильтра см. карту L07;40
+LTO 2S;LOGIC;M2;L08;Радиомодем HT-RA62;Установить;HT-RA62 для частоты вашей сети;;Meshcore:HT_RA62__V2_M2;;41
+LTO 2S;LOGIC;J13;L09;Разъём антенны;Установить;Угловой SMA · L-KLS1-SMA002-B;L-KLS1-SMA002-B;Meshcore:SMA_KLS1_SMA002_B_Horizontal__V2_J13;;42
+LTO 2S;LOGIC;C33;L10;Контроль зависаний;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C33;;43
+LTO 2S;LOGIC;R36;L10;Контроль зависаний;Установить;10 кОм · 0805;RC0805FR-0710KL;Meshcore:R_0805_2012Metric__V2_R36;;43
+LTO 2S;LOGIC;R38;L10;Контроль зависаний;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R38;;43
+LTO 2S;LOGIC;R39;L10;Контроль зависаний;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R39;;43
+LTO 2S;LOGIC;U6;L10;Контроль зависаний;Установить;ATtiny13A-SSU · SO-8;ATTINY13A-SSU;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U6;;43
+LTO 2S;LOGIC;J10;L11;Программатор и сброс;Установить;Прямая гребёнка 2×3, шаг 2,54 мм;DS1021-2X5SF11-B;Meshcore:PinHeader_2x03_P2.54mm_Vertical__V2_J10;Взять три пары от гребёнки 2×5;44
+LTO 2S;LOGIC;R37;L11;Программатор и сброс;Установить;0 Ом · 0805;RC0805FR-070RL;Meshcore:R_0805_2012Metric__V2_R37;Установить после прошивки U6;44
+LTO 2S;LOGIC;C27;L12;Часы и подтяжки шины;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C27;;45
+LTO 2S;LOGIC;R29;L12;Часы и подтяжки шины;Установить;4,7 кОм · 0805;RC0805FR-074K7L;Meshcore:R_0805_2012Metric__V2_R29;;45
+LTO 2S;LOGIC;R30;L12;Часы и подтяжки шины;Установить;4,7 кОм · 0805;RC0805FR-074K7L;Meshcore:R_0805_2012Metric__V2_R30;;45
+LTO 2S;LOGIC;U4;L12;Часы и подтяжки шины;Установить;DS3231MZ+ · SO-8;DS3231MZ+TRL;Meshcore:SOIC-8_3.9x4.9mm_P1.27mm__V2_U4;;45
+LTO 2S;LOGIC;Q2;L13;Питание GPS;Установить;AO3401A · SOT-23;AO3401A;Meshcore:SOT-23__V2_Q2;;46
+LTO 2S;LOGIC;Q3;L13;Питание GPS;Установить;2N7002K · SOT-23;2N7002K;Meshcore:SOT-23__V2_Q3;;46
+LTO 2S;LOGIC;R42;L13;Питание GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R42;;46
+LTO 2S;LOGIC;R43;L13;Питание GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R43;;46
+LTO 2S;LOGIC;R44;L13;Питание GPS;Установить;1 кОм · 0805;RC0805FR-071KL;Meshcore:R_0805_2012Metric__V2_R44;;46
+LTO 2S;LOGIC;C56;L14;Связь с GPS;Установить;100 нФ, 50 В X7R · 0805;CL21B104KBCNNNC;Meshcore:C_0805_2012Metric__V2_C56;;47
+LTO 2S;LOGIC;C57;L14;Связь с GPS;Установить;10 мкФ, 16 В X7R · 0805;CL21B106KOQNNNE;Meshcore:C_0805_2012Metric__V2_C57;;47
+LTO 2S;LOGIC;R45;L14;Связь с GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R45;;47
+LTO 2S;LOGIC;R46;L14;Связь с GPS;Установить;100 кОм · 0805;RC0805FR-07100KL;Meshcore:R_0805_2012Metric__V2_R46;;47
+LTO 2S;LOGIC;U7;L14;Связь с GPS;Установить;SN74LVC2G125DCTR · 8 выводов;SN74LVC2G125DCTR;Meshcore:TI_DCT0008A__V2_U7;;47
+LTO 2S;LOGIC;J4;L15;Разъём GPS;Установить;Molex 53261-0871 · 8 контактов, шаг 1,25 мм;53261-0871;Meshcore:Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal__V2_J4;;48
+LTO 2S;LOGIC;J3;L16;Внешние разъёмы;Установить;Угловая гребёнка 1×4, шаг 2,54 мм;DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J3;;49
+LTO 2S;LOGIC;J5;L16;Внешние разъёмы;Установить;Угловая гребёнка 1×4, шаг 2,54 мм;DS1022-1x40RUF11-B;Meshcore:Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J5;;49
+LTO 2S;LOGIC;BT1;L17;Батарейка часов;Установить;Держатель Keystone 1060 для CR2032;1060;Meshcore:BatteryHolder_Keystone_1060_1x2032__V2_BT1;;50
+LTO 2S;LOGIC;M1;L18;Контроллер Nice!Nano;Установить;Клон Nice!Nano, 2 ряда по 13 контактов;;Meshcore:NiceNano_13x2_Socket__V2_M1;;51
+LTO 2S;LOGIC;J201;L19;Ответная колодка;Установить;Розетка MTJ, 2×6, высота 8,5 мм, шаг 2,54 мм;MTJ H8.5 2X6P 10PCS;Meshcore:Ali_PinSocket_2x06_P2.54_H8.5_v2_mirror__V2_J201;;52
