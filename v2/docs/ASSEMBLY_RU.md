@@ -1,10 +1,12 @@
 # Mesh Repeater v2.22 — двухплатное исполнение
 
-**[Открыть инструкцию с 48 монтажными картами](Mesh_Repeater_v2.22_Assembly_R01.pdf)** ·
-[POWER](Mesh_Repeater_v2.22_Assembly_POWER_R01.pdf) · [LOGIC](Mesh_Repeater_v2.22_Assembly_LOGIC_R01.pdf) ·
-[Установка экрана](Mesh_Repeater_v2.22_Stack_R01.pdf) · [Детали для трёх вариантов сборки](Mesh_Repeater_v2.22_Variants_R01.csv)
+**[Открыть инструкцию с 48 монтажными картами](Mesh_Repeater_v2.22_Assembly_R02.pdf)** ·
+[POWER](Mesh_Repeater_v2.22_Assembly_POWER_R02.pdf) · [LOGIC](Mesh_Repeater_v2.22_Assembly_LOGIC_R02.pdf) ·
+[Установка экрана](Mesh_Repeater_v2.22_Stack_R02.pdf) · [Детали для трёх вариантов сборки](Mesh_Repeater_v2.22_Variants_R02.csv)
 
-На [странице 2](Mesh_Repeater_v2.22_Assembly_R01.pdf#page=2) выберите батарею. На [страницах 53–54](Mesh_Repeater_v2.22_Assembly_R01.pdf#page=53) показаны стойки, шайбы и порядок установки плат.
+На [странице 2](Mesh_Repeater_v2.22_Assembly_R02.pdf#page=2) выберите батарею. На [страницах 53–54](Mesh_Repeater_v2.22_Assembly_R02.pdf#page=53) показаны стойки, шайбы и порядок установки плат.
+
+[Карта P02, стр. 6](Mesh_Repeater_v2.22_Assembly_R02.pdf#page=6). На плате POWER припаяйте **все пять выходных конденсаторов** по 22 мкФ, 25 В, X5R, 0805 — C14, C54, C55, C67 и C68. Минимум — три, включая C14. Если ставите три, рекомендуем C14, C54 и C55.
 
 **Ориентируйтесь по квадратной площадке J201.** Это первый контакт. При установке LOGIC совместите метки «1» на J101 и J201. У разъёма J12 три контакта.
 

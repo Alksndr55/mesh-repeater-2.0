@@ -6,11 +6,11 @@
 
 POWER + SHIELD + LOGIC · 90 × 60 мм · Na-ion 1S или LTO 2S
 
-**[Скачать комплект ZIP](https://github.com/Alksndr55/mesh-repeater-2.0/releases/download/v2.22/Mesh_Repeater_v2.22_KiCad.zip)**　·　**[Инструкция по сборке · PDF](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Assembly_R01.pdf)**　·　[Одна плата · v1.37](https://github.com/Alksndr55/mesh-repeater)
+**[Скачать комплект ZIP](https://github.com/Alksndr55/mesh-repeater-2.0/releases/download/v2.22/Mesh_Repeater_v2.22_KiCad.zip)**　·　**[Инструкция по сборке R02 · PDF](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Assembly_R02.pdf)**　·　[Одна плата · v1.37](https://github.com/Alksndr55/mesh-repeater)
 
 <img src="media/v2.22-assembled.png" width="820" alt="Платы в сборе на стойках. Снизу POWER, посередине SHIELD, сверху LOGIC">
 
-*Платы в сборе на стойках. Снизу POWER, посередине SHIELD, сверху LOGIC. Вариант LTO 2S, 3D-модель KiCad v2.22.*
+*Платы в сборе на стойках. Снизу POWER, посередине SHIELD, сверху LOGIC. Вариант LTO 2S, 3D-модель KiCad v2.22 из релиза. Расстановку выходных конденсаторов смотрите на карте P02.*
 
 </div>
 
@@ -18,14 +18,19 @@ POWER + SHIELD + LOGIC · 90 × 60 мм · Na-ion 1S или LTO 2S
 
 **Главные цели проекта — минимальный расход энергии и работа в суровые сибирские зимы.** Днём солнечная панель заряжает аккумулятор, ночью репитер работает от накопленной энергии. Автономность зависит от освещённости, температуры и активности сети.
 
-## Что обновилось
+## Монтаж конденсаторов · инструкция R02
 
-В **v2.22** цифра «1» на LOGIC стоит у квадратной площадки J201. С обеих сторон экрана у J12 подписаны три контакта. Медь и сверловка совпадают с v2.21. В инструкции **R01** появились отдельные карты POWER и LOGIC, установка экрана и крепёж.
+На плате POWER припаяйте **все пять выходных конденсаторов** по 22 мкФ, 25 В, X5R, 0805 — C14, C54, C55, C67 и C68. Минимум — три, включая C14. Если ставите три, рекомендуем C14, C54 и C55.
+
+> [!IMPORTANT]
+> В ZIP релиза v2.22 осталась предыдущая инструкция. Для пайки используйте [карту P02 на странице 6](v2/docs/Mesh_Repeater_v2.22_Assembly_R02.pdf#page=6) и [обновлённую таблицу деталей](v2/docs/Mesh_Repeater_v2.22_Variants_R02.csv). В перечне из релиза C54, C55, C67 и C68 ещё отмечены как резерв.
+
+У LOGIC v2.22 цифра «1» стоит у квадратной площадки J201. С обеих сторон экрана у J12 подписаны три контакта. Медь и сверловка совпадают с v2.21.
 
 ## Как собрать репитер
 
 1. Распакуйте [готовый комплект](https://github.com/Alksndr55/mesh-repeater-2.0/releases/download/v2.22/Mesh_Repeater_v2.22_KiCad.zip) целиком. В нём есть схемы, монтажные карты, файлы KiCad 10, модели деталей и просмотрщик плат для Windows.
-2. Откройте [инструкцию R01](v2/docs/Mesh_Repeater_v2.22_Assembly_R01.pdf). На странице 2 выберите аккумулятор. Звёздочка у детали ведёт к таблице номиналов.
+2. Откройте [инструкцию R02](v2/docs/Mesh_Repeater_v2.22_Assembly_R02.pdf). На странице 2 выберите аккумулятор. Звёздочка у детали ведёт к таблице номиналов.
 3. Начните с обязательных узлов. В инструкции **48 монтажных карт**. Нажмите на обозначение в списке справа, чтобы открыть деталь на схеме. Обратный переход вернёт к карте.
 4. Перед подачей питания откройте страницу **55**. Там показана подготовка Nice!Nano и порядок первого включения.
 
@@ -38,11 +43,11 @@ POWER + SHIELD + LOGIC · 90 × 60 мм · Na-ion 1S или LTO 2S
 | Na-ion 1S без COLD | J8 | R56 на 0 Ом. Остальные детали COLD пропустить |
 | LTO 2S | J12 | R56 на 0 Ом и балансир двух ячеек. Средний провод подключить к контакту 2 |
 
-[Таблица деталей по вариантам](v2/docs/Mesh_Repeater_v2.22_Variants_R01.csv) · [Перечень компонентов](v2/bom/COMPONENT_BOM.csv) · [Порядок сборки](v2/docs/ASSEMBLY_RU.md)
+[Таблица деталей по вариантам](v2/docs/Mesh_Repeater_v2.22_Variants_R02.csv) · [Перечень компонентов из релиза](v2/bom/COMPONENT_BOM.csv) · [Порядок сборки](v2/docs/ASSEMBLY_RU.md)
 
 ## Как соединить платы
 
-[Монтаж POWER](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Assembly_POWER_R01.pdf) · [Монтаж LOGIC](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Assembly_LOGIC_R01.pdf) · [Экран и крепёж](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Stack_R01.pdf)
+[Монтаж POWER](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Assembly_POWER_R02.pdf) · [Монтаж LOGIC](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Assembly_LOGIC_R02.pdf) · [Экран и крепёж](https://github.com/Alksndr55/mesh-repeater-2.0/raw/refs/heads/main/v2/docs/Mesh_Repeater_v2.22_Stack_R02.pdf)
 
 | POWER · питание | LOGIC · управление и радио |
 |:---:|:---:|
